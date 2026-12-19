@@ -1,126 +1,136 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+<p><strong>Event name:</strong> BUILDRATHON KICKOFF: CODE THE FUTURE WITH CMC GLOBAL</p>
+<p>Date &amp; time: 09:00, September 26, 2026.</p>
+<p>Location: 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City.</p>
+<p><strong>Organizer:</strong> Amazon Web Services (AWS), supported by the AWS Study Group in Ho Chi Minh City.</p>
+<p>Role: Attendee</p>
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+<h2>Event Objectives</h2>
+<ul>
+<li>Launch the <strong>Buildathon</strong> and help participants understand its challenges, objectives, and evaluation criteria.</li>
+<li>Provide an overview of <strong>AWS Cloud, Generative AI, and AI Agents</strong>.</li>
+<li>Explain how organizations apply <strong>Cloud and Agentic AI</strong> to real-world problems.</li>
+<li>Connect people interested in <strong>AWS, Cloud Computing, and Artificial Intelligence</strong>.</li>
+<li>Offer hands-on experience through a challenge to build AI solutions on AWS.</li>
+<li>Provide career guidance and insights into opportunities in <strong>Cloud &amp; AI</strong>.</li>
+</ul>
 
-### Event Objectives
+<h2>Speakers</h2>
+<ul><li>Thien Lu – Program Manager FCAJ</li><li>Truong Bui – Tech Lead CMC Global</li><li>Phong Pham – Program Manager FCAJ</li></ul>
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+<h2>Key Highlights</h2>
+<h3>Buildathon Kickoff – Launching the Program</h3>
+<p>The opening session introduced the Buildathon Challenge, including its objectives, participation process, and criteria for evaluating submissions.</p>
+<p>Participants were also introduced to the following foundations:</p>
+<ul>
+<li><strong>AWS Cloud:</strong> The role of cloud computing in building modern systems.</li>
+<li><strong>Generative AI:</strong> Its potential applications in real-world problems.</li>
+<li><strong>AI Agents:</strong> How modern AI systems can use data, tools, and AWS services to perform complex tasks.</li>
+</ul>
+<p>This session showed that building an AI product involves more than an AI model: Cloud infrastructure, data, integration, and practical implementation are also essential.</p>
 
-### Speakers
+<h3>Ice-breaking – Getting to Know Each Other</h3>
+<p>The ice-breaking activity allowed participants to:</p>
+<ul><li>Meet other community members.</li><li>Share their academic backgrounds, experience, and interests.</li><li>Exchange ideas about AWS, Cloud, and AI.</li><li>Get to know teammates before starting the challenge.</li></ul>
+<p>It demonstrated the importance of communication and teamwork in Buildathons and Hackathons, where complete solutions often require collaboration across different roles and skill sets.</p>
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+<h2>Talk Show – Building a Career in Cloud &amp; AI</h2>
+<p>A key session focused on career development in Cloud and AI. Industry professionals shared insights about:</p>
+<ul>
+<li>Trends in Cloud Computing and Artificial Intelligence.</li>
+<li>Real-world projects using AWS.</li>
+<li>How companies apply Generative AI and Agentic AI to business problems.</li>
+<li>Skills needed to pursue a career in Cloud and AI.</li>
+<li>Career opportunities in AWS, Cloud Engineering, and Artificial Intelligence.</li>
+</ul>
+<p>I learned that technical knowledge is only one part of career development. Technology professionals also need to understand business problems, select appropriate technologies, and turn practical needs into implementable solutions.</p>
 
-### Key Highlights
+<h2>Q&amp;A Session – Discussion with Experts</h2>
+<p>Participants could ask speakers and mentors about:</p>
+<ul><li>AWS and cloud computing.</li><li>Generative AI and AI Agents.</li><li>Career development.</li><li>AWS certifications.</li><li>Learning experiences and project development.</li><li>Approaches to the Buildathon challenge.</li></ul>
+<p>The experts' practical experiences helped me see the value of application-oriented learning rather than focusing exclusively on theory.</p>
 
-#### Identifying the drawbacks of legacy application architecture
+<h2>Hands-on – AI Agent Challenge</h2>
+<p>This activity turned the concepts introduced earlier into practical experience. The mini challenge covered:</p>
+<ul>
+<li><strong>Prompt Engineering:</strong> Designing and refining instructions to obtain outputs that meet requirements.</li>
+<li><strong>Retrieval-Augmented Generation (RAG):</strong> Combining language models with external data sources to provide contextually relevant information.</li>
+<li><strong>Knowledge Base:</strong> Building a source of knowledge that AI can retrieve to answer questions and process requests.</li>
+<li><strong>AI Agent:</strong> Building an AI system that uses information and tools to carry out goal-oriented tasks.</li>
+<li><strong>AWS Services:</strong> Using AWS services as the foundation for developing and deploying solutions.</li>
+</ul>
+<p>The exercise clarified how components work together in an AI application. An AI Agent does more than send a prompt to a model: it can combine an AI model, data, a Knowledge Base, RAG, tools, and Cloud infrastructure into a complete solution.</p>
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+<h2>Key Takeaways</h2>
+<h3>Thinking About AI Solution Development</h3>
+<ul>
+<li>Start with the problem to be solved before selecting technologies.</li>
+<li>Generative AI delivers greater practical value when paired with relevant data and context.</li>
+<li>Prompt Engineering matters, but it is only one part of an AI system.</li>
+<li>RAG and Knowledge Bases help AI access knowledge relevant to each application.</li>
+<li>AI Agents extend AI models by enabling task execution and interaction with other tools.</li>
+</ul>
+<h3>Technical Architecture</h3>
+<p>One conceptual architecture introduced at the event was:</p>
+<p><strong>User → Prompt → AI Agent → Knowledge Base/RAG → AI Model → AWS Services/Tools → Result</strong></p>
+<p>This helped me understand that practical Generative AI applications typically combine multiple cooperating components rather than relying on a language model alone.</p>
+<h3>Cloud and AI</h3>
+<ul>
+<li>Cloud provides infrastructure for building and scaling AI applications.</li>
+<li>AWS offers services that support data and AI workloads.</li>
+<li>Combining Cloud, Generative AI, and AI Agents enables scalable intelligent applications that can integrate with enterprise systems.</li>
+</ul>
 
-#### Transitioning to modern application architecture – Microservices
+<h2>Applying the Knowledge to Study and Work</h2>
+<p>After the event, I identified several ways to apply these concepts to personal projects and professional development:</p>
+<ul>
+<li>Practice AWS Cloud through small projects rather than studying theory alone.</li>
+<li>Build Generative AI applications that combine language models with private data.</li>
+<li>Use RAG for document-based chatbots and question-answering systems.</li>
+<li>Create domain-specific Knowledge Bases for AI applications.</li>
+<li>Experiment with AI Agents for multi-step workflows and interactions with external tools.</li>
+<li>Explore AWS certifications and the Cloud skills relevant to my career direction.</li>
+<li>Develop Cloud, Data, and AI skills together because they are closely connected in modern systems.</li>
+</ul>
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+<h1>Event Experience</h1>
+<p>Attending “Buildrathon Kickoff: Code the Future with CMC Global” gave me valuable exposure to AWS Cloud, Generative AI, and the growing role of AI Agents.</p>
+<h2>Learning from Industry Professionals</h2>
+<p>The “Building a Career in Cloud &amp; AI” session offered practical perspectives on how businesses use Cloud and AI. It reinforced that career growth requires not only tool proficiency but also the ability to understand and solve business problems.</p>
+<h2>Practical Exposure to AI Technology</h2>
+<p>The AI Agent Challenge introduced Prompt Engineering, RAG, Knowledge Bases, and AI Agents in a practical setting. Rather than learning each concept separately, I saw how they can work together in a complete application.</p>
+<p>In particular, I better understood how RAG connects AI models to external knowledge and how AI Agents expand their role from answering questions to performing more complex tasks.</p>
+<h2>Understanding AWS Cloud More Clearly</h2>
+<p>The event helped me see AWS as more than a platform for hosting servers. It provides an ecosystem for data storage, data processing, application development, and AI solutions. This reinforced the value of learning Cloud and AI as connected fields.</p>
+<h2>Networking and Teamwork</h2>
+<p>Ice-breaking and Buildathon activities helped me connect with people who share an interest in AWS and AI. Talking to participants with different backgrounds showed that strong technology products require a combination of programming, data, Cloud, AI, and problem-solving skills.</p>
+<h2>Lessons Learned</h2>
+<ul>
+<li>Define the problem before choosing technologies for an AI solution.</li>
+<li>Generative AI is more useful when combined with suitable data and Knowledge Bases.</li>
+<li>RAG and AI Agents are important approaches for applying AI models in real applications.</li>
+<li>Cloud plays a central role in deploying, integrating, and scaling AI solutions.</li>
+<li>Buildathons turn theoretical knowledge into practical experience through product development and testing.</li>
+<li>Communication, teamwork, and business understanding are as important as technical skills.</li>
+</ul>
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+<h2>Event Photos</h2>
+<div style="text-align: center; margin: 24px 0;">
+  <img src="/images/4-Event/Event_1/hinh1.jpg" alt="Hình ảnh 1 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+</div>
 
-#### Domain-Driven Design (DDD)
+<div style="text-align: center; margin: 24px 0;">
+  <img src="/images/4-Event/Event_1/hinh2.jpg" alt="Hình ảnh 2 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+</div>
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+<div style="text-align: center; margin: 24px 0;">
+  <img src="/images/4-Event/Event_1/hinh3.jpg" alt="Hình ảnh 3 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+</div>
+<p>Buildrathon Kickoff: Code the Future with CMC Global not only broadened my understanding of AWS Cloud and Generative AI but also provided valuable practical experience and motivation to continue developing my Cloud and AI skills.</p>

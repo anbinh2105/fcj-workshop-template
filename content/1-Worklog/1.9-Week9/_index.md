@@ -5,53 +5,109 @@ weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+<h3>Week 9 Objectives (23/11/2026 - 27/11/2026)</h3>
 
-### Week 9 Objectives:
+<ul>
+  <li>Explore AWS services and tools used in the Workshop architecture.</li>
+  <li>Prepare the development environment, Spotify dataset, and resource access permissions.</li>
+  <li>Build the data storage layer on Amazon S3.</li>
+  <li>Implement an Event-Driven Serverless data ingestion and processing workflow.</li>
+</ul>
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+<h3>Tasks to complete this week:</h3>
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Week 9 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+<table>
+  <thead>
+    <tr>
+      <th>DAY</th>
+      <th>WORK ACTIVITIES</th>
+      <th>START DATE</th>
+      <th>END DATE</th>
+      <th>REFERENCES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>
+        <strong>Exploring services and tools in the architecture</strong><br>
+        - Explore Amazon S3, Amazon SQS, AWS Lambda, and Amazon DynamoDB.<br>
+        - Explore AWS Glue, Amazon Athena, and Amazon Bedrock.<br>
+        - Explore Amazon Cognito, API Gateway, AWS Amplify, and GitHub Actions.<br>
+        - Identify the roles and relationships of the system components.
+      </td>
+      <td>23/11/2026</td>
+      <td>23/11/2026</td>
+      <td>
+        <a href="https://docs.aws.amazon.com/">Documentation: AWS Documentation</a><br>
+        <a href="https://aws.amazon.com/serverless/">Documentation: AWS Serverless</a><br>
+        <a href="https://aws.amazon.com/big-data/">Documentation: AWS Big Data</a>
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>
+        <strong>Preparing the environment and data</strong><br>
+        - Configure the development environment and AWS CLI.<br>
+        - Initialize a GitHub repository and organize the project directory structure.<br>
+        - Prepare the Spotify dataset, including Artists, Tracks, and Albums.<br>
+        - Verify the structure, format, and attributes of the input data.
+      </td>
+      <td>24/11/2026</td>
+      <td>24/11/2026</td>
+      <td>
+        <a href="https://docs.aws.amazon.com/cli/">Documentation: AWS CLI</a><br>
+        Spotify dataset for the Workshop
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>
+        <strong>Configuring IAM and the data storage layer</strong><br>
+        - Create IAM roles and IAM policies for AWS services.<br>
+        - Configure access according to the principle of least privilege.<br>
+        - Create S3 buckets for Raw, Curated, and Reports data storage.<br>
+        - Configure security and organize the data storage structure.
+      </td>
+      <td>25/11/2026</td>
+      <td>25/11/2026</td>
+      <td>
+        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Documentation: AWS IAM</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Documentation: Amazon S3</a>
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>
+        <strong>Building event ingestion and status management</strong><br>
+        - Create an Amazon DynamoDB table to store data information and processing status.<br>
+        - Create an Amazon SQS ingestion queue and Dead Letter Queue (DLQ).<br>
+        - Configure S3 Event Notifications to send events when new data is uploaded.<br>
+        - Verify message ingestion from Amazon S3.
+      </td>
+      <td>26/11/2026</td>
+      <td>26/11/2026</td>
+      <td>
+        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Documentation: AWS IAM</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Documentation: Amazon S3</a>
+      </td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>
+        <strong>Building an ETL data processing workflow</strong><br>
+        - Build an AWS Lambda ETL function to consume data from an Amazon SQS queue.<br>
+        - Validate, clean, and standardize Spotify data.<br>
+        - Convert data from CSV to Parquet.<br>
+        - Store processed data in S3 Curated and update status in DynamoDB.
+      </td>
+      <td>27/11/2026</td>
+      <td>27/11/2026</td>
+      <td>
+        <a href="https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html">Documentation: AWS Lambda with Amazon SQS</a><br>
+        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/index.html">Documentation: Boto3 SDK</a>
+      </td>
+    </tr>
+  </tbody>
+</table>

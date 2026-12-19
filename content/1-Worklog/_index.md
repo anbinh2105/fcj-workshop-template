@@ -6,34 +6,44 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+## Overview of the Internship
 
-**On this page**, you will need to introduce your worklog. **How** did you complete it? How many weeks did you take to complete the program? **What** did you do in those weeks?
+During my participation in the First Cloud Journey (FCJ) internship program, I carried out learning, research, and hands-on activities on the Amazon Web Services (AWS) platform over a period of **12 weeks**.
 
-Typically, and as a standard, a worklog is carried out over about 3 months (throughout the internship period) with weekly contents as follows:
+The internship activities were organized into stages, beginning with learning the fundamentals of Cloud Computing, becoming familiar with AWS services, and practicing cloud infrastructure deployment, data management, security, and networking. I then continued to study services for Data Engineering, Serverless architecture, Event-Driven Architecture, and the development of data processing and analytics workflows on AWS.
 
-**Week 1:** [Getting familiar with AWS and basic AWS services](1.1-week1/)
+Alongside technical activities, I maintained a worklog, consolidated my knowledge, wrote knowledge-sharing posts for the AWS Study Group community, and completed my personal Workshop to reinforce what I had learned.
 
-**Week 2:** [Doing task A...](1.2-week2/)
+## Work Activities Over 12 Weeks
 
-**Week 3:** [Doing task B...](1.3-week3/)
+**Week 1:** [Getting familiar with the First Cloud Journey program and learning about Cloud Computing, AWS, and basic services.](1.1-week1/)
 
-**Week 4:** [Doing task C...](1.4-week4/)
+**Week 2:** [Learning about and practicing basic AWS services, resource management, and cloud infrastructure deployment.](1.2-week2/)
 
-**Week 5:** [Doing task D...](1.5-week5/)
+**Week 3:** [Practicing Amazon EC2, Amazon Route 53, and AWS Transit Gateway; learning about networking and AWS infrastructure management.](1.3-week3/)
 
-**Week 6:** [Doing task E...](1.6-week6/)
+**Week 4:** [Studying storage services and data management, and practicing technical tasks on AWS.](1.4-week4/)
 
-**Week 7:** [Doing task G...](1.7-week7/)
+**Week 5:** [Learning about AWS database services and practicing data management and querying.](1.5-week5/)
 
-**Week 8:** [Doing task H...](1.8-week8/)
+**Week 6:** [Studying Amazon DynamoDB, query operations, indexes, data backup, and recovery.](1.6-week6/)
 
-**Week 9:** [Doing task I...](1.9-week9/)
+**Week 7:** [Learning about data processing architectures and integrating AWS services into Data Engineering workflows.](1.7-week7/)
 
-**Week 10:** [Doing task L...](1.10-week10/)
+**Week 8:** [Studying and practicing services that support building Data Pipelines on AWS.](1.8-week8/)
 
-**Week 11:** [Doing task M...](1.11-week11/)
+**Week 9:** [Learning about data processing methods, system architecture, and AWS applications in Data Engineering.](1.9-week9/)
 
-**Week 12:** [Doing task N...](1.12-week12/)
+**Week 10:** [Studying data processing and analytics services, and exploring Serverless and Event-Driven architectures.](1.10-week10/)
+
+**Week 11:** [Studying Event-Driven Serverless Data Analytics architecture; practicing AWS Glue Data Catalog, Amazon Athena, Amazon SQS, and AWS Lambda.](1.11-week11/)
+
+**Week 12:** [Consolidating knowledge, completing my personal Workshop, reviewing hands-on results, and finalizing internship report documentation.](1.12-week12/)
+
+## Outcomes Achieved
+
+After 12 weeks of the internship, I had the opportunity to explore and practice using various AWS services, ranging from basic infrastructure components to services for data storage, processing, and analytics.
+
+The internship helped me strengthen my knowledge of Cloud Computing, gain a clearer understanding of how AWS services work together within a system, and develop skills in technical research, hands-on practice, problem-solving, and presenting results.
+
+The work activities, knowledge gained, and results achieved are documented in detail in each week's worklog.

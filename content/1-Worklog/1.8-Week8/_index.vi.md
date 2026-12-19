@@ -1,3 +1,4 @@
+
 ---
 title: "Worklog Tuần 8"
 date: 2024-01-01
@@ -5,55 +6,122 @@ weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+<h3>Mục tiêu Tuần 8 (16/11/2026 - 20/11/2026)</h3>
 
-### Mục tiêu tuần 8:
+<ul>
+  <li>Nâng cao kiến thức về Amazon DynamoDB, các kỹ thuật truy vấn, thiết kế dữ liệu và cơ chế sao lưu, phục hồi.</li>
+  <li>Thực hành xây dựng cơ sở dữ liệu, phân tích chi phí và đánh giá mức độ sử dụng tài nguyên AWS.</li>
+  <li>Nâng cao kỹ năng thao tác với Amazon DynamoDB thông qua AWS CLI, AWS Management Console và AWS SDK.</li>
+  <li>Tìm hiểu quy trình xây dựng Data Lake, đánh giá chất lượng, làm sạch và chuyển đổi dữ liệu bằng AWS Glue DataBrew.</li>
+  <li>Nghiên cứu kiến trúc tổng thể của Workshop Spotify Data Analytics &amp; AI Insights, tìm hiểu mô hình Event-Driven Architecture, Serverless Architecture và phân tích luồng xử lý dữ liệu trong hệ thống.</li>
+</ul>
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+<h3>Các công việc cần triển khai trong tuần này:</h3>
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 8:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+<table>
+  <thead>
+    <tr>
+      <th>THỨ</th>
+      <th>NỘI DUNG CÔNG VIỆC THỰC HIỆN</th>
+      <th>NGÀY BẮT ĐẦU</th>
+      <th>NGÀY KẾT THÚC</th>
+      <th>NGUỒN THỰC HIỆN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>
+        <strong>Amazon DynamoDB Immersion – Quản lý và khai thác DynamoDB nâng cao</strong><br>
+        - Thực hành Query, Scan, Transactions và Global Secondary Index (GSI).<br>
+        - Thiết lập sao lưu và phục hồi dữ liệu.<br>
+        - Tìm hiểu các mẫu thiết kế dữ liệu nâng cao trong DynamoDB.<br>
+        - Tìm hiểu Global Tables và kiến trúc Serverless Event-Driven.<br>
+        - Kiểm tra và dọn dẹp tài nguyên sau thực hành.
+      </td>
+      <td>16/11/2026</td>
+      <td>16/11/2026</td>
+      <td>
+        <a href="https://www.youtube.com/watch?v=kTroCGJwA3g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=262">Video DynamoDB Immersion nâng cao (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=F3fvIgeetGw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=264">Video DynamoDB Immersion nâng cao (2)</a><br>
+        <a href="https://aws.amazon.com/vi/dynamodb/integrations/">Tài liệu tích hợp Amazon DynamoDB</a><br>
+        <a href="https://000039.awsfcaj.com/">Workshop DynamoDB Immersion</a>
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>
+        <strong>Xây dựng cơ sở dữ liệu và phân tích chi phí AWS</strong><br>
+        - Chuẩn bị và xây dựng cơ sở dữ liệu.<br>
+        - Kiểm tra dữ liệu trong các bảng.<br>
+        - Thực hành truy vấn và phân tích chi phí sử dụng AWS.<br>
+        - Tìm hiểu Tagging và Cost Allocation để phân bổ chi phí.<br>
+        - Phân tích mức độ sử dụng tài nguyên và thực hiện các truy vấn bổ sung.<br>
+        - Dọn dẹp tài nguyên sau khi thực hành.
+      </td>
+      <td>17/11/2026</td>
+      <td>17/11/2026</td>
+      <td>
+        <a href="https://www.youtube.com/watch?v=nSTriu7uWu0&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=265">Video xây dựng CSDL và phân tích chi phí (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=ggFZt2JGIeM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=272">Video xây dựng CSDL và phân tích chi phí (2)</a><br>
+        <a href="https://aws.amazon.com/vi/what-is/database-analytics/">Tài liệu AWS Database Analytics</a><br>
+        <a href="https://000040.awsfcaj.com/">Workshop phân tích chi phí AWS</a>
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>
+        <strong>Thao tác với Amazon DynamoDB</strong><br>
+        - Sử dụng AWS CloudShell và AWS CLI để thao tác với cơ sở dữ liệu.<br>
+        - Thực hành tạo bảng, quản lý và truy vấn dữ liệu thông qua AWS Management Console.<br>
+        - Sử dụng AWS SDK để kết nối và tương tác với cơ sở dữ liệu từ ứng dụng.<br>
+        - So sánh các phương thức thao tác thông qua CLI, Console và SDK.
+      </td>
+      <td>18/11/2026</td>
+      <td>18/11/2026</td>
+      <td>
+        <a href="https://www.youtube.com/watch?v=cqczgtnvHjc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=273">Video thao tác DynamoDB (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=gjY6l4elopw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=275">Video thao tác DynamoDB (2)</a><br>
+        <a href="https://aws.amazon.com/vi/dynamodb/">Tài liệu Amazon DynamoDB</a><br>
+        <a href="https://000060.awsfcaj.com/">Workshop thao tác DynamoDB</a>
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>
+        <strong>Xây dựng Data Lake và xử lý dữ liệu trên AWS</strong><br>
+        - Khởi tạo môi trường AWS Cloud9.<br>
+        - Tải bộ dữ liệu mẫu và đưa dữ liệu lên Amazon S3.<br>
+        - Thiết lập AWS Glue DataBrew.<br>
+        - Thực hiện phân tích và đánh giá chất lượng dữ liệu (Data Profiling).<br>
+        - Thực hành làm sạch và chuyển đổi dữ liệu (Clean &amp; Transform Data).
+      </td>
+      <td>19/11/2026</td>
+      <td>19/11/2026</td>
+      <td>
+        <a href="https://www.youtube.com/watch?v=rFr23_roN1s&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=276">Video Data Lake và AWS Glue DataBrew (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=O-xRfw94xlY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=281">Video Data Lake và AWS Glue DataBrew (2)</a><br>
+        <a href="https://aws.amazon.com/vi/glue/features/databrew/">Tài liệu AWS Glue DataBrew</a><br>
+        <a href="https://aws.amazon.com/vi/big-data/datalakes-and-analytics/datalakes/">Tài liệu AWS Data Lakes</a><br>
+        <a href="https://000070.awsfcaj.com/">Workshop Data Lake và DataBrew</a>
+      </td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>
+        <strong>Nghiên cứu kiến trúc Spotify Data Analytics &amp; AI Insights</strong><br>
+        - Tìm hiểu kiến trúc tổng thể của Workshop Spotify – Event-Driven Serverless Data Analytics on AWS.<br>
+        - Tìm hiểu mô hình Event-Driven Architecture và Serverless Architecture.<br>
+        - Phân tích vai trò của các dịch vụ AWS và luồng thu thập, xử lý, lưu trữ, phân tích và trực quan hóa dữ liệu trong hệ thống.
+      </td>
+      <td>20/11/2026</td>
+      <td>20/11/2026</td>
+      <td>
+        <a href="https://aws.amazon.com/architecture/">Tài liệu AWS Architecture</a><br>
+        <a href="https://aws.amazon.com/event-driven-architecture/">Tài liệu Event-Driven Architecture</a><br>
+        <a href="https://aws.amazon.com/serverless/">Tài liệu Serverless trên AWS</a>
+      </td>
+    </tr>
+  </tbody>
+</table>

@@ -1,3 +1,4 @@
+
 ---
 title: "Worklog Tuần 11"
 date: 2024-01-01
@@ -5,55 +6,111 @@ weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+<h3>Mục tiêu Tuần 11 (07/12/2026 - 11/12/2026)</h3>
 
-### Mục tiêu tuần 11:
+<ul>
+  <li>Hoàn thiện tầng phân tích dữ liệu và tích hợp Amazon Bedrock để tạo AI Insights.</li>
+  <li>Xây dựng cơ chế xác thực và phân quyền người dùng với Amazon Cognito.</li>
+  <li>Triển khai API phục vụ tải dữ liệu, theo dõi trạng thái và truy xuất kết quả phân tích.</li>
+  <li>Xây dựng giao diện Web Application và Dashboard trực quan hóa dữ liệu Spotify.</li>
+  <li>Tích hợp các thành phần Backend và Frontend của hệ thống.</li>
+</ul>
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+<h3>Các công việc cần triển khai trong tuần này:</h3>
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 11:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+<table>
+  <thead>
+    <tr>
+      <th>THỨ</th>
+      <th>NỘI DUNG CÔNG VIỆC THỰC HIỆN</th>
+      <th>NGÀY BẮT ĐẦU</th>
+      <th>NGÀY KẾT THÚC</th>
+      <th>NGUỒN THỰC HIỆN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>
+        <strong>Tích hợp AI Insights và lưu trữ báo cáo phân tích</strong><br>
+        - Tích hợp Amazon Bedrock với AWS Lambda Analytics Worker.<br>
+        - Sử dụng kết quả phân tích từ Amazon Athena để tạo báo cáo AI Insights.<br>
+        - Điều chỉnh Prompt và kiểm tra nội dung do AI tạo ra.<br>
+        - Lưu trữ kết quả phân tích và AI Insights dưới định dạng JSON trên S3 Reports.
+      </td>
+      <td>07/12/2026</td>
+      <td>07/12/2026</td>
+      <td>
+        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/">Tài liệu Amazon Bedrock User Guide</a><br>
+        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-runtime.html">Tài liệu Boto3 – Bedrock Runtime</a>
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>
+        <strong>Xây dựng cơ chế xác thực và phân quyền người dùng</strong><br>
+        - Tạo và cấu hình Amazon Cognito User Pool.<br>
+        - Thiết lập App Client và cơ chế xác thực người dùng.<br>
+        - Tạo các nhóm người dùng Admin và Analyst.<br>
+        - Kiểm tra chức năng đăng nhập và phân quyền truy cập hệ thống.
+      </td>
+      <td>08/12/2026</td>
+      <td>08/12/2026</td>
+      <td>
+        <a href="https://aws.amazon.com/cognito/">Tài liệu Amazon Cognito</a><br>
+        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Tài liệu Amazon Cognito Developer Guide</a>
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>
+        <strong>Xây dựng API cho hệ thống</strong><br>
+        - Tạo Amazon API Gateway HTTP API và tích hợp AWS Lambda.<br>
+        - Cấu hình JWT Authorizer để xác thực yêu cầu từ người dùng.<br>
+        - Xây dựng API tạo Presigned URL phục vụ tải dữ liệu lên Amazon S3.<br>
+        - Xây dựng API kiểm tra Job Status, gửi yêu cầu phân tích và truy xuất báo cáo.<br>
+        - Kiểm thử các API và quyền truy cập của người dùng.
+      </td>
+      <td>09/12/2026</td>
+      <td>09/12/2026</td>
+      <td>
+        <a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/">Tài liệu Amazon API Gateway Developer Guide</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html">Tài liệu Amazon S3 Presigned URL</a>
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>
+        <strong>Xây dựng giao diện Web Application</strong><br>
+        - Khởi tạo và tổ chức cấu trúc Frontend bằng React.<br>
+        - Xây dựng giao diện đăng nhập và quản lý phiên xác thực người dùng.<br>
+        - Xây dựng chức năng tải lên các tệp dữ liệu Spotify.<br>
+        - Tích hợp giao diện với Amazon Cognito và API Gateway.<br>
+        - Xây dựng giao diện theo dõi trạng thái xử lý dữ liệu.
+      </td>
+      <td>10/12/2026</td>
+      <td>10/12/2026</td>
+      <td>
+        <a href="https://react.dev/learn">Tài liệu React</a><br>
+        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Tài liệu Amazon Cognito Developer Guide</a>
+      </td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>
+        <strong>Xây dựng Dashboard phân tích dữ liệu Spotify</strong><br>
+        - Xây dựng các thành phần hiển thị chỉ số KPI.<br>
+        - Thiết kế biểu đồ Top Artists, Top Tracks và xu hướng phát hành bằng Chart.js.<br>
+        - Xây dựng giao diện hiển thị báo cáo AI Insights.<br>
+        - Tích hợp kết quả phân tích từ Backend với Dashboard.<br>
+        - Kiểm tra và điều chỉnh giao diện trực quan hóa dữ liệu.
+      </td>
+      <td>11/12/2026</td>
+      <td>11/12/2026</td>
+      <td>
+        <a href="https://www.chartjs.org/docs/latest/">Tài liệu Chart.js</a>
+      </td>
+    </tr>
+  </tbody>
+</table>

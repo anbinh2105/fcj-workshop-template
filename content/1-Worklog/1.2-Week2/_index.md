@@ -5,53 +5,119 @@ weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+<h3>Week 2 Objectives (05/10/2026 - 09/10/2026)</h3>
 
-### Week 2 Objectives:
+<ul>
+  <li>Gain a solid understanding of cloud computing fundamentals, global infrastructure, and AWS service management tools.</li>
+  <li>Learn about networking and security on AWS.</li>
+  <li>Create an AWS account, configure security, and manage access permissions using IAM.</li>
+  <li>Learn how to manage costs with AWS Budgets and use AWS Support.</li>
+  <li>Practice launching, configuring, and connecting to Amazon EC2.</li>
+</ul>
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+<h3>Tasks to be carried out this week:</h3>
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Week 2 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+<table>
+  <thead>
+    <tr>
+      <th>DAY</th>
+      <th>WORK ACTIVITIES</th>
+      <th>START DATE</th>
+      <th>END DATE</th>
+      <th>REFERENCES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>
+        <strong>Module 1: AWS Fundamentals</strong><br>
+        - Introduction to cloud computing.<br>
+        - Key differentiators of AWS.<br>
+        - Getting started with AWS.<br>
+        - AWS global infrastructure.<br>
+        - AWS service management tools: AWS Management Console, CLI, SDK.<br>
+        - Optimizing AWS usage costs.<br>
+        - AWS Support plans and how to work with AWS Support.<br>
+        <strong>Module 02: Networking and Security in AWS</strong><br>
+        - Overview of AWS Virtual Private Cloud (VPC).<br>
+        - Security in VPC: Security Group, Network ACLs, Multi-VPC Features.<br>
+        - Network connectivity: VPN, DirectConnect, Load Balancer.
+      </td>
+      <td>05/10/2026</td>
+      <td>05/10/2026</td>
+      <td>
+        <a href="https://www.youtube.com/watch?v=HxYZAK1coOI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=4">Video 1</a><br>
+        <a href="https://www.youtube.com/watch?v=pjr5a-HYAjI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=7">Video 2</a><br>
+        <a href="https://www.youtube.com/watch?v=IY61YlmXQe8&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=9">Video 3</a><br>
+        <a href="https://www.youtube.com/watch?v=O9Ac_vGHquM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=25">Video 4</a><br>
+        <a href="https://www.youtube.com/watch?v=BPuD1l2hEQ4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=26">Video 5</a><br>
+        <a href="https://www.youtube.com/watch?v=CXU8D3kyxIc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=27">Video 6</a>
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>
+        <strong>Create and Configure an AWS Account</strong><br>
+        - Register for an AWS Free Tier account.<br>
+        - Set up multi-factor authentication (MFA) to secure the account.<br>
+        - Create an Admin Group and Admin User, and assign administrative permissions using IAM.<br>
+        - Get familiar with the AWS Management Console.
+      </td>
+      <td>06/10/2026</td>
+      <td>06/10/2026</td>
+      <td>
+        <a href="https://000001.awsfcaj.com/">Workshop AWS</a><br>
+        <a href="https://www.youtube.com/watch?v=b9pK1oG534Q&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=13">Tutorial video</a>
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>
+        <strong>Manage Costs with AWS Budgets</strong><br>
+        - Set up budgets and monitor AWS usage costs.<br>
+        - Create Cost Budget, Usage Budget, Reserved Instances Budget, and Savings Plans Budget.<br>
+        - Configure alerts when costs exceed budget thresholds.<br>
+        - Clean up unused resources to avoid additional charges.
+      </td>
+      <td>07/10/2026</td>
+      <td>07/10/2026</td>
+      <td>
+        <a href="https://000007.awsfcaj.com/">Workshop AWS Budgets</a><br>
+        <a href="https://www.youtube.com/watch?v=_a09nLVw6Sg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=15">Tutorial video</a>
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>
+        <strong>Use AWS Support</strong><br>
+        - Learn about and distinguish between AWS Support plans.<br>
+        - Access the AWS Support Center.<br>
+        - Create a support request (Support Case).<br>
+        - Track and manage support requests.
+      </td>
+      <td>08/10/2026</td>
+      <td>08/10/2026</td>
+      <td>
+        <a href="https://000009.awsfcaj.com/">Workshop AWS Support</a><br>
+        <a href="https://www.youtube.com/watch?v=4FDcK0_kbfY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=21">Tutorial video</a>
+      </td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>
+        <strong>Lab 03: Amazon EC2 – Launching and Configuring EC2</strong><br>
+        - Learn about Amazon EC2, AMIs, and instance types.<br>
+        - Launch an EC2 instance and configure a Key Pair and Security Group.<br>
+        - Connect to and become familiar with the EC2 server environment.
+      </td>
+      <td>09/10/2026</td>
+      <td>09/10/2026</td>
+      <td>
+        <a href="https://000003.awsfcaj.com/">Workshop Amazon EC2</a><br>
+        <a href="https://www.youtube.com/watch?v=O5CIvG0Wt78&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=28">Tutorial video</a>
+      </td>
+    </tr>
+  </tbody>
+</table>

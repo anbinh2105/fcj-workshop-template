@@ -1,22 +1,66 @@
 ---
-title: "Blogs Posted"
+title: "Published Blogs"
 date: 2024-01-01
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+<h2>Published Technical Blog Posts</h2>
 
-This section will list and introduce the blogs you have posted to [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). For example:
+<p>
+  During the First Cloud Journey program,
+  I explored and shared knowledge about AWS,
+  Data Engineering, and cloud-based data processing solutions
+  through the
+  <a href="https://www.facebook.com/groups/awsstudygroupfcj" target="_blank" rel="noopener noreferrer">AWS Study Group</a>
+  community.
+</p>
 
-###  [Blog 1 - SESSION POLICIES IN AMAZON EKS POD IDENTITY](3.1-Blog1/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+<h3>Blog 1 - AWS Glue Job Bookmarks: When New Data Arrives, Do We Really Need to Reprocess the Entire Data Lake?</h3>
 
-###  [Blog 2 - ...](3.2-Blog2/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+<p>
+  This article introduces <strong>AWS Glue Job Bookmarks</strong>,
+  a mechanism for tracking data processing state and supporting
+  <strong>Incremental ETL Pipelines</strong>.
+  Instead of reading and reprocessing the entire dataset on every run,
+  the system can identify and process new or modified data,
+  helping reduce the processing workload and optimize computing resources.
+</p>
 
-###  [Blog 3 - ...](3.3-Blog3/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+<p>
+  The article focuses on comparing <strong>Full Processing</strong>
+  and <strong>Incremental Processing</strong>, examining how AWS Glue
+  manages Job Bookmarks, combining processing approaches for data sources
+  with different update frequencies, and analyzing limitations
+  related to duplicate data, consistency, and the ability
+  to reprocess historical data.
+</p>
+
+<p>
+  Through this article, I gained a clearer understanding that Job Bookmarks help
+  track data processing progress but do not automatically guarantee
+  Exactly-once Processing. Therefore, Data Engineers need to combine
+  additional mechanisms such as Deduplication, MERGE INTO, and
+  Apache Iceberg to control output data.
+</p>
+
+<div style="text-align: center; margin: 24px 0;">
+  <img
+    src="/images/3-Blogs/blog1-aws-study-group.png"
+    alt="AWS Glue Job Bookmarks article published in the AWS Study Group community"
+    style="width: 70%; max-width: 100%; height: auto; display: block; margin: 0 auto;"
+    loading="lazy"
+  >
+
+  <p>
+    <em>Figure 3.1. The AWS Glue Job Bookmarks article shared with the AWS Study Group community.</em>
+  </p>
+</div>
+
+<p>
+  <strong>Article link:</strong>
+  <a href="https://web.facebook.com/groups/awsstudygroupfcj/permalink/2371162653648693/?rdid=c0VWZr9fvxUgPJxe#" target="_blank" rel="noopener noreferrer">
+    View the AWS Glue Job Bookmarks article on AWS Study Group
+  </a>
+</p>

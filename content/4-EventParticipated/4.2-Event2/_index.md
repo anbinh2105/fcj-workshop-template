@@ -6,121 +6,103 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+<p><strong>Event name:</strong> AWS Cloud and AI Day Hanoi 2026 – Watch Party Ho Chi Minh City.</p>
+<p><strong>Time:</strong> 08:00–17:00, September 29, 2026.</p>
+<p><strong>Location:</strong> AWS Vietnam Office, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City.</p>
+<p><strong>Organizer:</strong> Amazon Web Services (AWS), supported by the AWS Study Group in Ho Chi Minh City.</p>
+<p><strong>Role:</strong> Attendee.</p>
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+<h2>Event Objectives</h2>
+<ul>
+<li><strong>Stay current with Cloud and AI trends:</strong> Explore emerging AWS technologies, focusing on Generative AI, Agentic AI, and enterprise modernization solutions.</li>
+<li><strong>Learn from practical experience:</strong> Listen to AWS leaders, technology experts, and business representatives at the main event in Hanoi.</li>
+<li><strong>Explore Cloud and Data solutions:</strong> Understand how data platforms support AI application development and improve Cloud infrastructure efficiency.</li>
+<li><strong>Expand community connections:</strong> Meet and exchange knowledge with AWS Study Group members and technology professionals in Ho Chi Minh City.</li>
+</ul>
 
-### Event Objectives
+<h2>Speakers</h2>
+<ul>
+<li><strong>AWS leadership representatives:</strong> Discussed the direction of Cloud Computing, Agentic AI, and enterprise technology adoption.</li>
+<li><strong>AWS experts and technology partners:</strong> Shared practical solutions for AI, data, and Cloud modernization.</li>
+<li><strong>Nguyen Huu Toan – Solution Architect, SoftwareOne:</strong> Presented “From Enterprise Knowledge to Action with Generative AI,” focusing on using AI to unlock enterprise knowledge.</li>
+</ul>
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+<h2>Event Highlights</h2>
+<h3>AWS Cloud and Agentic AI Trends</h3>
+<ul>
+<li>Watched keynote sessions streamed live from Hanoi to learn about trends in AWS Cloud and Agentic AI.</li>
+<li>Explored how AI Agents can automate workflows, support decision-making, and improve business operations.</li>
+<li>Learned about combining Cloud and AI to build scalable systems.</li>
+</ul>
+<h3>Data Foundation and Cloud Modernization</h3>
+<ul>
+<li>Understood the role of a Data Foundation in organizing, managing, and using data for AI applications.</li>
+<li>Explored approaches to modernizing Cloud infrastructure to improve performance, scalability, and cost efficiency.</li>
+<li>Learned about data governance, information security, and access control when adopting AI in enterprises.</li>
+</ul>
+<h3>Generative AI in Enterprises</h3>
+<ul>
+<li>Followed “From Enterprise Knowledge to Action with Generative AI” to understand how enterprise data and knowledge can be turned into useful information.</li>
+<li>Explored challenges involving distributed data sources, source attribution, and information access controls.</li>
+<li>Learned about solutions introduced at the event, including Enterprise Knowledge Hub, Amazon QuickSight, and Kiro.</li>
+</ul>
+<h3>Discussion and Community Networking</h3>
+<ul>
+<li>Followed expert sessions in the “Builders × AI” program.</li>
+<li>Learned about the challenges of moving AI Agents from experimentation to practical operations.</li>
+<li>Explored Cloud cost optimization and selecting solutions that match business needs.</li>
+<li>Exchanged knowledge and experiences with the Cloud and AI community in Ho Chi Minh City.</li>
+</ul>
 
-### Speakers
+<h2>What I Learned</h2>
+<ul>
+<li><strong>Cloud and AI knowledge:</strong> Better understood Agentic AI trends and how AWS services work together in AI applications.</li>
+<li><strong>Data management mindset:</strong> Recognized the importance of Data Foundations, data quality, and information security for AI systems.</li>
+<li><strong>Cloud infrastructure optimization:</strong> Learned that system architecture should balance performance, scalability, and operating costs.</li>
+<li><strong>Generative AI applications:</strong> Explored how enterprise knowledge can support information retrieval, data analysis, and decision-making.</li>
+<li><strong>Professional knowledge:</strong> Broadened my perspective on how organizations combine Cloud, Data, and AI to solve real problems.</li>
+</ul>
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+<h2>Applying the Knowledge to Work</h2>
+<ul>
+<li><strong>Strengthen AWS knowledge:</strong> Connect the event's topics with Cloud Computing concepts and AWS services covered in First Cloud Journey.</li>
+<li><strong>Improve data thinking:</strong> Pay greater attention to organizing, managing, and securing data when exploring Cloud and AI applications.</li>
+<li><strong>Explore AI solutions:</strong> Learn more about Generative AI, Agentic AI, and integrating them into practical applications.</li>
+<li><strong>Optimize costs:</strong> Choose appropriate resources and monitor costs while learning and practicing on AWS.</li>
+<li><strong>Develop skills:</strong> Continue following new technologies, reading technical documentation, and exchanging knowledge with the AWS community.</li>
+</ul>
 
-### Key Highlights
+<h2>My Event Experience</h2>
+<p>Through “AWS Cloud &amp; AI Day Hanoi 2026 – Watch Party Ho Chi Minh City,” I had the opportunity to follow technology updates in Cloud Computing and AI through sessions streamed from Hanoi. In addition to gaining technical knowledge, I could exchange experiences with other attendees and expand my understanding of practical enterprise applications.</p>
+<h3>Learning from Experts</h3>
+<ul>
+<li>Keynote sessions clarified the role of Cloud and Agentic AI in enterprise digital transformation.</li>
+<li>Discussions of Data Foundations and Cloud modernization emphasized building reliable data platforms and using resources efficiently.</li>
+<li>Generative AI use cases illustrated how enterprise data can be combined with AI technologies.</li>
+</ul>
+<h3>Experiencing the Watch Party</h3>
+<ul>
+<li>The watch-party format enabled participants in Ho Chi Minh City to access expert sessions from the main event in Hanoi.</li>
+<li>Local discussions created opportunities to learn, network, and share experiences with people interested in Cloud and AI.</li>
+<li>The event atmosphere motivated me to continue exploring new technologies in the AWS ecosystem.</li>
+</ul>
 
-#### Identifying the drawbacks of legacy application architecture
+<h2>Lessons Learned</h2>
+<ul>
+<li><strong>Data is the foundation of AI:</strong> Effective AI solutions require data quality, organized information, and security.</li>
+<li><strong>Cloud must be optimized:</strong> System architecture should account for performance, scalability, and operating costs together.</li>
+<li><strong>AI should address real needs:</strong> Generative AI and Agentic AI should be applied to specific business problems and objectives.</li>
+<li><strong>Keep learning:</strong> Proactively exploring technologies and joining community activities helps build knowledge and professional skills.</li>
+</ul>
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+<h2>Conclusion</h2>
+<p>“AWS Cloud &amp; AI Day Hanoi 2026 – Watch Party Ho Chi Minh City” expanded my knowledge of AWS Cloud, Agentic AI, Generative AI, and the role of data foundations in modern technology systems. The sessions reinforced the importance of combining technical knowledge with practical business needs and motivated me to continue learning AWS and developing Cloud and Data skills.</p>
 
-#### Transitioning to modern application architecture – Microservices
+<h2>Event Photos</h2>
+<div style="text-align: center; margin: 24px 0;">
+  <img src="/images/4-Event/Event_2/hinh1.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 1" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+</div>
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
-
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
-
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+<div style="text-align: center; margin: 24px 0;">
+  <img src="/images/4-Event/Event_2/hinh2.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 2" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+</div>
