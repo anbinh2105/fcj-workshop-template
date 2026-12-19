@@ -49,7 +49,7 @@ pre: " <b> 3.1. </b> "
 <p>To implement Incremental Processing, the pipeline needs a mechanism for recording its processing progress. This is precisely the problem that AWS Glue Job Bookmarks aim to address.</p>
 <div style="text-align: center; margin: 24px 0;">
   <img
-    src="/images/3-Blogs/01_full_vs_incremental_processing.png"
+    src="/fcj-workshop-template/images/3-Blogs/01_full_vs_incremental_processing.png"
     alt="Comparison of Full Processing and Incremental Processing"
     style="max-width: 70%; height: auto; display: block; margin: 0 auto;"
     loading="lazy"
@@ -77,7 +77,7 @@ pre: " <b> 3.1. </b> "
 <p>Depending on the characteristics of the data source, developers need to choose an appropriate progress-tracking mechanism.</p>
 <div style="text-align: center; margin: 24px 0;">
   <img
-    src="/images/3-Blogs/02_aws_glue_incremental_pipeline.png"
+    src="/fcj-workshop-template/images/3-Blogs/02_aws_glue_incremental_pipeline.png"
     alt="AWS Glue Incremental ETL Pipeline architecture"
     style="max-width: 70%; height: auto; display: block; margin: 0 auto;"
     loading="lazy"

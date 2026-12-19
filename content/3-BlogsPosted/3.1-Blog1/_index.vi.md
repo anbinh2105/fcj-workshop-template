@@ -66,7 +66,7 @@ pre: " <b> 3.1. </b> "
 
 <div style="text-align: center; margin: 24px 0;">
   <img
-    src="/images/3-Blogs/01_full_vs_incremental_processing.png"
+    src="/fcj-workshop-template/images/3-Blogs/01_full_vs_incremental_processing.png"
     alt="So sánh Full Processing và Incremental Processing"
     style="max-width: 70%; height: auto; display: block; margin: 0 auto;"
     loading="lazy"
@@ -105,7 +105,7 @@ pre: " <b> 3.1. </b> "
 
 <div style="text-align: center; margin: 24px 0;">
   <img
-    src="/images/3-Blogs/02_aws_glue_incremental_pipeline.png"
+    src="/fcj-workshop-template/images/3-Blogs/02_aws_glue_incremental_pipeline.png"
     alt="Kiến trúc AWS Glue Incremental ETL Pipeline"
     style="max-width: 70%; height: auto; display: block; margin: 0 auto;"
     loading="lazy"

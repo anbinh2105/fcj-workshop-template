@@ -100,9 +100,9 @@ pre: " <b> 4.2. </b> "
 
 <h2>Event Photos</h2>
 <div style="text-align: center; margin: 24px 0;">
-  <img src="/images/4-Event/Event_2/hinh1.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 1" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+  <img src="/fcj-workshop-template/images/4-Event/Event_2/hinh1.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 1" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
 </div>
 
 <div style="text-align: center; margin: 24px 0;">
-  <img src="/images/4-Event/Event_2/hinh2.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 2" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+  <img src="/fcj-workshop-template/images/4-Event/Event_2/hinh2.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 2" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
 </div>

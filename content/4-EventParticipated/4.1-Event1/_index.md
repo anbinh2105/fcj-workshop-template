@@ -123,14 +123,14 @@ pre: " <b> 4.1. </b> "
 
 <h2>Event Photos</h2>
 <div style="text-align: center; margin: 24px 0;">
-  <img src="/images/4-Event/Event_1/hinh1.jpg" alt="Hình ảnh 1 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+  <img src="/fcj-workshop-template/images/4-Event/Event_1/hinh1.jpg" alt="Hình ảnh 1 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
 </div>
 
 <div style="text-align: center; margin: 24px 0;">
-  <img src="/images/4-Event/Event_1/hinh2.jpg" alt="Hình ảnh 2 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+  <img src="/fcj-workshop-template/images/4-Event/Event_1/hinh2.jpg" alt="Hình ảnh 2 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
 </div>
 
 <div style="text-align: center; margin: 24px 0;">
-  <img src="/images/4-Event/Event_1/hinh3.jpg" alt="Hình ảnh 3 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+  <img src="/fcj-workshop-template/images/4-Event/Event_1/hinh3.jpg" alt="Hình ảnh 3 tại sự kiện Buildrathon Kickoff" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
 </div>
 <p>Buildrathon Kickoff: Code the Future with CMC Global not only broadened my understanding of AWS Cloud and Generative AI but also provided valuable practical experience and motivation to continue developing my Cloud and AI skills.</p>

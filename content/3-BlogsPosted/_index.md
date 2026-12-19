@@ -47,7 +47,7 @@ pre: " <b> 3. </b> "
 
 <div style="text-align: center; margin: 24px 0;">
   <img
-    src="/images/3-Blogs/blog1-aws-study-group.png"
+    src="/fcj-workshop-template/images/3-Blogs/blog1-aws-study-group.png"
     alt="AWS Glue Job Bookmarks article published in the AWS Study Group community"
     style="width: 70%; max-width: 100%; height: auto; display: block; margin: 0 auto;"
     loading="lazy"

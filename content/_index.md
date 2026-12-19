@@ -27,7 +27,7 @@ chapter: false
 
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="/images/avt.jpg"
+  <img src="/fcj-workshop-template/images/avt.jpg"
        alt="Profile photo"
        style="width: 480px; max-width: 200%; height: auto">
 </div>
