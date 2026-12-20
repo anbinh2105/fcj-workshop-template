@@ -99,10 +99,24 @@ pre: " <b> 4.2. </b> "
 <p>“AWS Cloud &amp; AI Day Hanoi 2026 – Watch Party Ho Chi Minh City” expanded my knowledge of AWS Cloud, Agentic AI, Generative AI, and the role of data foundations in modern technology systems. The sessions reinforced the importance of combining technical knowledge with practical business needs and motivated me to continue learning AWS and developing Cloud and Data skills.</p>
 
 <h2>Event Photos</h2>
+
 <div style="text-align: center; margin: 24px 0;">
-  <img src="/fcj-workshop-template/images/4-Event/Event_2/hinh1.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 1" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+  <img src="/fcj-workshop-template/images/4-Event/Event_2/hinh2.jpg"
+       alt="Hình ảnh tham gia AWS Cloud & AI Day – 2"
+       style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;"
+       loading="lazy">
 </div>
 
 <div style="text-align: center; margin: 24px 0;">
-  <img src="/fcj-workshop-template/images/4-Event/Event_2/hinh2.jpg" alt="Hình ảnh tham gia AWS Cloud & AI Day – 2" style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;" loading="lazy">
+  <img src="/fcj-workshop-template/images/4-Event/Event_2/hinh3.jpg"
+       alt="Hình ảnh tham gia AWS Cloud & AI Day – 3"
+       style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;"
+       loading="lazy">
+</div>
+
+<div style="text-align: center; margin: 24px 0;">
+  <img src="/fcj-workshop-template/images/4-Event/Event_2/hinh4.jpg"
+       alt="Hình ảnh tham gia AWS Cloud & AI Day – 4"
+       style="width: 50%; max-width: 70%; height: auto; display: block; margin: 0 auto;"
+       loading="lazy">
 </div>

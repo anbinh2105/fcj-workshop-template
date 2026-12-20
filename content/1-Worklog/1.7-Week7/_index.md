@@ -1,19 +1,19 @@
 ---
 title: "Week 7 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-<h3>Week 7 Objectives (09/11/2026 - 13/11/2026)</h3>
+<h3>Week 7 Objectives (16/11/2026 - 20/11/2026)</h3>
 
 <ul>
-  <li>Explore relational, non-relational, and data warehouse services on AWS.</li>
-  <li>Practice deploying, connecting to, backing up, and restoring databases with Amazon RDS.</li>
-  <li>Explore database schema conversion and migration using AWS DMS and SCT.</li>
-  <li>Build data ingestion, processing, analysis, and visualization workflows using AWS services.</li>
-  <li>Get started with Amazon DynamoDB and practice NoSQL data management and queries.</li>
+  <li>Deepen knowledge of Amazon DynamoDB, query techniques, data modeling, and backup and recovery mechanisms.</li>
+  <li>Practice building databases, analyzing costs, and assessing AWS resource usage.</li>
+  <li>Improve skills using Amazon DynamoDB through AWS CLI, AWS Management Console, and AWS SDK.</li>
+  <li>Explore building a Data Lake and assessing, cleaning, and transforming data using AWS Glue DataBrew.</li>
+  <li>Study the overall architecture of the Spotify Data Analytics &amp; AI Insights Workshop, Event-Driven and Serverless architectures, and system data flows.</li>
 </ul>
 
 <h3>Tasks to complete this week:</h3>
@@ -32,96 +32,94 @@ pre: " <b> 1.7. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Module 06 – AWS Database Services</strong><br>
-        - Review relational (SQL) and non-relational (NoSQL) database concepts.<br>
-        - Explore Amazon RDS and Amazon Aurora.<br>
-        - Explore Amazon DynamoDB and data scalability.<br>
-        - Explore Amazon Redshift and data warehousing.<br>
-        - Explore Amazon S3 Data Lakes and Amazon ElastiCache.<br>
-        - Compare and select database services based on application requirements.
+        <strong>Amazon DynamoDB Immersion – Advanced DynamoDB Management and Operations</strong><br>
+        - Practice Query, Scan, Transactions, and Global Secondary Indexes (GSI).<br>
+        - Configure data backup and recovery.<br>
+        - Explore advanced data modeling patterns in DynamoDB.<br>
+        - Explore Global Tables and Serverless Event-Driven architectures.<br>
+        - Verify and clean up resources after the lab.
       </td>
-      <td>09/11/2026</td>
-      <td>09/11/2026</td>
+      <td>16/11/2026</td>
+      <td>16/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=OOD2RwWuLRw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=217">Module video 06 – AWS Databases (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=UvdiRW34aNI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=219">Module video 06 – AWS Databases (2)</a>
+        <a href="https://www.youtube.com/watch?v=kTroCGJwA3g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=262">Advanced DynamoDB Immersion video (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=F3fvIgeetGw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=264">Advanced DynamoDB Immersion video (2)</a><br>
+        <a href="https://aws.amazon.com/vi/dynamodb/integrations/">Integration documentation for Amazon DynamoDB</a><br>
+        <a href="https://000039.awsfcaj.com/">Workshop: DynamoDB Immersion</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Deploying a database with Amazon RDS</strong><br>
-        - Create a VPC, subnet, security group, and DB subnet group.<br>
-        - Provision an EC2 instance and a MySQL database on Amazon RDS.<br>
-        - Connect EC2 to the RDS database.<br>
-        - Deploy an application and verify database connectivity.<br>
-        - Practice data backup and restoration (Backup &amp; Restore).<br>
+        <strong>Building a database and analyzing AWS costs</strong><br>
+        - Prepare and build a database.<br>
+        - Verify data in the tables.<br>
+        - Practice querying and analyzing AWS usage costs.<br>
+        - Explore tagging and cost allocation.<br>
+        - Analyze resource usage and run additional queries.<br>
         - Clean up resources after the lab.
       </td>
-      <td>10/11/2026</td>
-      <td>10/11/2026</td>
+      <td>17/11/2026</td>
+      <td>17/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=B5rOeWQWg1c&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=220">Tutorial video Amazon RDS (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=0WiTedZTcpQ&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=228">Tutorial video Amazon RDS (2)</a><br>
-        <a href="https://aws.amazon.com/vi/rds/">Documentation: Amazon RDS</a><br>
-        <a href="https://000005.awsfcaj.com/">Workshop: Amazon RDS</a>
+        <a href="https://www.youtube.com/watch?v=nSTriu7uWu0&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=265">Database building and cost analysis video (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=ggFZt2JGIeM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=272">Database building and cost analysis video (2)</a><br>
+        <a href="https://aws.amazon.com/vi/what-is/database-analytics/">Documentation: AWS Database Analytics</a><br>
+        <a href="https://000040.awsfcaj.com/">Workshop: AWS cost analysis</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Migrating databases with AWS DMS and SCT</strong><br>
-        - Explore AWS Database Migration Service (DMS) and Schema Conversion Tool (SCT).<br>
-        - Prepare SQL Server and Oracle source databases and an Amazon Aurora target database.<br>
-        - Practice database schema conversion.<br>
-        - Configure migration tasks and endpoints to migrate data.<br>
-        - Verify results, monitor logs, and troubleshoot migration errors.<br>
-        - Clean up resources after the lab.
+        <strong>Working with Amazon DynamoDB</strong><br>
+        - Use AWS CloudShell and AWS CLI to work with the database.<br>
+        - Practice creating tables, managing, and querying data through AWS Management Console.<br>
+        - Use AWS SDK to connect applications to and interact with the database.<br>
+        - Compare operations through CLI, Console, and SDK.
       </td>
-      <td>11/11/2026</td>
-      <td>11/11/2026</td>
+      <td>18/11/2026</td>
+      <td>18/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=cxwAOP1379s&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=229">Tutorial video AWS DMS and SCT (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=MU8XHe3OoxQ&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=245">Tutorial video AWS DMS and SCT (2)</a><br>
-        <a href="https://aws.amazon.com/vi/video/watch/f65d408af9b/">AWS video – Database Migration</a><br>
-        <a href="https://000043.awsfcaj.com/">Workshop: AWS DMS and SCT</a>
+        <a href="https://www.youtube.com/watch?v=cqczgtnvHjc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=273">Operations video: DynamoDB (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=gjY6l4elopw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=275">Operations video: DynamoDB (2)</a><br>
+        <a href="https://aws.amazon.com/vi/dynamodb/">Documentation: Amazon DynamoDB</a><br>
+        <a href="https://000060.awsfcaj.com/">Workshop: DynamoDB operations</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Building data processing and analytics workflows on AWS</strong><br>
-        - Create an S3 bucket and Kinesis Data Firehose to ingest data.<br>
-        - Use AWS Glue Crawler to catalog data.<br>
-        - Practice processing, transforming, and storing data on Amazon S3.<br>
-        - Query and analyze data using Amazon Athena.<br>
-        - Visualize data using Amazon QuickSight.<br>
-        - Clean up resources after the lab.
+        <strong>Building a Data Lake and processing data on AWS</strong><br>
+        - Provision an AWS Cloud9 environment.<br>
+        - Download a sample dataset and upload it to Amazon S3.<br>
+        - Configure AWS Glue DataBrew.<br>
+        - Perform data profiling and quality assessment.<br>
+        - Practice cleaning and transforming data (Clean &amp; Transform Data).
       </td>
-      <td>12/11/2026</td>
-      <td>12/11/2026</td>
+      <td>19/11/2026</td>
+      <td>19/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=uYCW51_pBBA&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=246">Tutorial video AWS data analytics (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=r9NehOtENWQ&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=256">Tutorial video AWS data analytics (2)</a><br>
-        <a href="https://aws.amazon.com/vi/big-data/datalakes-and-analytics/">Documentation: AWS Data Lakes &amp; Analytics</a><br>
-        <a href="https://000035.awsfcaj.com/">Workshop: data processing and analytics</a>
+        <a href="https://www.youtube.com/watch?v=rFr23_roN1s&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=276">Data Lake and AWS Glue DataBrew (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=O-xRfw94xlY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=281">Data Lake and AWS Glue DataBrew (2)</a><br>
+        <a href="https://aws.amazon.com/vi/glue/features/databrew/">Documentation: AWS Glue DataBrew</a><br>
+        <a href="https://aws.amazon.com/vi/big-data/datalakes-and-analytics/datalakes/">Documentation: AWS Data Lakes</a><br>
+        <a href="https://000070.awsfcaj.com/">Workshop: Data Lake and DataBrew</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>LAB 39 – Amazon DynamoDB Immersion – Getting Started with Amazon DynamoDB</strong><br>
-        - Explore NoSQL databases and DynamoDB architecture.<br>
-        - Create a DynamoDB table and load sample data.<br>
-        - Practice inserting, updating, deleting, and querying data using AWS CLI and AWS Management Console.
+        <strong>Studying the Spotify Data Analytics &amp; AI Insights architecture</strong><br>
+        - Explore the overall architecture of the Spotify Workshop – Event-Driven Serverless Data Analytics on AWS.<br>
+        - Explore Event-Driven Architecture and Serverless Architecture.<br>
+        - Analyze AWS service roles and the system's data ingestion, processing, storage, analysis, and visualization flows.
       </td>
-      <td>13/11/2026</td>
-      <td>13/11/2026</td>
+      <td>20/11/2026</td>
+      <td>20/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=w5bqLYPv6DA&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=257">Tutorial video DynamoDB Immersion (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=y26O7E55Yuc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=261">Tutorial video DynamoDB Immersion (2)</a><br>
-        <a href="https://aws.amazon.com/vi/dynamodb/resources/">Documentation: Amazon DynamoDB</a><br>
-        <a href="https://000039.awsfcaj.com/">Workshop: DynamoDB Immersion</a>
+        <a href="https://aws.amazon.com/architecture/">Documentation: AWS Architecture</a><br>
+        <a href="https://aws.amazon.com/event-driven-architecture/">Documentation: Event-Driven Architecture</a><br>
+        <a href="https://aws.amazon.com/serverless/">Documentation: Serverless on AWS</a>
       </td>
     </tr>
   </tbody>

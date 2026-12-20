@@ -1,19 +1,18 @@
 ---
 title: "Week 2 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-<h3>Week 2 Objectives (05/10/2026 - 09/10/2026)</h3>
+<h3>Week 2 Objectives (12/10/2026 - 16/10/2026)</h3>
 
 <ul>
-  <li>Gain a solid understanding of cloud computing fundamentals, global infrastructure, and AWS service management tools.</li>
-  <li>Learn about networking and security on AWS.</li>
-  <li>Create an AWS account, configure security, and manage access permissions using IAM.</li>
-  <li>Learn how to manage costs with AWS Budgets and use AWS Support.</li>
-  <li>Practice launching, configuring, and connecting to Amazon EC2.</li>
+  <li>Improve knowledge of managing, operating, and backing up data on Amazon EC2.</li>
+  <li>Learn about and practice deploying a Hybrid DNS architecture with Amazon Route 53.</li>
+  <li>Build network infrastructure and connect multiple VPCs through AWS Transit Gateway.</li>
+  <li>Learn about compute and storage services and automatic scaling mechanisms on AWS.</li>
 </ul>
 
 <h3>Tasks to be carried out this week:</h3>
@@ -32,91 +31,86 @@ pre: " <b> 1.2. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Module 1: AWS Fundamentals</strong><br>
-        - Introduction to cloud computing.<br>
-        - Key differentiators of AWS.<br>
-        - Getting started with AWS.<br>
-        - AWS global infrastructure.<br>
-        - AWS service management tools: AWS Management Console, CLI, SDK.<br>
-        - Optimizing AWS usage costs.<br>
-        - AWS Support plans and how to work with AWS Support.<br>
-        <strong>Module 02: Networking and Security in AWS</strong><br>
-        - Overview of AWS Virtual Private Cloud (VPC).<br>
-        - Security in VPC: Security Group, Network ACLs, Multi-VPC Features.<br>
-        - Network connectivity: VPN, DirectConnect, Load Balancer.
+        <strong>Amazon EC2 – EC2 Management and Operations</strong><br>
+        - Practice managing Amazon EBS volumes.<br>
+        - Learn how to back up and restore data using Snapshots.<br>
+        - Practice managing the EC2 instance lifecycle.<br>
+        - Check and clean up resources after the lab.
       </td>
-      <td>05/10/2026</td>
-      <td>05/10/2026</td>
+      <td>12/10/2026</td>
+      <td>12/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=HxYZAK1coOI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=4">Video 1</a><br>
-        <a href="https://www.youtube.com/watch?v=pjr5a-HYAjI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=7">Video 2</a><br>
-        <a href="https://www.youtube.com/watch?v=IY61YlmXQe8&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=9">Video 3</a><br>
-        <a href="https://www.youtube.com/watch?v=O9Ac_vGHquM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=25">Video 4</a><br>
-        <a href="https://www.youtube.com/watch?v=BPuD1l2hEQ4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=26">Video 5</a><br>
-        <a href="https://www.youtube.com/watch?v=CXU8D3kyxIc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=27">Video 6</a>
+        <a href="https://www.youtube.com/watch?v=xl0hyM6qHgw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=37">Amazon EC2 tutorial video (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=cAcCplBJ210&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=43">Amazon EC2 tutorial video (2)</a><br>
+        <a href="https://000003.awsfcaj.com/">Workshop Amazon EC2</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Create and Configure an AWS Account</strong><br>
-        - Register for an AWS Free Tier account.<br>
-        - Set up multi-factor authentication (MFA) to secure the account.<br>
-        - Create an Admin Group and Admin User, and assign administrative permissions using IAM.<br>
-        - Get familiar with the AWS Management Console.
+        <strong>Set Up Hybrid DNS with Amazon Route 53</strong><br>
+        - Learn about the Hybrid DNS architecture between the local environment and Amazon VPC.<br>
+        - Provision infrastructure using CloudFormation and configure Security Groups.<br>
+        - Deploy Microsoft Active Directory (AD).<br>
+        - Configure Route 53 Inbound Endpoints, Outbound Endpoints, and Resolver Rules.<br>
+        - Test DNS name resolution between the two environments.<br>
+        - Clean up resources after the lab.
       </td>
-      <td>06/10/2026</td>
-      <td>06/10/2026</td>
+      <td>13/10/2026</td>
+      <td>13/10/2026</td>
       <td>
-        <a href="https://000001.awsfcaj.com/">Workshop AWS</a><br>
-        <a href="https://www.youtube.com/watch?v=b9pK1oG534Q&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=13">Tutorial video</a>
+        <a href="https://000010.awsfcaj.com/">Workshop Hybrid DNS</a><br>
+        <a href="https://www.youtube.com/watch?v=FGicpWOmMDI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=45">Hybrid DNS tutorial video</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Manage Costs with AWS Budgets</strong><br>
-        - Set up budgets and monitor AWS usage costs.<br>
-        - Create Cost Budget, Usage Budget, Reserved Instances Budget, and Savings Plans Budget.<br>
-        - Configure alerts when costs exceed budget thresholds.<br>
-        - Clean up unused resources to avoid additional charges.
+        <strong>Set Up AWS Transit Gateway – Prepare Network Infrastructure</strong><br>
+        - Learn about AWS Transit Gateway functions and architecture.<br>
+        - Create VPCs, Subnets, and EC2 instances.<br>
+        - Configure Security Groups and Route Tables.
       </td>
-      <td>07/10/2026</td>
-      <td>07/10/2026</td>
+      <td>14/10/2026</td>
+      <td>14/10/2026</td>
       <td>
-        <a href="https://000007.awsfcaj.com/">Workshop AWS Budgets</a><br>
-        <a href="https://www.youtube.com/watch?v=_a09nLVw6Sg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=15">Tutorial video</a>
+        <a href="https://www.youtube.com/watch?v=ybLa49z7FFg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=65">AWS Transit Gateway tutorial video</a><br>
+        <a href="https://aws.amazon.com/vi/transit-gateway/faqs/">AWS Transit Gateway FAQs</a><br>
+        <a href="https://000020.awsfcaj.com/">Workshop AWS Transit Gateway</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Use AWS Support</strong><br>
-        - Learn about and distinguish between AWS Support plans.<br>
-        - Access the AWS Support Center.<br>
-        - Create a support request (Support Case).<br>
-        - Track and manage support requests.
+        <strong>Set Up AWS Transit Gateway – Deploy Transit Gateway</strong><br>
+        - Create an AWS Transit Gateway.<br>
+        - Set up Transit Gateway Attachments to connect VPCs.<br>
+        - Configure Transit Gateway Route Tables and routing between VPCs.<br>
+        - Test connectivity between EC2 instances.<br>
+        - Clean up resources after the lab.
       </td>
-      <td>08/10/2026</td>
-      <td>08/10/2026</td>
+      <td>15/10/2026</td>
+      <td>15/10/2026</td>
       <td>
-        <a href="https://000009.awsfcaj.com/">Workshop AWS Support</a><br>
-        <a href="https://www.youtube.com/watch?v=4FDcK0_kbfY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=21">Tutorial video</a>
+        <a href="https://www.youtube.com/watch?v=wKQ6OuciBk4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=69">Transit Gateway tutorial video (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=QSXgL2KodQI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=70">Transit Gateway tutorial video (2)</a><br>
+        <a href="https://000020.awsfcaj.com/">Workshop AWS Transit Gateway</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Lab 03: Amazon EC2 – Launching and Configuring EC2</strong><br>
-        - Learn about Amazon EC2, AMIs, and instance types.<br>
-        - Launch an EC2 instance and configure a Key Pair and Security Group.<br>
-        - Connect to and become familiar with the EC2 server environment.
+        <strong>Module 03 – AWS Compute Services</strong><br>
+        - Learn about Amazon EC2, instance types, AMIs, Key Pairs, and backup mechanisms.<br>
+        - Learn about Amazon EBS, Instance Store, User Data, and Metadata.<br>
+        - Learn about automatic scaling with EC2 Auto Scaling.<br>
+        - Learn about Amazon EFS and Amazon FSx storage services.<br>
+        - Learn about Amazon Lightsail and AWS Application Migration Service (MGN).
       </td>
-      <td>09/10/2026</td>
-      <td>09/10/2026</td>
+      <td>16/10/2026</td>
+      <td>16/10/2026</td>
       <td>
-        <a href="https://000003.awsfcaj.com/">Workshop Amazon EC2</a><br>
-        <a href="https://www.youtube.com/watch?v=O5CIvG0Wt78&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=28">Tutorial video</a>
+        <a href="https://www.youtube.com/watch?v=-t5h4N6vfBs&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=72">Module 03 Video – AWS Compute Services</a>
       </td>
     </tr>
   </tbody>

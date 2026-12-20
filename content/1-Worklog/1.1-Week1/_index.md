@@ -1,17 +1,19 @@
 ---
-title: "Week 1 Worklog "
+title: "Week 1 Worklog"
 date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-<h3>Week 1 Objectives (01/10/2026 - 02/10/2026)</h3>
+<h3>Week 1 Objectives (05/10/2026 - 09/10/2026)</h3>
 
 <ul>
-  <li>Connect with and get to know members of First Cloud Journey.</li>
-  <li>Understand the internship organization’s rules and regulations.</li>
-  <li>Learn about AWS services, how to draw architecture diagrams, and how to complete AWS Workshops.</li>
+  <li>Gain a solid understanding of cloud computing fundamentals, global infrastructure, and AWS service management tools.</li>
+  <li>Learn about networking and security on AWS.</li>
+  <li>Create an AWS account, configure security, and manage access permissions using IAM.</li>
+  <li>Learn how to manage costs with AWS Budgets and use AWS Support.</li>
+  <li>Practice launching, configuring, and connecting to Amazon EC2.</li>
 </ul>
 
 <h3>Tasks to be carried out this week:</h3>
@@ -28,38 +30,93 @@ pre: " <b> 1.1. </b> "
   </thead>
   <tbody>
     <tr>
+      <td>2</td>
+      <td>
+        <strong>Module 1: AWS Fundamentals</strong><br>
+        - Introduction to cloud computing.<br>
+        - Key differentiators of AWS.<br>
+        - Getting started with AWS.<br>
+        - AWS global infrastructure.<br>
+        - AWS service management tools: AWS Management Console, CLI, SDK.<br>
+        - Optimizing AWS usage costs.<br>
+        - AWS Support plans and how to work with AWS Support.<br>
+        <strong>Module 02: Networking and Security in AWS</strong><br>
+        - Overview of AWS Virtual Private Cloud (VPC).<br>
+        - Security in VPC: Security Group, Network ACLs, Multi-VPC Features.<br>
+        - Network connectivity: VPN, DirectConnect, Load Balancer.
+      </td>
+      <td>05/10/2026</td>
+      <td>05/10/2026</td>
+      <td>
+        <a href="https://www.youtube.com/watch?v=HxYZAK1coOI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=4">Video 1</a><br>
+        <a href="https://www.youtube.com/watch?v=pjr5a-HYAjI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=7">Video 2</a><br>
+        <a href="https://www.youtube.com/watch?v=IY61YlmXQe8&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=9">Video 3</a><br>
+        <a href="https://www.youtube.com/watch?v=O9Ac_vGHquM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=25">Video 4</a><br>
+        <a href="https://www.youtube.com/watch?v=BPuD1l2hEQ4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=26">Video 5</a><br>
+        <a href="https://www.youtube.com/watch?v=CXU8D3kyxIc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=27">Video 6</a>
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>
+        <strong>Create and Configure an AWS Account</strong><br>
+        - Register for an AWS Free Tier account.<br>
+        - Set up multi-factor authentication (MFA) to secure the account.<br>
+        - Create an Admin Group and Admin User, and assign administrative permissions using IAM.<br>
+        - Get familiar with the AWS Management Console.
+      </td>
+      <td>06/10/2026</td>
+      <td>06/10/2026</td>
+      <td>
+        <a href="https://000001.awsfcaj.com/">Workshop AWS</a><br>
+        <a href="https://www.youtube.com/watch?v=b9pK1oG534Q&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=13">Tutorial video</a>
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>
+        <strong>Manage Costs with AWS Budgets</strong><br>
+        - Set up budgets and monitor AWS usage costs.<br>
+        - Create Cost Budget, Usage Budget, Reserved Instances Budget, and Savings Plans Budget.<br>
+        - Configure alerts when costs exceed budget thresholds.<br>
+        - Clean up unused resources to avoid additional charges.
+      </td>
+      <td>07/10/2026</td>
+      <td>07/10/2026</td>
+      <td>
+        <a href="https://000007.awsfcaj.com/">Workshop AWS Budgets</a><br>
+        <a href="https://www.youtube.com/watch?v=_a09nLVw6Sg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=15">Tutorial video</a>
+      </td>
+    </tr>
+    <tr>
       <td>5</td>
       <td>
-        - Get to know FCJ members.<br>
-        - Read the internship organization’s rules and regulations.<br>
-        - Learn about AWS services.
+        <strong>Use AWS Support</strong><br>
+        - Learn about and distinguish between AWS Support plans.<br>
+        - Access the AWS Support Center.<br>
+        - Create a support request (Support Case).<br>
+        - Track and manage support requests.
       </td>
-      <td>01/10/2026</td>
-      <td>01/10/2026</td>
+      <td>08/10/2026</td>
+      <td>08/10/2026</td>
       <td>
-        <a href="https://hcm-rules.awsfcaj.com/regulations">
-          Internship organization rules
-        </a><br>
-        <a href="https://hcm-rules.awsfcaj.com/violations">
-          Violation regulations
-        </a>
+        <a href="https://000009.awsfcaj.com/">Workshop AWS Support</a><br>
+        <a href="https://www.youtube.com/watch?v=4FDcK0_kbfY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=21">Tutorial video</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        - Learn how to draw AWS architecture diagrams.<br>
-        - How to complete AWS Workshops.
+        <strong>Lab 03: Amazon EC2 – Launching and Configuring EC2</strong><br>
+        - Learn about Amazon EC2, AMIs, and instance types.<br>
+        - Launch an EC2 instance and configure a Key Pair and Security Group.<br>
+        - Connect to and become familiar with the EC2 server environment.
       </td>
-      <td>02/10/2026</td>
-      <td>02/10/2026</td>
+      <td>09/10/2026</td>
+      <td>09/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=l8isyDe-GwY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=2">
-          AWS architecture diagram tutorial video
-        </a><br>
-        <a href="https://www.youtube.com/watch?v=mXRqgMr_97U&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=3">
-          AWS Workshop tutorial video
-        </a>
+        <a href="https://000003.awsfcaj.com/">Workshop Amazon EC2</a><br>
+        <a href="https://www.youtube.com/watch?v=O5CIvG0Wt78&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=28">Tutorial video</a>
       </td>
     </tr>
   </tbody>

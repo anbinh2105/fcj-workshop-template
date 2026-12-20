@@ -2,19 +2,19 @@
 ---
 title: "Worklog Tuần 4"
 date: 2024-01-01
-weight: 1
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-<h3>Mục tiêu Tuần 4 (19/10/2026 - 23/10/2026)</h3>
+<h3>Mục tiêu Tuần 4 (26/10/2026 - 30/10/2026)</h3>
 
 <ul>
-  <li>Tìm hiểu các dịch vụ lưu trữ, sao lưu và phục hồi dữ liệu trên AWS.</li>
-  <li>Thực hành quản lý dữ liệu, cấu hình bảo mật và tối ưu chi phí lưu trữ với Amazon S3.</li>
-  <li>Triển khai AWS Storage Gateway để kết nối môi trường On-premise với AWS.</li>
-  <li>Xây dựng quy trình sao lưu tự động, thiết lập thông báo và kiểm thử khả năng khôi phục dữ liệu với AWS Backup.</li>
-  <li>Tìm hiểu và thực hành di chuyển máy ảo giữa môi trường Local và AWS thông qua VM Import/Export.</li>
+  <li>Tìm hiểu và triển khai hệ thống lưu trữ Amazon FSx for Windows File Server.</li>
+  <li>Nâng cao kỹ năng quản lý dữ liệu, sao chép dữ liệu và tối ưu chi phí lưu trữ trên Amazon S3.</li>
+  <li>Tìm hiểu các dịch vụ bảo mật, quản lý danh tính và quyền truy cập trên AWS.</li>
+  <li>Thực hành giám sát, đánh giá bảo mật hệ thống với AWS Security Hub.</li>
+  <li>Tự động hóa việc bật, tắt EC2 Instance bằng AWS Lambda nhằm tối ưu chi phí sử dụng tài nguyên.</li>
 </ul>
 
 <h3>Các công việc cần triển khai trong tuần này:</h3>
@@ -33,25 +33,21 @@ pre: " <b> 1.4. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Sao lưu và phục hồi dữ liệu với AWS Backup</strong><br>
-        - Tạo Backup Vault và Backup Plan.<br>
-        - Thiết lập chính sách sao lưu và thời gian lưu trữ.<br>
-        - Kiểm tra khả năng sao lưu và khôi phục dữ liệu.<br><br>
-        <strong>Triển khai AWS Storage Gateway</strong><br>
-        - Tạo S3 Bucket và EC2 Instance.<br>
-        - Triển khai File Storage Gateway và tạo File Share.<br>
-        - Kiểm tra kết nối File Share từ môi trường On-premise.<br>
-        - Dọn dẹp tài nguyên sau thực hành.
+        <strong>Amazon FSx for Windows File Server</strong><br>
+        - Khởi tạo hệ thống lưu trữ Amazon FSx theo mô hình Multi-AZ.<br>
+        - Tạo File Share và kết nối với EC2 Windows.<br>
+        - Kiểm tra hiệu suất đọc, ghi dữ liệu.<br>
+        - Cấu hình Data Deduplication, Shadow Copies và User Quotas.<br>
+        - Thực hành mở rộng dung lượng lưu trữ.<br>
+        - Dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>19/10/2026</td>
-      <td>19/10/2026</td>
+      <td>26/10/2026</td>
+      <td>26/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=7r_-MnOO64s&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=81">Video hướng dẫn AWS Backup</a><br>
-        <a href="https://aws.amazon.com/vi/backup/">Tài liệu AWS Backup</a><br>
-        <a href="https://www.youtube.com/watch?v=xVrhpe8OpVU&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=87">Video hướng dẫn AWS Storage Gateway</a><br>
-        <a href="https://aws.amazon.com/vi/storagegateway/">Tài liệu AWS Storage Gateway</a><br>
-        <a href="https://000013.awsfcaj.com/">Workshop AWS Backup</a><br>
-        <a href="https://000024.awsfcaj.com/">Workshop AWS Storage Gateway</a>
+        <a href="https://www.youtube.com/watch?v=4tA3kOTx_Eo&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=125">Video hướng dẫn Amazon FSx (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=GPi_Bd-GdFI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=136">Video hướng dẫn Amazon FSx (2)</a><br>
+        <a href="https://aws.amazon.com/vi/fsx/windows/">Tài liệu Amazon FSx for Windows</a><br>
+        <a href="https://000025.awsfcaj.com/">Workshop Amazon FSx</a>
       </td>
     </tr>
     <tr>
@@ -59,73 +55,74 @@ pre: " <b> 1.4. </b> "
       <td>
         <strong>Làm quen với Amazon S3</strong><br>
         - Tạo S3 Bucket, tải lên và tải xuống dữ liệu.<br>
-        - Cấu hình quyền truy cập và Bucket Policy.<br>
-        - Thiết lập Versioning để quản lý phiên bản dữ liệu.<br>
-        - Tìm hiểu Lifecycle Policy và tối ưu chi phí lưu trữ.<br>
-        - Tìm hiểu tích hợp Amazon CloudFront để phân phối nội dung.<br>
+        - Cấu hình quyền truy cập và quản lý dữ liệu bằng Versioning.<br>
+        - Thiết lập Lifecycle Rules để tối ưu chi phí lưu trữ.<br>
+        - Cấu hình Cross-Region Replication để sao chép dữ liệu giữa các Region.<br>
+        - Tích hợp Amazon CloudFront để phân phối nội dung.<br>
         - Kiểm tra và dọn dẹp tài nguyên sau thực hành.
       </td>
-      <td>20/10/2026</td>
-      <td>20/10/2026</td>
+      <td>27/10/2026</td>
+      <td>27/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=7kmhQLYkrnI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=90">Video hướng dẫn Amazon S3 (1)</a><br>
-        <a href="https://000057.awsfcaj.com/">Workshop Amazon S3</a><br>
-        <a href="https://www.youtube.com/watch?v=vvFaLmtNtEM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=102">Video hướng dẫn Amazon S3 (2)</a>
+        <a href="https://www.youtube.com/watch?v=YPqB11Jhu8g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=137">Video hướng dẫn Amazon S3 (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=_O2mZKeFkGg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=149">Video hướng dẫn Amazon S3 (2)</a><br>
+        <a href="https://000057.awsfcaj.com/">Workshop Amazon S3</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Module 04 – Dịch vụ lưu trữ trên AWS</strong><br>
-        - Tìm hiểu Amazon S3, Access Point, Storage Classes và quản lý khóa mã hóa.<br>
-        - Tìm hiểu cách triển khai Static Website, cấu hình CORS và tối ưu hiệu suất S3.<br>
-        - Tìm hiểu Amazon S3 Glacier và lưu trữ dữ liệu dài hạn.<br>
-        - Tìm hiểu AWS Snow Family và AWS Storage Gateway.<br>
-        - Tìm hiểu AWS Backup và cơ chế sao lưu, phục hồi dữ liệu.
+        <strong>Module 05 – Dịch vụ bảo mật trên AWS</strong><br>
+        - Tìm hiểu mô hình trách nhiệm chia sẻ (Shared Responsibility Model).<br>
+        - Tìm hiểu AWS IAM và cơ chế quản lý quyền truy cập.<br>
+        - Tìm hiểu Amazon Cognito để xác thực người dùng.<br>
+        - Tìm hiểu AWS Organizations và AWS IAM Identity Center.<br>
+        - Tìm hiểu AWS Key Management Service (KMS) để quản lý khóa mã hóa.<br>
+        - Tìm hiểu AWS Security Hub để giám sát và quản lý bảo mật hệ thống.
       </td>
-      <td>21/10/2026</td>
-      <td>21/10/2026</td>
+      <td>28/10/2026</td>
+      <td>28/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=hsCfP0IxoaM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=103">Video Module 04 – Dịch vụ lưu trữ (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=YXn8Q_Hpsu4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=107">Video Module 04 – Dịch vụ lưu trữ (2)</a>
+        <a href="https://www.youtube.com/watch?v=tsobAlSg19g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=150">Video Module 05 – Bảo mật AWS (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=0SdpD2GPYz4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=157">Video Module 05 – Bảo mật AWS (2)</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Triển khai AWS Backup cho hệ thống</strong><br>
-        - Tìm hiểu AWS Backup và cơ chế sao lưu, phục hồi dữ liệu.<br>
-        - Tạo S3 Bucket và triển khai hạ tầng bằng AWS CloudFormation.<br>
-        - Tạo Backup Vault, Backup Plan và thiết lập lịch sao lưu tự động.<br>
-        - Cấu hình thông báo qua Amazon SNS.<br>
-        - Kiểm thử khôi phục dữ liệu bằng AWS Lambda và kiểm tra nhật ký CloudWatch.<br>
+        <strong>Bắt đầu với AWS Security Hub</strong><br>
+        - Tìm hiểu AWS Security Hub và các tiêu chuẩn bảo mật.<br>
+        - Kích hoạt và cấu hình AWS Security Hub.<br>
+        - Tìm hiểu cơ chế tổng hợp và phân loại cảnh báo bảo mật.<br>
+        - Kiểm tra điểm tuân thủ của từng bộ tiêu chuẩn bảo mật.<br>
+        - Đánh giá các phát hiện và rủi ro bảo mật trong hệ thống.<br>
         - Dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>22/10/2026</td>
-      <td>22/10/2026</td>
+      <td>29/10/2026</td>
+      <td>29/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=IHxgFMlL3y8&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=107">Video hướng dẫn AWS Backup (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=lRbXC9UXqdo&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=112">Video hướng dẫn AWS Backup (2)</a><br>
-        <a href="https://aws.amazon.com/vi/blogs/aws/aws-backup-automate-and-centrally-manage-your-backups/">AWS Blog – AWS Backup</a><br>
-        <a href="https://000013.awsfcaj.com/">Workshop AWS Backup</a>
+        <a href="https://www.youtube.com/watch?v=YnLo4MgOXyA&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=158">Video hướng dẫn AWS Security Hub (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=jPmjicPl1js&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=160">Video hướng dẫn AWS Security Hub (2)</a><br>
+        <a href="https://aws.amazon.com/vi/security-hub/">Tài liệu AWS Security Hub</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>VM Import/Export</strong><br>
-        - Chuẩn bị máy ảo bằng VMware Workstation.<br>
-        - Tải máy ảo lên Amazon S3 và Import vào AWS.<br>
-        - Triển khai EC2 Instance từ AMI.<br>
-        - Thực hành Export máy ảo từ EC2 và AMI.
+        <strong>Tối ưu chi phí EC2 với Lambda</strong><br>
+        - Khởi tạo EC2 Instance và cấu hình hạ tầng mạng.<br>
+        - Gán Tag cho EC2 Instance và tạo IAM Role cho Lambda.<br>
+        - Tạo Lambda Function tự động bật/tắt EC2 Instance.<br>
+        - Kiểm tra trạng thái EC2 và thông báo qua Slack.<br>
+        - Dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>23/10/2026</td>
-      <td>23/10/2026</td>
+      <td>30/10/2026</td>
+      <td>30/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=Yr6oD4btfZg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=113">Video hướng dẫn VM Import/Export (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=Ipql97gmQjk&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=120">Video hướng dẫn VM Import/Export (2)</a><br>
-        <a href="https://aws.amazon.com/vi/storagegateway/">Tài liệu AWS Storage Gateway</a><br>
-        <a href="https://000014.awsfcaj.com/">Workshop VM Import/Export</a>
+        <a href="https://www.youtube.com/watch?v=esPRIj_zZSQ&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=161">Video hướng dẫn tối ưu EC2 với Lambda (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=HdcBW-eKJWk&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=170">Video hướng dẫn tối ưu EC2 với Lambda (2)</a><br>
+        <a href="https://aws.amazon.com/vi/blogs/aws/introducing-aws-lambda-managed-instances-serverless-simplicity-with-ec2-flexibility">AWS Blog – Lambda Managed Instances</a><br>
+        <a href="https://000022.awsfcaj.com/">Workshop tối ưu chi phí EC2</a>
       </td>
     </tr>
   </tbody>

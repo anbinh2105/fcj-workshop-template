@@ -2,19 +2,19 @@
 ---
 title: "Worklog Tuần 5"
 date: 2024-01-01
-weight: 1
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-<h3>Mục tiêu Tuần 5 (26/10/2026 - 30/10/2026)</h3>
+<h3>Mục tiêu Tuần 5 (02/11/2026 - 06/11/2026)</h3>
 
 <ul>
-  <li>Tìm hiểu và triển khai hệ thống lưu trữ Amazon FSx for Windows File Server.</li>
-  <li>Nâng cao kỹ năng quản lý dữ liệu, sao chép dữ liệu và tối ưu chi phí lưu trữ trên Amazon S3.</li>
-  <li>Tìm hiểu các dịch vụ bảo mật, quản lý danh tính và quyền truy cập trên AWS.</li>
-  <li>Thực hành giám sát, đánh giá bảo mật hệ thống với AWS Security Hub.</li>
-  <li>Tự động hóa việc bật, tắt EC2 Instance bằng AWS Lambda nhằm tối ưu chi phí sử dụng tài nguyên.</li>
+  <li>Tìm hiểu và thực hành quản lý tài nguyên AWS thông qua Tag và AWS Resource Groups.</li>
+  <li>Nâng cao kiến thức về AWS IAM, quản lý danh tính và kiểm soát quyền truy cập theo nguyên tắc đặc quyền tối thiểu.</li>
+  <li>Thực hành giới hạn quyền truy cập bằng IAM Permission Boundary và mã hóa dữ liệu với AWS KMS.</li>
+  <li>Xây dựng chính sách kiểm soát quyền truy cập theo địa chỉ IP và thời gian.</li>
+  <li>Thực hành cấp quyền cho ứng dụng truy cập các dịch vụ AWS thông qua IAM Role mà không cần sử dụng Access Key.</li>
 </ul>
 
 <h3>Các công việc cần triển khai trong tuần này:</h3>
@@ -33,96 +33,103 @@ pre: " <b> 1.5. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Amazon FSx for Windows File Server</strong><br>
-        - Khởi tạo hệ thống lưu trữ Amazon FSx theo mô hình Multi-AZ.<br>
-        - Tạo File Share và kết nối với EC2 Windows.<br>
-        - Kiểm tra hiệu suất đọc, ghi dữ liệu.<br>
-        - Cấu hình Data Deduplication, Shadow Copies và User Quotas.<br>
-        - Thực hành mở rộng dung lượng lưu trữ.<br>
-        - Dọn dẹp tài nguyên sau khi thực hành.
+        <strong>Quản lý tài nguyên bằng Tag và Resource Groups</strong><br>
+        - Tìm hiểu Tag và AWS Resource Groups.<br>
+        - Khởi tạo EC2 Instance và gán Tag cho tài nguyên.<br>
+        - Thực hành quản lý, phân loại và lọc tài nguyên theo Tag.<br>
+        - Sử dụng Tag thông qua AWS Management Console và AWS CLI.<br>
+        - Tạo Resource Group để quản lý tập trung các tài nguyên.<br>
+        - Kiểm tra và dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>26/10/2026</td>
-      <td>26/10/2026</td>
+      <td>02/11/2026</td>
+      <td>02/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=4tA3kOTx_Eo&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=125">Video hướng dẫn Amazon FSx (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=GPi_Bd-GdFI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=136">Video hướng dẫn Amazon FSx (2)</a><br>
-        <a href="https://aws.amazon.com/vi/fsx/windows/">Tài liệu Amazon FSx for Windows</a><br>
-        <a href="https://000025.awsfcaj.com/">Workshop Amazon FSx</a>
+        <a href="https://www.youtube.com/watch?v=ZQsPVBH8m78&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=171">Video hướng dẫn Tag và Resource Groups (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=igwP7gx91Cs&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=176">Video hướng dẫn Tag và Resource Groups (2)</a><br>
+        <a href="https://000027.awsfcaj.com/">Workshop Tag và Resource Groups</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Làm quen với Amazon S3</strong><br>
-        - Tạo S3 Bucket, tải lên và tải xuống dữ liệu.<br>
-        - Cấu hình quyền truy cập và quản lý dữ liệu bằng Versioning.<br>
-        - Thiết lập Lifecycle Rules để tối ưu chi phí lưu trữ.<br>
-        - Cấu hình Cross-Region Replication để sao chép dữ liệu giữa các Region.<br>
-        - Tích hợp Amazon CloudFront để phân phối nội dung.<br>
-        - Kiểm tra và dọn dẹp tài nguyên sau thực hành.
+        <strong>Quản lý quyền truy cập EC2 bằng Resource Tag và AWS IAM</strong><br>
+        - Tạo IAM User, IAM Policy và IAM Role.<br>
+        - Thiết lập quyền truy cập theo nguyên tắc đặc quyền tối thiểu.<br>
+        - Thực hành Switch Role và kiểm tra quyền truy cập EC2 tại Region Tokyo và North Virginia.<br>
+        - Kiểm thử tạo EC2 Instance theo điều kiện Resource Tag.<br>
+        - Kiểm tra quyền chỉnh sửa Tag và tính hiệu quả của IAM Policy.<br>
+        - Dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>27/10/2026</td>
-      <td>27/10/2026</td>
+      <td>03/11/2026</td>
+      <td>03/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=YPqB11Jhu8g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=137">Video hướng dẫn Amazon S3 (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=_O2mZKeFkGg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=149">Video hướng dẫn Amazon S3 (2)</a><br>
-        <a href="https://000057.awsfcaj.com/">Workshop Amazon S3</a>
+        <a href="https://www.youtube.com/watch?v=XXjEpIRWJBk&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=178">Video hướng dẫn Resource Tag và IAM (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=tyErYMeiZEM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=186">Video hướng dẫn Resource Tag và IAM (2)</a><br>
+        <a href="https://aws.amazon.com/vi/iam/">Tài liệu AWS IAM</a><br>
+        <a href="https://000028.awsfcaj.com/">Workshop Resource Tag và IAM</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Module 05 – Dịch vụ bảo mật trên AWS</strong><br>
-        - Tìm hiểu mô hình trách nhiệm chia sẻ (Shared Responsibility Model).<br>
-        - Tìm hiểu AWS IAM và cơ chế quản lý quyền truy cập.<br>
-        - Tìm hiểu Amazon Cognito để xác thực người dùng.<br>
-        - Tìm hiểu AWS Organizations và AWS IAM Identity Center.<br>
-        - Tìm hiểu AWS Key Management Service (KMS) để quản lý khóa mã hóa.<br>
-        - Tìm hiểu AWS Security Hub để giám sát và quản lý bảo mật hệ thống.
+        <strong>Quản lý quyền với IAM Permission Boundary</strong><br>
+        - Tạo IAM User, IAM Role và IAM Policy.<br>
+        - Thiết lập Permission Boundary để giới hạn quyền truy cập.<br>
+        - Kiểm tra và đánh giá hiệu quả phân quyền.<br><br>
+        <strong>Mã hóa dữ liệu với AWS KMS</strong><br>
+        - Tạo và cấu hình khóa mã hóa KMS.<br>
+        - Thiết lập mã hóa dữ liệu trên Amazon S3.<br>
+        - Kiểm tra quyền truy cập dữ liệu và nhật ký CloudTrail.<br>
+        - Dọn dẹp tài nguyên sau thực hành.
       </td>
-      <td>28/10/2026</td>
-      <td>28/10/2026</td>
+      <td>04/11/2026</td>
+      <td>04/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=tsobAlSg19g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=150">Video Module 05 – Bảo mật AWS (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=0SdpD2GPYz4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=157">Video Module 05 – Bảo mật AWS (2)</a>
+        <a href="https://www.youtube.com/watch?v=MDDYZKU4i6Y&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=187">Video hướng dẫn IAM Permission Boundary (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=nXd5FtaYU2A&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=190">Video hướng dẫn IAM Permission Boundary (2)</a><br>
+        <a href="https://aws.amazon.com/vi/blogs/security/when-and-where-to-use-iam-permissions-boundaries">AWS Blog – IAM Permissions Boundaries</a><br>
+        <a href="https://www.youtube.com/watch?v=XPUfX9proJg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=191">Video hướng dẫn AWS KMS (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=_EydymVG6UI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=201">Video hướng dẫn AWS KMS (2)</a><br>
+        <a href="https://000030.awsfcaj.com/">Workshop IAM Permission Boundary</a><br>
+        <a href="https://000033.awsfcaj.com/">Workshop AWS KMS</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Bắt đầu với AWS Security Hub</strong><br>
-        - Tìm hiểu AWS Security Hub và các tiêu chuẩn bảo mật.<br>
-        - Kích hoạt và cấu hình AWS Security Hub.<br>
-        - Tìm hiểu cơ chế tổng hợp và phân loại cảnh báo bảo mật.<br>
-        - Kiểm tra điểm tuân thủ của từng bộ tiêu chuẩn bảo mật.<br>
-        - Đánh giá các phát hiện và rủi ro bảo mật trong hệ thống.<br>
+        <strong>Kiểm soát quyền truy cập AWS IAM theo địa chỉ IP và thời gian</strong><br>
+        - Tạo IAM Group, IAM User và Admin Role.<br>
+        - Cấu hình IAM Policy giới hạn quyền truy cập theo địa chỉ IP và thời gian.<br>
+        - Thực hành Switch Role với các điều kiện đã thiết lập.<br>
+        - Kiểm tra và đánh giá hiệu quả của chính sách bảo mật.<br>
         - Dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>29/10/2026</td>
-      <td>29/10/2026</td>
+      <td>05/11/2026</td>
+      <td>05/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=YnLo4MgOXyA&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=158">Video hướng dẫn AWS Security Hub (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=jPmjicPl1js&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=160">Video hướng dẫn AWS Security Hub (2)</a><br>
-        <a href="https://aws.amazon.com/vi/security-hub/">Tài liệu AWS Security Hub</a>
+        <a href="https://www.youtube.com/watch?v=ptog1aBHeko&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=202">Video hướng dẫn IAM theo IP và thời gian (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=4aGhx5J46Yc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=209">Video hướng dẫn IAM theo IP và thời gian (2)</a><br>
+        <a href="https://www.ducxinh.com/techblog/huong-dan-chi-tiet-tao-iam-policy-tren-aws:-bao-mat-va-quan-ly-quyen-truy-cap">Tài liệu hướng dẫn IAM Policy</a><br>
+        <a href="https://000044.awsfcaj.com/">Workshop IAM theo IP và thời gian</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Tối ưu chi phí EC2 với Lambda</strong><br>
-        - Khởi tạo EC2 Instance và cấu hình hạ tầng mạng.<br>
-        - Gán Tag cho EC2 Instance và tạo IAM Role cho Lambda.<br>
-        - Tạo Lambda Function tự động bật/tắt EC2 Instance.<br>
-        - Kiểm tra trạng thái EC2 và thông báo qua Slack.<br>
-        - Dọn dẹp tài nguyên sau khi thực hành.
+        <strong>Cấp quyền cho ứng dụng truy cập dịch vụ AWS thông qua IAM Role</strong><br>
+        - Tìm hiểu IAM Role và EC2 Instance Profile.<br>
+        - Tạo IAM Policy và IAM Role cho EC2 Instance.<br>
+        - Gán IAM Role cho EC2 Instance.<br>
+        - Kiểm thử quyền truy cập dịch vụ AWS mà không cần sử dụng Access Key.<br>
+        - Kiểm tra hiệu quả phân quyền và dọn dẹp tài nguyên.
       </td>
-      <td>30/10/2026</td>
-      <td>30/10/2026</td>
+      <td>06/11/2026</td>
+      <td>06/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=esPRIj_zZSQ&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=161">Video hướng dẫn tối ưu EC2 với Lambda (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=HdcBW-eKJWk&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=170">Video hướng dẫn tối ưu EC2 với Lambda (2)</a><br>
-        <a href="https://aws.amazon.com/vi/blogs/aws/introducing-aws-lambda-managed-instances-serverless-simplicity-with-ec2-flexibility">AWS Blog – Lambda Managed Instances</a><br>
-        <a href="https://000022.awsfcaj.com/">Workshop tối ưu chi phí EC2</a>
+        <a href="https://www.youtube.com/watch?v=jk4dr_DYxWs&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=210">Video hướng dẫn IAM Role cho ứng dụng (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=wl4wIo7UR9Y&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=216">Video hướng dẫn IAM Role cho ứng dụng (2)</a><br>
+        <a href="https://aws.amazon.com/vi/blogs/security/how-to-use-the-passrole-permission-with-iam-roles/">AWS Blog – IAM PassRole</a><br>
+        <a href="https://000048.awsfcaj.com/">Workshop IAM Role cho ứng dụng</a>
       </td>
     </tr>
   </tbody>

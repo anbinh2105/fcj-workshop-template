@@ -1,19 +1,19 @@
 ---
 title: "Week 5 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-<h3>Week 5 Objectives (26/10/2026 - 30/10/2026)</h3>
+<h3>Week 5 Objectives (02/11/2026 - 06/11/2026)</h3>
 
 <ul>
-  <li>Explore and deploy Amazon FSx for Windows File Server storage.</li>
-  <li>Improve data management, replication, and storage cost optimization skills on Amazon S3.</li>
-  <li>Explore AWS security, identity management, and access control services.</li>
-  <li>Practice monitoring and assessing system security with AWS Security Hub.</li>
-  <li>Automate starting and stopping EC2 instances using AWS Lambda to optimize resource costs.</li>
+  <li>Explore and practice AWS resource management using tags and AWS Resource Groups.</li>
+  <li>Deepen knowledge of AWS IAM, identity management, and least-privilege access control.</li>
+  <li>Practice restricting access with IAM Permission Boundaries and encrypting data with AWS KMS.</li>
+  <li>Build access control policies based on IP address and time.</li>
+  <li>Practice granting applications access to AWS services through IAM roles without access keys.</li>
 </ul>
 
 <h3>Tasks to complete this week:</h3>
@@ -32,96 +32,103 @@ pre: " <b> 1.5. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Amazon FSx for Windows File Server</strong><br>
-        - Provision Amazon FSx storage in a Multi-AZ configuration.<br>
-        - Create a file share and connect it to a Windows EC2 instance.<br>
-        - Test data read and write performance.<br>
-        - Configure Data Deduplication, Shadow Copies, and User Quotas.<br>
-        - Practice expanding storage capacity.<br>
-        - Clean up resources after the lab.
+        <strong>Managing resources with Tags and Resource Groups</strong><br>
+        - Explore tags and AWS Resource Groups.<br>
+        - Provision an EC2 instance and assign resource tags.<br>
+        - Practice managing, categorizing, and filtering resources by tag.<br>
+        - Use tags through the AWS Management Console and AWS CLI.<br>
+        - Create a Resource Group for centralized resource management.<br>
+        - Verify and clean up resources after the lab.
       </td>
-      <td>26/10/2026</td>
-      <td>26/10/2026</td>
+      <td>02/11/2026</td>
+      <td>02/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=4tA3kOTx_Eo&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=125">Tutorial video Amazon FSx (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=GPi_Bd-GdFI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=136">Tutorial video Amazon FSx (2)</a><br>
-        <a href="https://aws.amazon.com/vi/fsx/windows/">Documentation: Amazon FSx for Windows</a><br>
-        <a href="https://000025.awsfcaj.com/">Workshop: Amazon FSx</a>
+        <a href="https://www.youtube.com/watch?v=ZQsPVBH8m78&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=171">Tutorial video Tags and Resource Groups (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=igwP7gx91Cs&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=176">Tutorial video Tags and Resource Groups (2)</a><br>
+        <a href="https://000027.awsfcaj.com/">Workshop: Tags and Resource Groups</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Getting started with Amazon S3</strong><br>
-        - Create an S3 bucket and upload and download data.<br>
-        - Configure access permissions and manage data using versioning.<br>
-        - Configure lifecycle rules to optimize storage costs.<br>
-        - Configure Cross-Region Replication to replicate data across Regions.<br>
-        - Integrate Amazon CloudFront for content delivery.<br>
-        - Verify and clean up resources after the lab.
+        <strong>Managing EC2 access using Resource Tags and AWS IAM</strong><br>
+        - Create an IAM user, IAM policy, and IAM role.<br>
+        - Configure access according to the principle of least privilege.<br>
+        - Practice switching roles and checking EC2 access in the Tokyo and Northern Virginia Regions.<br>
+        - Test EC2 instance creation under resource tag conditions.<br>
+        - Verify tag editing permissions and IAM policy effectiveness.<br>
+        - Clean up resources after the lab.
       </td>
-      <td>27/10/2026</td>
-      <td>27/10/2026</td>
+      <td>03/11/2026</td>
+      <td>03/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=YPqB11Jhu8g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=137">Tutorial video Amazon S3 (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=_O2mZKeFkGg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=149">Tutorial video Amazon S3 (2)</a><br>
-        <a href="https://000057.awsfcaj.com/">Workshop: Amazon S3</a>
+        <a href="https://www.youtube.com/watch?v=XXjEpIRWJBk&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=178">Tutorial video Resource Tags and IAM (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=tyErYMeiZEM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=186">Tutorial video Resource Tags and IAM (2)</a><br>
+        <a href="https://aws.amazon.com/vi/iam/">Documentation: AWS IAM</a><br>
+        <a href="https://000028.awsfcaj.com/">Workshop: Resource Tags and IAM</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Module 05 – AWS Security Services</strong><br>
-        - Explore the Shared Responsibility Model.<br>
-        - Explore AWS IAM and access management mechanisms.<br>
-        - Explore Amazon Cognito for user authentication.<br>
-        - Explore AWS Organizations and AWS IAM Identity Center.<br>
-        - Explore AWS Key Management Service (KMS) for encryption key management.<br>
-        - Explore AWS Security Hub for system security monitoring and management.
+        <strong>Managing permissions with IAM Permission Boundaries</strong><br>
+        - Create an IAM user, IAM role, and IAM policy.<br>
+        - Configure a Permission Boundary to restrict access permissions.<br>
+        - Test and assess access control effectiveness.<br><br>
+        <strong>Encrypting data with AWS KMS</strong><br>
+        - Create and configure a KMS encryption key.<br>
+        - Configure data encryption on Amazon S3.<br>
+        - Check data access permissions and CloudTrail logs.<br>
+        - Clean up resources after the lab.
       </td>
-      <td>28/10/2026</td>
-      <td>28/10/2026</td>
+      <td>04/11/2026</td>
+      <td>04/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=tsobAlSg19g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=150">Module video 05 – AWS Security (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=0SdpD2GPYz4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=157">Module video 05 – AWS Security (2)</a>
+        <a href="https://www.youtube.com/watch?v=MDDYZKU4i6Y&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=187">Tutorial video IAM Permission Boundary (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=nXd5FtaYU2A&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=190">Tutorial video IAM Permission Boundary (2)</a><br>
+        <a href="https://aws.amazon.com/vi/blogs/security/when-and-where-to-use-iam-permissions-boundaries">AWS Blog – IAM Permissions Boundaries</a><br>
+        <a href="https://www.youtube.com/watch?v=XPUfX9proJg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=191">Tutorial video AWS KMS (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=_EydymVG6UI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=201">Tutorial video AWS KMS (2)</a><br>
+        <a href="https://000030.awsfcaj.com/">Workshop: IAM Permission Boundary</a><br>
+        <a href="https://000033.awsfcaj.com/">Workshop: AWS KMS</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Getting started with AWS Security Hub</strong><br>
-        - Explore AWS Security Hub and security standards.<br>
-        - Enable and configure AWS Security Hub.<br>
-        - Explore security finding aggregation and classification.<br>
-        - Review compliance scores for each security standard.<br>
-        - Assess security findings and risks in the system.<br>
+        <strong>Controlling AWS IAM access by IP address and time</strong><br>
+        - Create an IAM group, IAM user, and admin role.<br>
+        - Configure an IAM policy restricting access by IP address and time.<br>
+        - Practice switching roles under the configured conditions.<br>
+        - Test and assess the security policy's effectiveness.<br>
         - Clean up resources after the lab.
       </td>
-      <td>29/10/2026</td>
-      <td>29/10/2026</td>
+      <td>05/11/2026</td>
+      <td>05/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=YnLo4MgOXyA&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=158">Tutorial video AWS Security Hub (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=jPmjicPl1js&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=160">Tutorial video AWS Security Hub (2)</a><br>
-        <a href="https://aws.amazon.com/vi/security-hub/">Documentation: AWS Security Hub</a>
+        <a href="https://www.youtube.com/watch?v=ptog1aBHeko&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=202">Tutorial video IAM by IP and time (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=4aGhx5J46Yc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=209">Tutorial video IAM by IP and time (2)</a><br>
+        <a href="https://www.ducxinh.com/techblog/huong-dan-chi-tiet-tao-iam-policy-tren-aws:-bao-mat-va-quan-ly-quyen-truy-cap">Guide IAM Policy</a><br>
+        <a href="https://000044.awsfcaj.com/">Workshop: IAM by IP and time</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Optimizing EC2 costs with Lambda</strong><br>
-        - Provision an EC2 instance and configure network infrastructure.<br>
-        - Tag the EC2 instance and create an IAM role for Lambda.<br>
-        - Create a Lambda function to automatically start and stop the EC2 instance.<br>
-        - Check EC2 status and notifications via Slack.<br>
-        - Clean up resources after the lab.
+        <strong>Granting applications AWS service access through IAM roles</strong><br>
+        - Explore IAM roles and EC2 instance profiles.<br>
+        - Create an IAM policy and IAM role for an EC2 instance.<br>
+        - Attach the IAM role to the EC2 instance.<br>
+        - Test AWS service access without using access keys.<br>
+        - Verify access control effectiveness and clean up resources.
       </td>
-      <td>30/10/2026</td>
-      <td>30/10/2026</td>
+      <td>06/11/2026</td>
+      <td>06/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=esPRIj_zZSQ&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=161">Tutorial video EC2 optimization with Lambda (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=HdcBW-eKJWk&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=170">Tutorial video EC2 optimization with Lambda (2)</a><br>
-        <a href="https://aws.amazon.com/vi/blogs/aws/introducing-aws-lambda-managed-instances-serverless-simplicity-with-ec2-flexibility">AWS Blog – Lambda Managed Instances</a><br>
-        <a href="https://000022.awsfcaj.com/">Workshop: EC2 cost optimization</a>
+        <a href="https://www.youtube.com/watch?v=jk4dr_DYxWs&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=210">Tutorial video IAM Role for applications (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=wl4wIo7UR9Y&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=216">Tutorial video IAM Role for applications (2)</a><br>
+        <a href="https://aws.amazon.com/vi/blogs/security/how-to-use-the-passrole-permission-with-iam-roles/">AWS Blog – IAM PassRole</a><br>
+        <a href="https://000048.awsfcaj.com/">Workshop: IAM Role for applications</a>
       </td>
     </tr>
   </tbody>

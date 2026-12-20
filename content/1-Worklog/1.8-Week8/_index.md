@@ -1,19 +1,18 @@
 ---
 title: "Week 8 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-<h3>Week 8 Objectives (16/11/2026 - 20/11/2026)</h3>
+<h3>Week 8 Objectives (23/11/2026 - 27/11/2026)</h3>
 
 <ul>
-  <li>Deepen knowledge of Amazon DynamoDB, query techniques, data modeling, and backup and recovery mechanisms.</li>
-  <li>Practice building databases, analyzing costs, and assessing AWS resource usage.</li>
-  <li>Improve skills using Amazon DynamoDB through AWS CLI, AWS Management Console, and AWS SDK.</li>
-  <li>Explore building a Data Lake and assessing, cleaning, and transforming data using AWS Glue DataBrew.</li>
-  <li>Study the overall architecture of the Spotify Data Analytics &amp; AI Insights Workshop, Event-Driven and Serverless architectures, and system data flows.</li>
+  <li>Explore AWS services and tools used in the Workshop architecture.</li>
+  <li>Prepare the development environment, Spotify dataset, and resource access permissions.</li>
+  <li>Build the data storage layer on Amazon S3.</li>
+  <li>Implement an Event-Driven Serverless data ingestion and processing workflow.</li>
 </ul>
 
 <h3>Tasks to complete this week:</h3>
@@ -32,94 +31,82 @@ pre: " <b> 1.8. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Amazon DynamoDB Immersion – Advanced DynamoDB Management and Operations</strong><br>
-        - Practice Query, Scan, Transactions, and Global Secondary Indexes (GSI).<br>
-        - Configure data backup and recovery.<br>
-        - Explore advanced data modeling patterns in DynamoDB.<br>
-        - Explore Global Tables and Serverless Event-Driven architectures.<br>
-        - Verify and clean up resources after the lab.
+        <strong>Exploring services and tools in the architecture</strong><br>
+        - Explore Amazon S3, Amazon SQS, AWS Lambda, and Amazon DynamoDB.<br>
+        - Explore AWS Glue, Amazon Athena, and Amazon Bedrock.<br>
+        - Explore Amazon Cognito, API Gateway, AWS Amplify, and GitHub Actions.<br>
+        - Identify the roles and relationships of the system components.
       </td>
-      <td>16/11/2026</td>
-      <td>16/11/2026</td>
+      <td>23/11/2026</td>
+      <td>23/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=kTroCGJwA3g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=262">Advanced DynamoDB Immersion video (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=F3fvIgeetGw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=264">Advanced DynamoDB Immersion video (2)</a><br>
-        <a href="https://aws.amazon.com/vi/dynamodb/integrations/">Integration documentation for Amazon DynamoDB</a><br>
-        <a href="https://000039.awsfcaj.com/">Workshop: DynamoDB Immersion</a>
+        <a href="https://docs.aws.amazon.com/">Documentation: AWS Documentation</a><br>
+        <a href="https://aws.amazon.com/serverless/">Documentation: AWS Serverless</a><br>
+        <a href="https://aws.amazon.com/big-data/">Documentation: AWS Big Data</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Building a database and analyzing AWS costs</strong><br>
-        - Prepare and build a database.<br>
-        - Verify data in the tables.<br>
-        - Practice querying and analyzing AWS usage costs.<br>
-        - Explore tagging and cost allocation.<br>
-        - Analyze resource usage and run additional queries.<br>
-        - Clean up resources after the lab.
+        <strong>Preparing the environment and data</strong><br>
+        - Configure the development environment and AWS CLI.<br>
+        - Initialize a GitHub repository and organize the project directory structure.<br>
+        - Prepare the Spotify dataset, including Artists, Tracks, and Albums.<br>
+        - Verify the structure, format, and attributes of the input data.
       </td>
-      <td>17/11/2026</td>
-      <td>17/11/2026</td>
+      <td>24/11/2026</td>
+      <td>24/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=nSTriu7uWu0&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=265">Database building and cost analysis video (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=ggFZt2JGIeM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=272">Database building and cost analysis video (2)</a><br>
-        <a href="https://aws.amazon.com/vi/what-is/database-analytics/">Documentation: AWS Database Analytics</a><br>
-        <a href="https://000040.awsfcaj.com/">Workshop: AWS cost analysis</a>
+        <a href="https://docs.aws.amazon.com/cli/">Documentation: AWS CLI</a><br>
+        Spotify dataset for the Workshop
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Working with Amazon DynamoDB</strong><br>
-        - Use AWS CloudShell and AWS CLI to work with the database.<br>
-        - Practice creating tables, managing, and querying data through AWS Management Console.<br>
-        - Use AWS SDK to connect applications to and interact with the database.<br>
-        - Compare operations through CLI, Console, and SDK.
+        <strong>Configuring IAM and the data storage layer</strong><br>
+        - Create IAM roles and IAM policies for AWS services.<br>
+        - Configure access according to the principle of least privilege.<br>
+        - Create S3 buckets for Raw, Curated, and Reports data storage.<br>
+        - Configure security and organize the data storage structure.
       </td>
-      <td>18/11/2026</td>
-      <td>18/11/2026</td>
+      <td>25/11/2026</td>
+      <td>25/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=cqczgtnvHjc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=273">Operations video: DynamoDB (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=gjY6l4elopw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=275">Operations video: DynamoDB (2)</a><br>
-        <a href="https://aws.amazon.com/vi/dynamodb/">Documentation: Amazon DynamoDB</a><br>
-        <a href="https://000060.awsfcaj.com/">Workshop: DynamoDB operations</a>
+        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Documentation: AWS IAM</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Documentation: Amazon S3</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Building a Data Lake and processing data on AWS</strong><br>
-        - Provision an AWS Cloud9 environment.<br>
-        - Download a sample dataset and upload it to Amazon S3.<br>
-        - Configure AWS Glue DataBrew.<br>
-        - Perform data profiling and quality assessment.<br>
-        - Practice cleaning and transforming data (Clean &amp; Transform Data).
+        <strong>Building event ingestion and status management</strong><br>
+        - Create an Amazon DynamoDB table to store data information and processing status.<br>
+        - Create an Amazon SQS ingestion queue and Dead Letter Queue (DLQ).<br>
+        - Configure S3 Event Notifications to send events when new data is uploaded.<br>
+        - Verify message ingestion from Amazon S3.
       </td>
-      <td>19/11/2026</td>
-      <td>19/11/2026</td>
+      <td>26/11/2026</td>
+      <td>26/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=rFr23_roN1s&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=276">Data Lake and AWS Glue DataBrew (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=O-xRfw94xlY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=281">Data Lake and AWS Glue DataBrew (2)</a><br>
-        <a href="https://aws.amazon.com/vi/glue/features/databrew/">Documentation: AWS Glue DataBrew</a><br>
-        <a href="https://aws.amazon.com/vi/big-data/datalakes-and-analytics/datalakes/">Documentation: AWS Data Lakes</a><br>
-        <a href="https://000070.awsfcaj.com/">Workshop: Data Lake and DataBrew</a>
+        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Documentation: AWS IAM</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Documentation: Amazon S3</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Studying the Spotify Data Analytics &amp; AI Insights architecture</strong><br>
-        - Explore the overall architecture of the Spotify Workshop – Event-Driven Serverless Data Analytics on AWS.<br>
-        - Explore Event-Driven Architecture and Serverless Architecture.<br>
-        - Analyze AWS service roles and the system's data ingestion, processing, storage, analysis, and visualization flows.
+        <strong>Building an ETL data processing workflow</strong><br>
+        - Build an AWS Lambda ETL function to consume data from an Amazon SQS queue.<br>
+        - Validate, clean, and standardize Spotify data.<br>
+        - Convert data from CSV to Parquet.<br>
+        - Store processed data in S3 Curated and update status in DynamoDB.
       </td>
-      <td>20/11/2026</td>
-      <td>20/11/2026</td>
+      <td>27/11/2026</td>
+      <td>27/11/2026</td>
       <td>
-        <a href="https://aws.amazon.com/architecture/">Documentation: AWS Architecture</a><br>
-        <a href="https://aws.amazon.com/event-driven-architecture/">Documentation: Event-Driven Architecture</a><br>
-        <a href="https://aws.amazon.com/serverless/">Documentation: Serverless on AWS</a>
+        <a href="https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html">Documentation: AWS Lambda with Amazon SQS</a><br>
+        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/index.html">Documentation: Boto3 SDK</a>
       </td>
     </tr>
   </tbody>

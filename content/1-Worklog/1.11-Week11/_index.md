@@ -1,115 +1,121 @@
 ---
 title: "Week 11 Worklog"
 date: 2024-01-01
-weight: 2
+weight: 11
 chapter: false
-pre: " <b> 1.11. </b> "
+pre: "<b> 1.11 </b> "
 ---
 
-<h3>Week 11 Objectives (07/12/2026 - 11/12/2026)</h3>
+<h3>Week 11 Objectives (14/12/2026 - 18/12/2026)</h3>
 
 <ul>
-  <li>Complete the data analytics layer and integrate Amazon Bedrock to generate AI Insights.</li>
-  <li>Build user authentication and authorization using Amazon Cognito.</li>
-  <li>Implement APIs for data upload, status tracking, and retrieval of analytics results.</li>
-  <li>Build a Web Application interface and a Spotify data visualization Dashboard.</li>
-  <li>Integrate the system's Backend and Frontend components.</li>
+<li>Deploy the Web Application on AWS Amplify and set up CI/CD using GitHub Actions.</li>
+<li>Configure system monitoring, error notifications, security management, and AWS cost controls.</li>
+<li>Test the entire system and complete the Spotify Data Analytics &amp; AI Insights Workshop documentation.</li>
+<li>Complete the personal template and compile worklogs, technical articles, and events attended during First Cloud Journey.</li>
+<li>Review content and interface and complete final internship tasks.</li>
 </ul>
 
 <h3>Tasks to complete this week:</h3>
 
 <table>
-  <thead>
-    <tr>
-      <th>DAY</th>
-      <th>WORK ACTIVITIES</th>
-      <th>START DATE</th>
-      <th>END DATE</th>
-      <th>REFERENCES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>2</td>
-      <td>
-        <strong>Integrating AI Insights and storing analytics reports</strong><br>
-        - Integrate Amazon Bedrock with the AWS Lambda Analytics Worker.<br>
-        - Use Amazon Athena analysis results to generate AI Insights reports.<br>
-        - Refine prompts and review AI-generated content.<br>
-        - Store analytics results and AI Insights as JSON in S3 Reports.
-      </td>
-      <td>07/12/2026</td>
-      <td>07/12/2026</td>
-      <td>
-        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/">Documentation: Amazon Bedrock User Guide</a><br>
-        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-runtime.html">Documentation: Boto3 – Bedrock Runtime</a>
-      </td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>
-        <strong>Building user authentication and authorization</strong><br>
-        - Create and configure an Amazon Cognito User Pool.<br>
-        - Configure an App Client and user authentication.<br>
-        - Create Admin and Analyst user groups.<br>
-        - Test sign-in and system access permissions.
-      </td>
-      <td>08/12/2026</td>
-      <td>08/12/2026</td>
-      <td>
-        <a href="https://aws.amazon.com/cognito/">Documentation: Amazon Cognito</a><br>
-        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Documentation: Amazon Cognito Developer Guide</a>
-      </td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>
-        <strong>Building system APIs</strong><br>
-        - Create an Amazon API Gateway HTTP API and integrate AWS Lambda.<br>
-        - Configure a JWT Authorizer to authenticate user requests.<br>
-        - Build an API to generate Presigned URLs for uploads to Amazon S3.<br>
-        - Build APIs for checking Job Status, submitting analytics requests, and retrieving reports.<br>
-        - Test APIs and user access permissions.
-      </td>
-      <td>09/12/2026</td>
-      <td>09/12/2026</td>
-      <td>
-        <a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/">Documentation: Amazon API Gateway Developer Guide</a><br>
-        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html">Documentation: Amazon S3 Presigned URL</a>
-      </td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>
-        <strong>Building the Web Application interface</strong><br>
-        - Initialize and organize the Frontend using React.<br>
-        - Build a sign-in interface and manage user authentication sessions.<br>
-        - Build a feature to upload Spotify data files.<br>
-        - Integrate the interface with Amazon Cognito and API Gateway.<br>
-        - Build a data processing status monitoring interface.
-      </td>
-      <td>10/12/2026</td>
-      <td>10/12/2026</td>
-      <td>
-        <a href="https://react.dev/learn">Documentation: React</a><br>
-        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Documentation: Amazon Cognito Developer Guide</a>
-      </td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>
-        <strong>Building a Spotify data analytics Dashboard</strong><br>
-        - Build components displaying KPI metrics.<br>
-        - Design Top Artists, Top Tracks, and release trend charts using Chart.js.<br>
-        - Build an interface to display AI Insights reports.<br>
-        - Integrate Backend analytics results into the Dashboard.<br>
-        - Test and refine the data visualization interface.
-      </td>
-      <td>11/12/2026</td>
-      <td>11/12/2026</td>
-      <td>
-        <a href="https://www.chartjs.org/docs/latest/">Documentation: Chart.js</a>
-      </td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th>DAY</th>
+<th>WORK ACTIVITIES</th>
+<th>START DATE</th>
+<th>END DATE</th>
+<th>REFERENCES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>
+<strong>Deploying the Web Application and building CI/CD</strong><br>
+- Deploy the Web Application to AWS Amplify Hosting.<br>
+- Configure the connection between the GitHub repository and AWS Amplify.<br>
+- Configure GitHub Actions for Frontend build, test, and deployment.<br>
+- Verify application accessibility after deployment.<br>
+- Verify connectivity between the Frontend and AWS Backend services.
+</td>
+<td>14/12/2026</td>
+<td>14/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/amplify/" target="_blank" rel="noopener noreferrer">Documentation: AWS Amplify</a><br>
+<a href="https://docs.aws.amazon.com/amplify/latest/userguide/" target="_blank" rel="noopener noreferrer">Documentation: AWS Amplify User Guide</a>
+</td>
+</tr>
+<tr>
+<td>3</td>
+<td>
+<strong>System monitoring, security, and cost management</strong><br>
+- Configure Amazon CloudWatch to monitor logs, metrics, and alarms.<br>
+- Configure Amazon SNS to send error notifications.<br>
+- Configure AWS Budgets to track and alert on resource costs.<br>
+- Review IAM roles, IAM policies, and inter-service access permissions.<br>
+- Verify user authentication and authorization mechanisms in the system.
+</td>
+<td>15/12/2026</td>
+<td>15/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/cloudwatch/" target="_blank" rel="noopener noreferrer">Documentation: Amazon CloudWatch</a><br>
+<a href="https://aws.amazon.com/aws-cost-management/aws-budgets/" target="_blank" rel="noopener noreferrer">Documentation: AWS Budgets</a><br>
+<a href="https://aws.amazon.com/iam/" target="_blank" rel="noopener noreferrer">Documentation: AWS IAM</a>
+</td>
+</tr>
+<tr>
+<td>4</td>
+<td>
+<strong>Testing and completing the Workshop</strong><br>
+- Test the end-to-end flow from sign-in and data upload through ETL, analytics, and Dashboard display.<br>
+- Verify Athena query results and AI Insights report content.<br>
+- Review error scenarios and resolve identified issues.<br>
+- Finalize the overall Workshop architecture diagram.<br>
+- Capture screenshots, complete deployment documentation, and clean up resources.
+</td>
+<td>16/12/2026</td>
+<td>16/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/architecture/" target="_blank" rel="noopener noreferrer">Documentation: AWS Architecture</a><br>
+<a href="https://aws.amazon.com/architecture/icons/" target="_blank" rel="noopener noreferrer">AWS Architecture Icons</a>
+</td>
+</tr>
+<tr>
+<td>5</td>
+<td>
+<strong>Completing personal content</strong><br>
+- Update personal introduction and internship objectives for First Cloud Journey.<br>
+- Compile and complete worklogs for all 12 internship weeks.<br>
+- Complete the list of published technical blog posts.<br>
+- Compile content and images from events attended.<br>
+- Complete Workshop content and integrate links into the personal template.<br>
+- Complete Self-Evaluation and Sharing and Feedback sections.
+</td>
+<td>17/12/2026</td>
+<td>17/12/2026</td>
+<td>
+<a href="https://hcm-rules.awsfcaj.com/project/content" target="_blank" rel="noopener noreferrer">First Cloud Journey – Project Content Guidelines</a><br>
+<a href="https://anbinh2105.github.io/fcj-workshop-template/" target="_blank" rel="noopener noreferrer">Personal Internship Website</a>
+</td>
+</tr>
+<tr>
+<td>6</td>
+<td>
+<strong>Reviewing the personal template and summarizing the internship</strong><br>
+- Review and complete the personal template in Vietnamese and English.<br>
+- Proofread spelling, layout, images, tables, and reference links.<br>
+- Test Hugo language switching and page navigation.<br>
+- Publish the final personal template version to GitHub.<br>
+- Check the website interface and accessibility of published content.<br>
+- Summarize the knowledge, skills, and experience gained during the internship.
+</td>
+<td>18/12/2026</td>
+<td>18/12/2026</td>
+<td>
+<a href="https://gohugo.io/documentation/" target="_blank" rel="noopener noreferrer">Hugo Documentation</a><br>
+<a href="https://anbinh2105.github.io/fcj-workshop-template/" target="_blank" rel="noopener noreferrer">Personal Internship Website</a>
+</td>
+</tr>
+</tbody>
 </table>

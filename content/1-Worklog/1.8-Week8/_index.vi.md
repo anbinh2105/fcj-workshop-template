@@ -2,19 +2,18 @@
 ---
 title: "Worklog Tuần 8"
 date: 2024-01-01
-weight: 1
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-<h3>Mục tiêu Tuần 8 (16/11/2026 - 20/11/2026)</h3>
+<h3>Mục tiêu Tuần 8 (23/11/2026 - 27/11/2026)</h3>
 
 <ul>
-  <li>Nâng cao kiến thức về Amazon DynamoDB, các kỹ thuật truy vấn, thiết kế dữ liệu và cơ chế sao lưu, phục hồi.</li>
-  <li>Thực hành xây dựng cơ sở dữ liệu, phân tích chi phí và đánh giá mức độ sử dụng tài nguyên AWS.</li>
-  <li>Nâng cao kỹ năng thao tác với Amazon DynamoDB thông qua AWS CLI, AWS Management Console và AWS SDK.</li>
-  <li>Tìm hiểu quy trình xây dựng Data Lake, đánh giá chất lượng, làm sạch và chuyển đổi dữ liệu bằng AWS Glue DataBrew.</li>
-  <li>Nghiên cứu kiến trúc tổng thể của Workshop Spotify Data Analytics &amp; AI Insights, tìm hiểu mô hình Event-Driven Architecture, Serverless Architecture và phân tích luồng xử lý dữ liệu trong hệ thống.</li>
+  <li>Tìm hiểu các dịch vụ AWS và công cụ được sử dụng trong kiến trúc Workshop.</li>
+  <li>Chuẩn bị môi trường phát triển, bộ dữ liệu Spotify và cấu hình quyền truy cập tài nguyên.</li>
+  <li>Xây dựng tầng lưu trữ dữ liệu trên Amazon S3.</li>
+  <li>Triển khai quy trình tiếp nhận và xử lý dữ liệu theo mô hình Event-Driven Serverless.</li>
 </ul>
 
 <h3>Các công việc cần triển khai trong tuần này:</h3>
@@ -33,94 +32,82 @@ pre: " <b> 1.8. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Amazon DynamoDB Immersion – Quản lý và khai thác DynamoDB nâng cao</strong><br>
-        - Thực hành Query, Scan, Transactions và Global Secondary Index (GSI).<br>
-        - Thiết lập sao lưu và phục hồi dữ liệu.<br>
-        - Tìm hiểu các mẫu thiết kế dữ liệu nâng cao trong DynamoDB.<br>
-        - Tìm hiểu Global Tables và kiến trúc Serverless Event-Driven.<br>
-        - Kiểm tra và dọn dẹp tài nguyên sau thực hành.
+        <strong>Tìm hiểu các dịch vụ và công cụ trong kiến trúc</strong><br>
+        - Tìm hiểu Amazon S3, Amazon SQS, AWS Lambda và Amazon DynamoDB.<br>
+        - Tìm hiểu AWS Glue, Amazon Athena và Amazon Bedrock.<br>
+        - Tìm hiểu Amazon Cognito, API Gateway, AWS Amplify và GitHub Actions.<br>
+        - Xác định vai trò và mối liên hệ giữa các thành phần trong hệ thống.
       </td>
-      <td>16/11/2026</td>
-      <td>16/11/2026</td>
+      <td>23/11/2026</td>
+      <td>23/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=kTroCGJwA3g&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=262">Video DynamoDB Immersion nâng cao (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=F3fvIgeetGw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=264">Video DynamoDB Immersion nâng cao (2)</a><br>
-        <a href="https://aws.amazon.com/vi/dynamodb/integrations/">Tài liệu tích hợp Amazon DynamoDB</a><br>
-        <a href="https://000039.awsfcaj.com/">Workshop DynamoDB Immersion</a>
+        <a href="https://docs.aws.amazon.com/">Tài liệu AWS Documentation</a><br>
+        <a href="https://aws.amazon.com/serverless/">Tài liệu AWS Serverless</a><br>
+        <a href="https://aws.amazon.com/big-data/">Tài liệu AWS Big Data</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Xây dựng cơ sở dữ liệu và phân tích chi phí AWS</strong><br>
-        - Chuẩn bị và xây dựng cơ sở dữ liệu.<br>
-        - Kiểm tra dữ liệu trong các bảng.<br>
-        - Thực hành truy vấn và phân tích chi phí sử dụng AWS.<br>
-        - Tìm hiểu Tagging và Cost Allocation để phân bổ chi phí.<br>
-        - Phân tích mức độ sử dụng tài nguyên và thực hiện các truy vấn bổ sung.<br>
-        - Dọn dẹp tài nguyên sau khi thực hành.
+        <strong>Chuẩn bị môi trường và dữ liệu</strong><br>
+        - Cấu hình môi trường phát triển và AWS CLI.<br>
+        - Khởi tạo GitHub Repository và tổ chức cấu trúc thư mục dự án.<br>
+        - Chuẩn bị bộ dữ liệu Spotify gồm Artists, Tracks và Albums.<br>
+        - Kiểm tra cấu trúc, định dạng và các thuộc tính của dữ liệu đầu vào.
       </td>
-      <td>17/11/2026</td>
-      <td>17/11/2026</td>
+      <td>24/11/2026</td>
+      <td>24/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=nSTriu7uWu0&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=265">Video xây dựng CSDL và phân tích chi phí (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=ggFZt2JGIeM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=272">Video xây dựng CSDL và phân tích chi phí (2)</a><br>
-        <a href="https://aws.amazon.com/vi/what-is/database-analytics/">Tài liệu AWS Database Analytics</a><br>
-        <a href="https://000040.awsfcaj.com/">Workshop phân tích chi phí AWS</a>
+        <a href="https://docs.aws.amazon.com/cli/">Tài liệu AWS CLI</a><br>
+        Bộ dữ liệu Spotify của Workshop
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Thao tác với Amazon DynamoDB</strong><br>
-        - Sử dụng AWS CloudShell và AWS CLI để thao tác với cơ sở dữ liệu.<br>
-        - Thực hành tạo bảng, quản lý và truy vấn dữ liệu thông qua AWS Management Console.<br>
-        - Sử dụng AWS SDK để kết nối và tương tác với cơ sở dữ liệu từ ứng dụng.<br>
-        - So sánh các phương thức thao tác thông qua CLI, Console và SDK.
+        <strong>Thiết lập IAM và tầng lưu trữ dữ liệu</strong><br>
+        - Tạo IAM Role và IAM Policy cho các dịch vụ AWS.<br>
+        - Thiết lập quyền truy cập theo nguyên tắc đặc quyền tối thiểu.<br>
+        - Tạo các S3 Bucket phục vụ lưu trữ dữ liệu Raw, Curated và Reports.<br>
+        - Cấu hình bảo mật và tổ chức cấu trúc lưu trữ dữ liệu.
       </td>
-      <td>18/11/2026</td>
-      <td>18/11/2026</td>
+      <td>25/11/2026</td>
+      <td>25/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=cqczgtnvHjc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=273">Video thao tác DynamoDB (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=gjY6l4elopw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=275">Video thao tác DynamoDB (2)</a><br>
-        <a href="https://aws.amazon.com/vi/dynamodb/">Tài liệu Amazon DynamoDB</a><br>
-        <a href="https://000060.awsfcaj.com/">Workshop thao tác DynamoDB</a>
+        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Tài liệu AWS IAM</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Tài liệu Amazon S3</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Xây dựng Data Lake và xử lý dữ liệu trên AWS</strong><br>
-        - Khởi tạo môi trường AWS Cloud9.<br>
-        - Tải bộ dữ liệu mẫu và đưa dữ liệu lên Amazon S3.<br>
-        - Thiết lập AWS Glue DataBrew.<br>
-        - Thực hiện phân tích và đánh giá chất lượng dữ liệu (Data Profiling).<br>
-        - Thực hành làm sạch và chuyển đổi dữ liệu (Clean &amp; Transform Data).
+        <strong>Xây dựng cơ chế tiếp nhận sự kiện và quản lý trạng thái</strong><br>
+        - Tạo Amazon DynamoDB Table để lưu trữ thông tin và trạng thái xử lý dữ liệu.<br>
+        - Tạo Amazon SQS Ingestion Queue và Dead Letter Queue (DLQ).<br>
+        - Cấu hình S3 Event Notification để gửi sự kiện khi dữ liệu mới được tải lên.<br>
+        - Kiểm tra khả năng tiếp nhận thông điệp từ Amazon S3.
       </td>
-      <td>19/11/2026</td>
-      <td>19/11/2026</td>
+      <td>26/11/2026</td>
+      <td>26/11/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=rFr23_roN1s&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=276">Video Data Lake và AWS Glue DataBrew (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=O-xRfw94xlY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=281">Video Data Lake và AWS Glue DataBrew (2)</a><br>
-        <a href="https://aws.amazon.com/vi/glue/features/databrew/">Tài liệu AWS Glue DataBrew</a><br>
-        <a href="https://aws.amazon.com/vi/big-data/datalakes-and-analytics/datalakes/">Tài liệu AWS Data Lakes</a><br>
-        <a href="https://000070.awsfcaj.com/">Workshop Data Lake và DataBrew</a>
+        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Tài liệu AWS IAM</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Tài liệu Amazon S3</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Nghiên cứu kiến trúc Spotify Data Analytics &amp; AI Insights</strong><br>
-        - Tìm hiểu kiến trúc tổng thể của Workshop Spotify – Event-Driven Serverless Data Analytics on AWS.<br>
-        - Tìm hiểu mô hình Event-Driven Architecture và Serverless Architecture.<br>
-        - Phân tích vai trò của các dịch vụ AWS và luồng thu thập, xử lý, lưu trữ, phân tích và trực quan hóa dữ liệu trong hệ thống.
+        <strong>Xây dựng quy trình xử lý dữ liệu ETL</strong><br>
+        - Xây dựng AWS Lambda ETL để tiếp nhận dữ liệu từ hàng đợi Amazon SQS.<br>
+        - Thực hiện kiểm tra, làm sạch và chuẩn hóa dữ liệu Spotify.<br>
+        - Chuyển đổi dữ liệu từ định dạng CSV sang Parquet.<br>
+        - Lưu trữ dữ liệu đã xử lý vào S3 Curated và cập nhật trạng thái trên DynamoDB.
       </td>
-      <td>20/11/2026</td>
-      <td>20/11/2026</td>
+      <td>27/11/2026</td>
+      <td>27/11/2026</td>
       <td>
-        <a href="https://aws.amazon.com/architecture/">Tài liệu AWS Architecture</a><br>
-        <a href="https://aws.amazon.com/event-driven-architecture/">Tài liệu Event-Driven Architecture</a><br>
-        <a href="https://aws.amazon.com/serverless/">Tài liệu Serverless trên AWS</a>
+        <a href="https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html">Tài liệu AWS Lambda với Amazon SQS</a><br>
+        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/index.html">Tài liệu Boto3 SDK</a>
       </td>
     </tr>
   </tbody>

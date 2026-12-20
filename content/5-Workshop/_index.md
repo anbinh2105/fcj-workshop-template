@@ -1,31 +1,38 @@
 ---
-title: "Workshop"
-date: 2024-01-01
+title: "5. Workshop"
 weight: 5
-chapter: false
-pre: " <b> 5. </b> "
+translationKey: "spotify-workshop"
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+{{< workshopstyle >}}
 
-#### Overview
+## SPOTIFY EVENT-DRIVEN SERVERLESS DATA ANALYTICS & INSIGHTS ON AWS
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+### Overview
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+This workshop walks through building an AWS **serverless, event-driven** pipeline for Spotify datasets. Users sign in through Amazon Cognito, upload CSV files directly to Amazon S3 using presigned URLs, check batch processing status, and explore analytics in a React dashboard hosted with AWS Amplify.
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
+Amazon SQS and AWS Lambda ETL handle ingestion, validation, and transformation to Parquet. AWS Glue Data Catalog and Amazon Athena support SQL queries; a Lambda Analytics Worker produces JSON reports for the dashboard.
 
-#### Content
+### Main components
 
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+- **Frontend:** React, Chart.js, and AWS Amplify — website and dashboard.
+- **Authentication and API:** Amazon Cognito, API Gateway, and AWS Lambda — sign-in, access control, uploads, queries, and reports.
+- **Storage:** Amazon S3 Raw, Curated, and Reports — CSV, Parquet, and JSON report storage.
+- **Event-driven processing:** Amazon SQS and Lambda ETL — event ingestion and data preparation.
+- **State tracking:** Amazon DynamoDB — batches and processing status.
+- **Analytics:** AWS Glue Data Catalog, Amazon Athena, and Lambda Analytics Worker — SQL and report generation.
+- **Monitoring:** Amazon CloudWatch, Amazon SNS, and AWS Budgets — logs, metrics, alerts, and budget tracking.
+
+### Contents
+
+- [5.1. Introduction]({{< relref "/5-Workshop/5.1-introduction" >}})
+- [5.2. Prerequisites]({{< relref "/5-Workshop/5.2-prerequisites" >}})
+- [5.3. Configure Amazon S3]({{< relref "/5-Workshop/5.3-amazon-s3" >}})
+- [5.4. Build the Data Processing Pipeline]({{< relref "/5-Workshop/5.4-data-ingestion-and-processing" >}})
+- [5.5. Analyze Data with Athena]({{< relref "/5-Workshop/5.5-build-the-analytics-system" >}})
+- [5.6. Build the Backend and Access Control]({{< relref "/5-Workshop/5.6-build-the-serverless-backend" >}})
+- [5.7. Develop and Deploy the Website]({{< relref "/5-Workshop/5.7-develop-and-deploy-website" >}})
+- [5.8. Website User Guide]({{< relref "/5-Workshop/5.8-user-guide-and-demonstration" >}})
+- [5.9. Test and Monitor the System]({{< relref "/5-Workshop/5.9-testing-and-validation" >}})
+- [5.10. Clean Up Resources]({{< relref "/5-Workshop/5.10-clean-up-aws-resources" >}})

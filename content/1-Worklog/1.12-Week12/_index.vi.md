@@ -2,115 +2,118 @@
 ---
 title: "Worklog Tuần 12"
 date: 2024-01-01
-weight: 2
+weight: 12
 chapter: false
-pre: " <b> 1.12 </b> "
+pre: "<b> 1.12. </b>"
 ---
 
-<h3>Mục tiêu Tuần 12 (14/12/2026 - 18/12/2026)</h3>
+<h3>Mục tiêu Tuần 12 (21/12/2026 - 25/12/2026) – Kế hoạch dự kiến</h3>
 
 <ul>
-  <li>Triển khai Web Application trên AWS Amplify và thiết lập quy trình CI/CD với GitHub Actions.</li>
-  <li>Cấu hình giám sát hệ thống, thông báo lỗi, quản lý bảo mật và kiểm soát chi phí sử dụng AWS.</li>
-  <li>Kiểm thử toàn bộ hệ thống và hoàn thiện tài liệu hướng dẫn Workshop Spotify Data Analytics &amp; AI Insights.</li>
-  <li>Hoàn thiện Template cá nhân, tổng hợp nhật ký công việc, bài viết chuyên môn và các sự kiện đã tham gia trong chương trình First Cloud Journey.</li>
-  <li>Rà soát nội dung, giao diện và hoàn thiện các công việc cuối kỳ thực tập.</li>
+<li>Ôn tập và hệ thống hóa kiến thức AWS đã tích lũy trong quá trình thực tập.</li>
+<li>Chuẩn bị nội dung thuyết trình và báo cáo kết quả thực tập.</li>
+<li>Củng cố kiến thức chuyên môn về Cloud Computing, Serverless Architecture và Data Engineering.</li>
+<li>Tiếp nhận ý kiến đóng góp từ Mentor và rút kinh nghiệm.</li>
+<li>Tổng kết quá trình thực tập và xây dựng định hướng phát triển nghề nghiệp.</li>
 </ul>
 
 <h3>Các công việc cần triển khai trong tuần này:</h3>
 
 <table>
-  <thead>
-    <tr>
-      <th>THỨ</th>
-      <th>NỘI DUNG CÔNG VIỆC THỰC HIỆN</th>
-      <th>NGÀY BẮT ĐẦU</th>
-      <th>NGÀY KẾT THÚC</th>
-      <th>NGUỒN THỰC HIỆN</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>2</td>
-      <td>
-        <strong>Triển khai Web Application và xây dựng quy trình CI/CD</strong><br>
-        - Triển khai Web Application lên AWS Amplify Hosting.<br>
-        - Cấu hình kết nối giữa GitHub Repository và AWS Amplify.<br>
-        - Thiết lập GitHub Actions phục vụ quá trình Build, Test và Deploy Frontend.<br>
-        - Kiểm tra khả năng truy cập ứng dụng sau khi triển khai.<br>
-        - Kiểm tra kết nối giữa Frontend và các dịch vụ Backend trên AWS.
-      </td>
-      <td>14/12/2026</td>
-      <td>14/12/2026</td>
-      <td>
-        <a href="https://aws.amazon.com/amplify/">Tài liệu AWS Amplify</a><br>
-        <a href="https://docs.aws.amazon.com/amplify/latest/userguide/">Tài liệu AWS Amplify User Guide</a>
-      </td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>
-        <strong>Giám sát hệ thống, bảo mật và quản lý chi phí</strong><br>
-        - Cấu hình Amazon CloudWatch để theo dõi Logs, Metrics và Alarms.<br>
-        - Thiết lập Amazon SNS để gửi thông báo khi phát sinh lỗi.<br>
-        - Cấu hình AWS Budgets để theo dõi và cảnh báo chi phí sử dụng tài nguyên.<br>
-        - Kiểm tra lại IAM Role, IAM Policy và quyền truy cập giữa các dịch vụ.<br>
-        - Kiểm tra cơ chế xác thực và phân quyền người dùng trong hệ thống.
-      </td>
-      <td>15/12/2026</td>
-      <td>15/12/2026</td>
-      <td>
-        <a href="https://aws.amazon.com/cloudwatch/">Tài liệu Amazon CloudWatch</a><br>
-        <a href="https://aws.amazon.com/aws-cost-management/aws-budgets/">Tài liệu AWS Budgets</a><br>
-        <a href="https://aws.amazon.com/iam/">Tài liệu AWS IAM</a>
-      </td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>
-        <strong>Kiểm thử và hoàn thiện Workshop</strong><br>
-        - Kiểm thử toàn bộ luồng từ đăng nhập, tải dữ liệu, xử lý ETL đến phân tích và hiển thị Dashboard.<br>
-        - Kiểm tra kết quả truy vấn Athena và nội dung báo cáo AI Insights.<br>
-        - Rà soát các trường hợp lỗi và điều chỉnh những vấn đề phát sinh.<br>
-        - Hoàn thiện sơ đồ kiến trúc tổng thể của Workshop.<br>
-        - Chụp ảnh minh họa, hoàn thiện tài liệu hướng dẫn triển khai và dọn dẹp tài nguyên.
-      </td>
-      <td>16/12/2026</td>
-      <td>16/12/2026</td>
-      <td>
-        <a href="https://aws.amazon.com/architecture/">Tài liệu AWS Architecture</a><br>
-        <a href="https://aws.amazon.com/architecture/icons/">AWS Architecture Icons</a>
-      </td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>
-        <strong>Hoàn thiện nội dung cá nhân</strong><br>
-        - Cập nhật thông tin giới thiệu bản thân và mục tiêu thực tập trong chương trình First Cloud Journey.<br>
-        - Tổng hợp và hoàn thiện nhật ký công việc (Worklog) trong suốt 12 tuần thực tập.<br>
-        - Hoàn thiện danh sách các bài viết chuyên môn đã thực hiện (Published Blog Posts).<br>
-        - Tổng hợp nội dung và hình ảnh các sự kiện đã tham gia (Events Attended).<br>
-        - Hoàn thiện nội dung Workshop và tích hợp đường dẫn vào Template cá nhân.<br>
-        - Hoàn thiện phần tự đánh giá (Self-Evaluation), chia sẻ và phản hồi (Sharing and Feedback).
-      </td>
-      <td>17/12/2026</td>
-      <td>17/12/2026</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>
-        <strong>Rà soát Template cá nhân và tổng kết quá trình thực tập</strong><br>
-        - Kiểm tra và hoàn thiện nội dung Template cá nhân bằng tiếng Việt và tiếng Anh.<br>
-        - Rà soát chính tả, bố cục, hình ảnh, bảng biểu và các đường dẫn tài liệu tham khảo.<br>
-        - Kiểm tra khả năng chuyển đổi ngôn ngữ và điều hướng giữa các trang bằng Hugo.<br>
-        - Cập nhật phiên bản cuối cùng của Template cá nhân lên GitHub.<br>
-        - Kiểm tra giao diện website và khả năng truy cập các nội dung đã triển khai.<br>
-        - Tổng kết kiến thức, kỹ năng và kinh nghiệm tích lũy trong quá trình thực tập.
-      </td>
-      <td>18/12/2026</td>
-      <td>18/12/2026</td>
-      <td></td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th>THỨ</th>
+<th>NỘI DUNG CÔNG VIỆC THỰC HIỆN</th>
+<th>NGÀY BẮT ĐẦU</th>
+<th>NGÀY KẾT THÚC</th>
+<th>NGUỒN THỰC HIỆN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>
+<strong>Ôn tập và hệ thống hóa kiến thức AWS</strong><br>
+- Tổng hợp kiến thức về các nhóm dịch vụ tính toán, lưu trữ, mạng, bảo mật và cơ sở dữ liệu trên AWS.<br>
+- Ôn tập nguyên tắc thiết kế kiến trúc Cloud.<br>
+- Củng cố kiến thức về quản lý tài nguyên và tối ưu chi phí.<br>
+- Tổng hợp những kiến thức và kỹ năng đã tích lũy qua các bài Lab.
+</td>
+<td>21/12/2026</td>
+<td>21/12/2026</td>
+<td>
+<a href="https://docs.aws.amazon.com/" target="_blank" rel="noopener noreferrer">Tài liệu AWS</a><br>
+<a href="https://aws.amazon.com/vi/architecture/" target="_blank" rel="noopener noreferrer">Trung tâm Kiến trúc AWS</a>
+</td>
+</tr>
+<tr>
+<td>3</td>
+<td>
+<strong>Củng cố kiến thức chuyên ngành Data Engineering trên AWS</strong><br>
+- Ôn tập kiến thức về Data Lake, ETL và Data Analytics.<br>
+- Hệ thống hóa kiến thức về Amazon S3, AWS Glue, Amazon Athena và Amazon DynamoDB.<br>
+- Củng cố kiến thức về Event-Driven Architecture và Serverless Architecture.<br>
+- Tìm hiểu lộ trình phát triển kỹ năng Data Engineer trên nền tảng AWS.
+</td>
+<td>22/12/2026</td>
+<td>22/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/big-data/" target="_blank" rel="noopener noreferrer">AWS – Dữ liệu lớn</a><br>
+<a href="https://aws.amazon.com/vi/serverless/" target="_blank" rel="noopener noreferrer">AWS – Kiến trúc Serverless</a><br>
+<a href="https://aws.amazon.com/vi/training/" target="_blank" rel="noopener noreferrer">Đào tạo AWS</a>
+</td>
+</tr>
+<tr>
+<td>4</td>
+<td>
+<strong>Nghiên cứu kiến trúc dữ liệu và các phương pháp thiết kế hệ thống trên AWS</strong><br>
+- Tìm hiểu AWS Well-Architected Framework và các nguyên tắc thiết kế hệ thống Cloud.<br>
+- Nghiên cứu kiến trúc Modern Data Architecture trên AWS.<br>
+- So sánh các phương pháp xử lý dữ liệu Batch Processing và Stream Processing.<br>
+- Tìm hiểu các giải pháp đảm bảo chất lượng, bảo mật và quản trị dữ liệu.<br>
+- Nghiên cứu các phương pháp tối ưu hiệu suất và chi phí cho hệ thống phân tích dữ liệu.
+</td>
+<td>23/12/2026</td>
+<td>23/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/vi/architecture/well-architected/" target="_blank" rel="noopener noreferrer">Khung kiến trúc AWS Well-Architected</a><br>
+<a href="https://aws.amazon.com/big-data/" target="_blank" rel="noopener noreferrer">AWS – Dữ liệu lớn</a><br>
+<a href="https://aws.amazon.com/vi/architecture/" target="_blank" rel="noopener noreferrer">Trung tâm Kiến trúc AWS</a>
+</td>
+</tr>
+<tr>
+<td>5</td>
+<td>
+<strong>Tự đánh giá và định hướng phát triển nghề nghiệp</strong><br>
+- Đánh giá kiến thức, kỹ năng chuyên môn và kỹ năng mềm đã tích lũy.<br>
+- Xác định những điểm mạnh và hạn chế của bản thân.<br>
+- Tiếp nhận ý kiến đóng góp từ Mentor và các thành viên FCJ nếu có.<br>
+- Tìm hiểu lộ trình học tập và chứng chỉ AWS phù hợp với định hướng Data Engineer.<br>
+- Xây dựng kế hoạch phát triển bản thân sau kỳ thực tập.
+</td>
+<td>24/12/2026</td>
+<td>24/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/vi/certification/" target="_blank" rel="noopener noreferrer">Chứng chỉ AWS</a><br>
+<a href="https://aws.amazon.com/vi/training/" target="_blank" rel="noopener noreferrer">Đào tạo AWS</a>
+</td>
+</tr>
+<tr>
+<td>6</td>
+<td>
+<strong>Tổng kết quá trình thực tập</strong><br>
+- Rà soát các nội dung báo cáo và hồ sơ thực tập.<br>
+- Tổng hợp những bài học và kinh nghiệm thực tế trong chương trình First Cloud Journey.<br>
+- Lưu trữ tài liệu, mã nguồn và kết quả thực hành phục vụ quá trình học tập sau này.<br>
+- Kiểm tra và dọn dẹp các tài nguyên AWS không còn sử dụng.<br>
+- Chuẩn bị các công việc cần thiết để kết thúc kỳ thực tập.
+</td>
+<td>25/12/2026</td>
+<td>25/12/2026</td>
+<td>
+<a href="https://hcm-rules.awsfcaj.com/" target="_blank" rel="noopener noreferrer">First Cloud Journey – Quy định thực tập</a><br>
+<a href="https://anbinh2105.github.io/fcj-workshop-template/" target="_blank" rel="noopener noreferrer">Website thực tập cá nhân</a>
+</td>
+</tr>
+</tbody>
 </table>

@@ -2,19 +2,18 @@
 ---
 title: "Worklog Tuần 2"
 date: 2024-01-01
-weight: 1
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-<h3>Mục tiêu Tuần 2 (05/10/2026 - 09/10/2026)</h3>
+<h3>Mục tiêu Tuần 2 (12/10/2026 - 16/10/2026)</h3>
 
 <ul>
-  <li>Nắm vững kiến thức cơ bản về điện toán đám mây, hạ tầng toàn cầu và các công cụ quản lý dịch vụ AWS.</li>
-  <li>Tìm hiểu kiến thức về mạng và bảo mật trên AWS.</li>
-  <li>Khởi tạo tài khoản AWS, thiết lập bảo mật và quản lý quyền truy cập bằng IAM.</li>
-  <li>Tìm hiểu cách quản lý chi phí với AWS Budgets và sử dụng AWS Support.</li>
-  <li>Thực hành khởi tạo, cấu hình và kết nối với Amazon EC2.</li>
+  <li>Nâng cao kiến thức về quản lý, vận hành và sao lưu dữ liệu trên Amazon EC2.</li>
+  <li>Tìm hiểu và thực hành triển khai mô hình Hybrid DNS với Amazon Route 53.</li>
+  <li>Xây dựng hạ tầng mạng và kết nối nhiều VPC thông qua AWS Transit Gateway.</li>
+  <li>Tìm hiểu các dịch vụ tính toán, lưu trữ và cơ chế tự động mở rộng trên AWS.</li>
 </ul>
 
 <h3>Các công việc cần triển khai trong tuần này:</h3>
@@ -33,91 +32,86 @@ pre: " <b> 1.2. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Module 1: Kiến thức cơ bản về AWS</strong><br>
-        - Giới thiệu về điện toán đám mây.<br>
-        - Điểm khác biệt nổi bật của AWS.<br>
-        - Bắt đầu hành trình sử dụng AWS.<br>
-        - Hạ tầng toàn cầu của AWS.<br>
-        - Các công cụ quản lý dịch vụ AWS: AWS Management Console, CLI, SDK.<br>
-        - Tối ưu hóa chi phí sử dụng AWS.<br>
-        - Các gói hỗ trợ của AWS và cách làm việc với AWS Support.<br>
-        <strong>Module 02: Mạng và bảo mật trong AWS</strong><br>
-        - Tổng quan về AWS Virtual Private Cloud (VPC).<br>
-        - Bảo mật trong VPC: Security Group, Network ACLs, Multi-VPC Features.<br>
-        - Kết nối mạng: VPN, DirectConnect, Load Balancer.
+        <strong>Amazon EC2 – Quản lý và vận hành EC2</strong><br>
+        - Thực hành quản lý ổ đĩa Amazon EBS.<br>
+        - Tìm hiểu cách sao lưu và khôi phục dữ liệu bằng Snapshot.<br>
+        - Thực hành quản lý vòng đời EC2 Instance.<br>
+        - Kiểm tra và dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>05/10/2026</td>
-      <td>05/10/2026</td>
+      <td>12/10/2026</td>
+      <td>12/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=HxYZAK1coOI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=4">Video 1</a><br>
-        <a href="https://www.youtube.com/watch?v=pjr5a-HYAjI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=7">Video 2</a><br>
-        <a href="https://www.youtube.com/watch?v=IY61YlmXQe8&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=9">Video 3</a><br>
-        <a href="https://www.youtube.com/watch?v=O9Ac_vGHquM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=25">Video 4</a><br>
-        <a href="https://www.youtube.com/watch?v=BPuD1l2hEQ4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=26">Video 5</a><br>
-        <a href="https://www.youtube.com/watch?v=CXU8D3kyxIc&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=27">Video 6</a>
+        <a href="https://www.youtube.com/watch?v=xl0hyM6qHgw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=37">Video hướng dẫn Amazon EC2 (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=cAcCplBJ210&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=43">Video hướng dẫn Amazon EC2 (2)</a><br>
+        <a href="https://000003.awsfcaj.com/">Workshop Amazon EC2</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Tạo và thiết lập tài khoản AWS</strong><br>
-        - Đăng ký tài khoản AWS Free Tier.<br>
-        - Thiết lập xác thực đa yếu tố (MFA) để bảo mật tài khoản.<br>
-        - Tạo Admin Group, Admin User và phân quyền quản trị bằng IAM.<br>
-        - Làm quen với AWS Management Console.
+        <strong>Thiết lập Hybrid DNS với Amazon Route 53</strong><br>
+        - Tìm hiểu mô hình Hybrid DNS giữa môi trường Local và Amazon VPC.<br>
+        - Khởi tạo hạ tầng bằng CloudFormation và cấu hình Security Group.<br>
+        - Triển khai Microsoft Active Directory (AD).<br>
+        - Cấu hình Route 53 Inbound Endpoint, Outbound Endpoint và Resolver Rules.<br>
+        - Kiểm tra khả năng phân giải tên miền giữa hai môi trường.<br>
+        - Dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>06/10/2026</td>
-      <td>06/10/2026</td>
+      <td>13/10/2026</td>
+      <td>13/10/2026</td>
       <td>
-        <a href="https://000001.awsfcaj.com/">Workshop AWS</a><br>
-        <a href="https://www.youtube.com/watch?v=b9pK1oG534Q&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=13">Video hướng dẫn</a>
+        <a href="https://000010.awsfcaj.com/">Workshop Hybrid DNS</a><br>
+        <a href="https://www.youtube.com/watch?v=FGicpWOmMDI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=45">Video hướng dẫn Hybrid DNS</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Quản lý chi phí với AWS Budgets</strong><br>
-        - Thiết lập ngân sách và theo dõi chi phí sử dụng AWS.<br>
-        - Tạo Cost Budget, Usage Budget, Reserved Instances Budget và Savings Plans Budget.<br>
-        - Thiết lập cảnh báo khi chi phí vượt ngưỡng ngân sách.<br>
-        - Dọn dẹp tài nguyên không sử dụng để tránh phát sinh chi phí.
+        <strong>Thiết lập AWS Transit Gateway – Chuẩn bị hạ tầng mạng</strong><br>
+        - Tìm hiểu chức năng và kiến trúc AWS Transit Gateway.<br>
+        - Khởi tạo các VPC, Subnet và EC2 Instance.<br>
+        - Cấu hình Security Group và Route Table.
       </td>
-      <td>07/10/2026</td>
-      <td>07/10/2026</td>
+      <td>14/10/2026</td>
+      <td>14/10/2026</td>
       <td>
-        <a href="https://000007.awsfcaj.com/">Workshop AWS Budgets</a><br>
-        <a href="https://www.youtube.com/watch?v=_a09nLVw6Sg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=15">Video hướng dẫn</a>
+        <a href="https://www.youtube.com/watch?v=ybLa49z7FFg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=65">Video hướng dẫn AWS Transit Gateway</a><br>
+        <a href="https://aws.amazon.com/vi/transit-gateway/faqs/">AWS Transit Gateway FAQs</a><br>
+        <a href="https://000020.awsfcaj.com/">Workshop AWS Transit Gateway</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Sử dụng AWS Support</strong><br>
-        - Tìm hiểu và phân biệt các gói hỗ trợ của AWS.<br>
-        - Truy cập AWS Support Center.<br>
-        - Tạo yêu cầu hỗ trợ (Support Case).<br>
-        - Theo dõi và quản lý các yêu cầu hỗ trợ.
+        <strong>Thiết lập AWS Transit Gateway – Triển khai Transit Gateway</strong><br>
+        - Khởi tạo AWS Transit Gateway.<br>
+        - Thiết lập Transit Gateway Attachments để kết nối các VPC.<br>
+        - Cấu hình Transit Gateway Route Table và định tuyến giữa các VPC.<br>
+        - Kiểm tra khả năng kết nối giữa các EC2 Instance.<br>
+        - Dọn dẹp tài nguyên sau khi thực hành.
       </td>
-      <td>08/10/2026</td>
-      <td>08/10/2026</td>
+      <td>15/10/2026</td>
+      <td>15/10/2026</td>
       <td>
-        <a href="https://000009.awsfcaj.com/">Workshop AWS Support</a><br>
-        <a href="https://www.youtube.com/watch?v=4FDcK0_kbfY&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=21">Video hướng dẫn</a>
+        <a href="https://www.youtube.com/watch?v=wKQ6OuciBk4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=69">Video hướng dẫn Transit Gateway (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=QSXgL2KodQI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=70">Video hướng dẫn Transit Gateway (2)</a><br>
+        <a href="https://000020.awsfcaj.com/">Workshop AWS Transit Gateway</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Lab 03: Amazon EC2 – Khởi tạo và cấu hình EC2</strong><br>
-        - Tìm hiểu Amazon EC2, AMI và các loại Instance.<br>
-        - Khởi tạo EC2 Instance, thiết lập Key Pair và Security Group.<br>
-        - Kết nối và làm quen với môi trường máy chủ EC2.
+        <strong>Module 03 – Dịch vụ tính toán trên AWS</strong><br>
+        - Tìm hiểu Amazon EC2, các loại Instance, AMI, Key Pair và cơ chế sao lưu.<br>
+        - Tìm hiểu Amazon EBS, Instance Store, User Data và Metadata.<br>
+        - Tìm hiểu cơ chế tự động mở rộng với EC2 Auto Scaling.<br>
+        - Tìm hiểu dịch vụ lưu trữ Amazon EFS và Amazon FSx.<br>
+        - Tìm hiểu Amazon Lightsail và AWS Application Migration Service (MGN).
       </td>
-      <td>09/10/2026</td>
-      <td>09/10/2026</td>
+      <td>16/10/2026</td>
+      <td>16/10/2026</td>
       <td>
-        <a href="https://000003.awsfcaj.com/">Workshop Amazon EC2</a><br>
-        <a href="https://www.youtube.com/watch?v=O5CIvG0Wt78&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=28">Video hướng dẫn</a>
+        <a href="https://www.youtube.com/watch?v=-t5h4N6vfBs&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=72">Video Module 03 – Dịch vụ tính toán AWS</a>
       </td>
     </tr>
   </tbody>

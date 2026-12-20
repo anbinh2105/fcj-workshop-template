@@ -1,19 +1,19 @@
 ---
 title: "Week 10 Worklog"
 date: 2024-01-01
-weight: 2
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-<h3>Week 10 Objectives (30/11/2026 - 04/12/2026)</h3>
+<h3>Week 10 Objectives (07/12/2026 - 11/12/2026)</h3>
 
 <ul>
-  <li>Complete and test the Spotify data ingestion and processing workflow.</li>
-  <li>Build a data catalog using AWS Glue Data Catalog.</li>
-  <li>Implement the data query and analytics layer using Amazon Athena.</li>
-  <li>Build an asynchronous analytics request processing workflow using Amazon SQS and AWS Lambda.</li>
-  <li>Prepare to integrate Amazon Bedrock to generate Insights reports.</li>
+  <li>Complete the data analytics layer and integrate Amazon Bedrock to generate AI Insights.</li>
+  <li>Build user authentication and authorization using Amazon Cognito.</li>
+  <li>Implement APIs for data upload, status tracking, and retrieval of analytics results.</li>
+  <li>Build a Web Application interface and a Spotify data visualization Dashboard.</li>
+  <li>Integrate the system's Backend and Frontend components.</li>
 </ul>
 
 <h3>Tasks to complete this week:</h3>
@@ -32,80 +32,83 @@ pre: " <b> 1.10. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Testing and completing the ETL workflow</strong><br>
-        - Test the data processing flow from S3 Raw to S3 Curated using Amazon SQS and AWS Lambda.<br>
-        - Verify data quality after transformation.<br>
-        - Check data processing status in Amazon DynamoDB.<br>
-        - Test error handling and the Dead Letter Queue.
+        <strong>Integrating AI Insights and storing analytics reports</strong><br>
+        - Integrate Amazon Bedrock with the AWS Lambda Analytics Worker.<br>
+        - Use Amazon Athena analysis results to generate AI Insights reports.<br>
+        - Refine prompts and review AI-generated content.<br>
+        - Store analytics results and AI Insights as JSON in S3 Reports.
       </td>
-      <td>30/11/2026</td>
-      <td>30/11/2026</td>
+      <td>07/12/2026</td>
+      <td>07/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html">Documentation: AWS Lambda – SQS Error Handling</a><br>
-        <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/">Documentation: Amazon DynamoDB Developer Guide</a>
+        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/">Documentation: Amazon Bedrock User Guide</a><br>
+        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-runtime.html">Documentation: Boto3 – Bedrock Runtime</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Building a data catalog with AWS Glue</strong><br>
-        - Create a database in AWS Glue Data Catalog.<br>
-        - Create data tables for Spotify Artists, Tracks, and Albums.<br>
-        - Define schemas and link them to Parquet data in S3 Curated.<br>
-        - Verify metadata and access to the data tables.
+        <strong>Building user authentication and authorization</strong><br>
+        - Create and configure an Amazon Cognito User Pool.<br>
+        - Configure an App Client and user authentication.<br>
+        - Create Admin and Analyst user groups.<br>
+        - Test sign-in and system access permissions.
       </td>
-      <td>01/12/2026</td>
-      <td>01/12/2026</td>
+      <td>08/12/2026</td>
+      <td>08/12/2026</td>
       <td>
-        <a href="https://aws.amazon.com/glue/">Documentation: AWS Glue</a><br>
-        <a href="https://docs.aws.amazon.com/glue/latest/dg/">Documentation: AWS Glue Developer Guide</a>
+        <a href="https://aws.amazon.com/cognito/">Documentation: Amazon Cognito</a><br>
+        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Documentation: Amazon Cognito Developer Guide</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Querying and analyzing data with Amazon Athena</strong><br>
-        - Configure Amazon Athena and the query results storage location.<br>
-        - Verify data queries through AWS Glue Data Catalog.<br>
-        - Write SQL queries for Spotify data analysis.<br>
-        - Analyze KPIs, Top Artists, Top Tracks, and release trends.
+        <strong>Building system APIs</strong><br>
+        - Create an Amazon API Gateway HTTP API and integrate AWS Lambda.<br>
+        - Configure a JWT Authorizer to authenticate user requests.<br>
+        - Build an API to generate Presigned URLs for uploads to Amazon S3.<br>
+        - Build APIs for checking Job Status, submitting analytics requests, and retrieving reports.<br>
+        - Test APIs and user access permissions.
       </td>
-      <td>02/12/2026</td>
-      <td>02/12/2026</td>
+      <td>09/12/2026</td>
+      <td>09/12/2026</td>
       <td>
-        <a href="https://aws.amazon.com/athena/">Documentation: Amazon Athena</a><br>
-        <a href="https://docs.aws.amazon.com/athena/latest/ug/">Documentation: Amazon Athena User Guide</a>
+        <a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/">Documentation: Amazon API Gateway Developer Guide</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html">Documentation: Amazon S3 Presigned URL</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Building an asynchronous data analytics workflow</strong><br>
-        - Create an Amazon SQS Analytics Queue and Dead Letter Queue.<br>
-        - Build an AWS Lambda Analytics Worker to receive analytics requests.<br>
-        - Integrate AWS Lambda with Amazon Athena to execute queries.<br>
-        - Configure status tracking and error handling during analysis.
+        <strong>Building the Web Application interface</strong><br>
+        - Initialize and organize the Frontend using React.<br>
+        - Build a sign-in interface and manage user authentication sessions.<br>
+        - Build a feature to upload Spotify data files.<br>
+        - Integrate the interface with Amazon Cognito and API Gateway.<br>
+        - Build a data processing status monitoring interface.
       </td>
-      <td>03/12/2026</td>
-      <td>03/12/2026</td>
+      <td>10/12/2026</td>
+      <td>10/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/">Documentation: Amazon SQS Developer Guide</a><br>
-        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/athena.html">Documentation: Boto3 – Amazon Athena</a>
+        <a href="https://react.dev/learn">Documentation: React</a><br>
+        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Documentation: Amazon Cognito Developer Guide</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Exploring and preparing Amazon Bedrock integration</strong><br>
-        - Explore Generative AI and Foundation Models on Amazon Bedrock.<br>
-        - Study using Athena query results as input data for AI.<br>
-        - Develop prompts for Spotify data summarization and analysis.<br>
-        - Configure Amazon Bedrock access for the AWS Lambda Analytics Worker.
+        <strong>Building a Spotify data analytics Dashboard</strong><br>
+        - Build components displaying KPI metrics.<br>
+        - Design Top Artists, Top Tracks, and release trend charts using Chart.js.<br>
+        - Build an interface to display AI Insights reports.<br>
+        - Integrate Backend analytics results into the Dashboard.<br>
+        - Test and refine the data visualization interface.
       </td>
-      <td>04/12/2026</td>
-      <td>04/12/2026</td>
+      <td>11/12/2026</td>
+      <td>11/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/">Documentation: Amazon Bedrock User Guide</a>
+        <a href="https://www.chartjs.org/docs/latest/">Documentation: Chart.js</a>
       </td>
     </tr>
   </tbody>

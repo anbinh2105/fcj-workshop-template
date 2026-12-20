@@ -1,115 +1,119 @@
+
 ---
-title: "Week 12 Worklog"
+title: "Worklog Week 12"
 date: 2024-01-01
-weight: 2
+weight: 12
 chapter: false
-pre: " <b> 1.12 </b> "
+pre: "<b> 1.12. </b>"
 ---
 
-<h3>Week 12 Objectives (14/12/2026 - 18/12/2026)</h3>
+<h3>Week 12 Objectives (December 21–25, 2026) – Planned Activities</h3>
 
 <ul>
-  <li>Deploy the Web Application on AWS Amplify and set up CI/CD using GitHub Actions.</li>
-  <li>Configure system monitoring, error notifications, security management, and AWS cost controls.</li>
-  <li>Test the entire system and complete the Spotify Data Analytics &amp; AI Insights Workshop documentation.</li>
-  <li>Complete the personal template and compile worklogs, technical articles, and events attended during First Cloud Journey.</li>
-  <li>Review content and interface and complete final internship tasks.</li>
+<li>Review and consolidate AWS knowledge acquired throughout the internship.</li>
+<li>Prepare presentation materials and the final internship report.</li>
+<li>Strengthen technical knowledge of Cloud Computing, Serverless Architecture, and Data Engineering.</li>
+<li>Receive feedback from mentors and reflect on lessons learned.</li>
+<li>Summarize the internship experience and develop a career development plan.</li>
 </ul>
 
-<h3>Tasks to complete this week:</h3>
+<h3>Planned Activities for This Week:</h3>
 
 <table>
-  <thead>
-    <tr>
-      <th>DAY</th>
-      <th>WORK ACTIVITIES</th>
-      <th>START DATE</th>
-      <th>END DATE</th>
-      <th>REFERENCES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>2</td>
-      <td>
-        <strong>Deploying the Web Application and building CI/CD</strong><br>
-        - Deploy the Web Application to AWS Amplify Hosting.<br>
-        - Configure the connection between the GitHub repository and AWS Amplify.<br>
-        - Configure GitHub Actions for Frontend build, test, and deployment.<br>
-        - Verify application accessibility after deployment.<br>
-        - Verify connectivity between the Frontend and AWS Backend services.
-      </td>
-      <td>14/12/2026</td>
-      <td>14/12/2026</td>
-      <td>
-        <a href="https://aws.amazon.com/amplify/">Documentation: AWS Amplify</a><br>
-        <a href="https://docs.aws.amazon.com/amplify/latest/userguide/">Documentation: AWS Amplify User Guide</a>
-      </td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>
-        <strong>System monitoring, security, and cost management</strong><br>
-        - Configure Amazon CloudWatch to monitor logs, metrics, and alarms.<br>
-        - Configure Amazon SNS to send error notifications.<br>
-        - Configure AWS Budgets to track and alert on resource costs.<br>
-        - Review IAM roles, IAM policies, and inter-service access permissions.<br>
-        - Verify user authentication and authorization mechanisms in the system.
-      </td>
-      <td>15/12/2026</td>
-      <td>15/12/2026</td>
-      <td>
-        <a href="https://aws.amazon.com/cloudwatch/">Documentation: Amazon CloudWatch</a><br>
-        <a href="https://aws.amazon.com/aws-cost-management/aws-budgets/">Documentation: AWS Budgets</a><br>
-        <a href="https://aws.amazon.com/iam/">Documentation: AWS IAM</a>
-      </td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>
-        <strong>Testing and completing the Workshop</strong><br>
-        - Test the end-to-end flow from sign-in and data upload through ETL, analytics, and Dashboard display.<br>
-        - Verify Athena query results and AI Insights report content.<br>
-        - Review error scenarios and resolve identified issues.<br>
-        - Finalize the overall Workshop architecture diagram.<br>
-        - Capture screenshots, complete deployment documentation, and clean up resources.
-      </td>
-      <td>16/12/2026</td>
-      <td>16/12/2026</td>
-      <td>
-        <a href="https://aws.amazon.com/architecture/">Documentation: AWS Architecture</a><br>
-        <a href="https://aws.amazon.com/architecture/icons/">AWS Architecture Icons</a>
-      </td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>
-        <strong>Completing personal content</strong><br>
-        - Update personal introduction and internship objectives for First Cloud Journey.<br>
-        - Compile and complete worklogs for all 12 internship weeks.<br>
-        - Complete the list of published technical blog posts.<br>
-        - Compile content and images from events attended.<br>
-        - Complete Workshop content and integrate links into the personal template.<br>
-        - Complete Self-Evaluation and Sharing and Feedback sections.
-      </td>
-      <td>17/12/2026</td>
-      <td>17/12/2026</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>
-        <strong>Reviewing the personal template and summarizing the internship</strong><br>
-        - Review and complete the personal template in Vietnamese and English.<br>
-        - Proofread spelling, layout, images, tables, and reference links.<br>
-        - Test Hugo language switching and page navigation.<br>
-        - Publish the final personal template version to GitHub.<br>
-        - Check the website interface and accessibility of published content.<br>
-        - Summarize the knowledge, skills, and experience gained during the internship.
-      </td>
-      <td>18/12/2026</td>
-      <td>18/12/2026</td>
-      <td></td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th>DAY</th>
+<th>WORK ACTIVITIES</th>
+<th>START DATE</th>
+<th>END DATE</th>
+<th>REFERENCES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>
+<strong>Review and Consolidate AWS Knowledge</strong><br>
+- Review AWS compute, storage, networking, security, and database services.<br>
+- Revisit cloud architecture design principles.<br>
+- Strengthen knowledge of resource management and cost optimization.<br>
+- Summarize knowledge and practical skills acquired through hands-on labs.
+</td>
+<td>21/12/2026</td>
+<td>21/12/2026</td>
+<td>
+<a href="https://docs.aws.amazon.com/" target="_blank" rel="noopener noreferrer">AWS Documentation</a><br>
+<a href="https://aws.amazon.com/vi/architecture/" target="_blank" rel="noopener noreferrer">AWS Architecture Center</a>
+</td>
+</tr>
+<tr>
+<td>3</td>
+<td>
+<strong>Strengthen Data Engineering Knowledge on AWS</strong><br>
+- Review Data Lake, ETL, and Data Analytics concepts.<br>
+- Consolidate knowledge of Amazon S3, AWS Glue, Amazon Athena, and Amazon DynamoDB.<br>
+- Reinforce understanding of Event-Driven Architecture and Serverless Architecture.<br>
+- Explore skill development pathways for becoming an AWS Data Engineer.
+</td>
+<td>22/12/2026</td>
+<td>22/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/big-data/" target="_blank" rel="noopener noreferrer">AWS Big Data</a><br>
+<a href="https://aws.amazon.com/vi/serverless/" target="_blank" rel="noopener noreferrer">AWS Serverless</a><br>
+<a href="https://aws.amazon.com/vi/training/" target="_blank" rel="noopener noreferrer">AWS Training</a>
+</td>
+</tr>
+<tr>
+<td>4</td>
+<td>
+<strong>Study Data Architectures and System Design Approaches on AWS</strong><br>
+- Study the AWS Well-Architected Framework and cloud system design principles.<br>
+- Explore Modern Data Architecture on AWS.<br>
+- Compare Batch Processing and Stream Processing approaches.<br>
+- Investigate data quality, security, and governance solutions.<br>
+- Study performance and cost optimization techniques for data analytics systems.
+</td>
+<td>23/12/2026</td>
+<td>23/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/vi/architecture/well-architected/" target="_blank" rel="noopener noreferrer">AWS Well-Architected Framework</a><br>
+<a href="https://aws.amazon.com/big-data/" target="_blank" rel="noopener noreferrer">AWS Big Data</a><br>
+<a href="https://aws.amazon.com/vi/architecture/" target="_blank" rel="noopener noreferrer">AWS Architecture Center</a>
+</td>
+</tr>
+<tr>
+<td>5</td>
+<td>
+<strong>Self-Assessment and Career Development Planning</strong><br>
+- Evaluate technical knowledge, professional skills, and soft skills acquired during the internship.<br>
+- Identify personal strengths and areas for improvement.<br>
+- Receive feedback from mentors and FCJ members, if available.<br>
+- Explore AWS learning paths and certifications relevant to a Data Engineering career.<br>
+- Develop a personal development plan for the post-internship period.
+</td>
+<td>24/12/2026</td>
+<td>24/12/2026</td>
+<td>
+<a href="https://aws.amazon.com/vi/certification/" target="_blank" rel="noopener noreferrer">AWS Certification</a><br>
+<a href="https://aws.amazon.com/vi/training/" target="_blank" rel="noopener noreferrer">AWS Training</a>
+</td>
+</tr>
+<tr>
+<td>6</td>
+<td>
+<strong>Internship Review and Wrap-Up</strong><br>
+- Review internship reports and required documentation.<br>
+- Summarize key lessons and practical experiences gained from the First Cloud Journey program.<br>
+- Organize and archive learning materials, source code, and hands-on lab results for future reference.<br>
+- Review and clean up AWS resources that are no longer needed.<br>
+- Prepare the remaining tasks required to complete the internship.
+</td>
+<td>25/12/2026</td>
+<td>25/12/2026</td>
+<td>
+<a href="https://hcm-rules.awsfcaj.com/" target="_blank" rel="noopener noreferrer">First Cloud Journey – Internship Guidelines</a><br>
+<a href="https://anbinh2105.github.io/fcj-workshop-template/" target="_blank" rel="noopener noreferrer">Personal Internship Website</a>
+</td>
+</tr>
+</tbody>
 </table>

@@ -1,18 +1,19 @@
 ---
 title: "Week 9 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-<h3>Week 9 Objectives (23/11/2026 - 27/11/2026)</h3>
+<h3>Week 9 Objectives (30/11/2026 - 04/12/2026)</h3>
 
 <ul>
-  <li>Explore AWS services and tools used in the Workshop architecture.</li>
-  <li>Prepare the development environment, Spotify dataset, and resource access permissions.</li>
-  <li>Build the data storage layer on Amazon S3.</li>
-  <li>Implement an Event-Driven Serverless data ingestion and processing workflow.</li>
+  <li>Complete and test the Spotify data ingestion and processing workflow.</li>
+  <li>Build a data catalog using AWS Glue Data Catalog.</li>
+  <li>Implement the data query and analytics layer using Amazon Athena.</li>
+  <li>Build an asynchronous analytics request processing workflow using Amazon SQS and AWS Lambda.</li>
+  <li>Prepare to integrate Amazon Bedrock to generate Insights reports.</li>
 </ul>
 
 <h3>Tasks to complete this week:</h3>
@@ -31,82 +32,80 @@ pre: " <b> 1.9. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Exploring services and tools in the architecture</strong><br>
-        - Explore Amazon S3, Amazon SQS, AWS Lambda, and Amazon DynamoDB.<br>
-        - Explore AWS Glue, Amazon Athena, and Amazon Bedrock.<br>
-        - Explore Amazon Cognito, API Gateway, AWS Amplify, and GitHub Actions.<br>
-        - Identify the roles and relationships of the system components.
+        <strong>Testing and completing the ETL workflow</strong><br>
+        - Test the data processing flow from S3 Raw to S3 Curated using Amazon SQS and AWS Lambda.<br>
+        - Verify data quality after transformation.<br>
+        - Check data processing status in Amazon DynamoDB.<br>
+        - Test error handling and the Dead Letter Queue.
       </td>
-      <td>23/11/2026</td>
-      <td>23/11/2026</td>
+      <td>30/11/2026</td>
+      <td>30/11/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/">Documentation: AWS Documentation</a><br>
-        <a href="https://aws.amazon.com/serverless/">Documentation: AWS Serverless</a><br>
-        <a href="https://aws.amazon.com/big-data/">Documentation: AWS Big Data</a>
+        <a href="https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html">Documentation: AWS Lambda – SQS Error Handling</a><br>
+        <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/">Documentation: Amazon DynamoDB Developer Guide</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Preparing the environment and data</strong><br>
-        - Configure the development environment and AWS CLI.<br>
-        - Initialize a GitHub repository and organize the project directory structure.<br>
-        - Prepare the Spotify dataset, including Artists, Tracks, and Albums.<br>
-        - Verify the structure, format, and attributes of the input data.
+        <strong>Building a data catalog with AWS Glue</strong><br>
+        - Create a database in AWS Glue Data Catalog.<br>
+        - Create data tables for Spotify Artists, Tracks, and Albums.<br>
+        - Define schemas and link them to Parquet data in S3 Curated.<br>
+        - Verify metadata and access to the data tables.
       </td>
-      <td>24/11/2026</td>
-      <td>24/11/2026</td>
+      <td>01/12/2026</td>
+      <td>01/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/cli/">Documentation: AWS CLI</a><br>
-        Spotify dataset for the Workshop
+        <a href="https://aws.amazon.com/glue/">Documentation: AWS Glue</a><br>
+        <a href="https://docs.aws.amazon.com/glue/latest/dg/">Documentation: AWS Glue Developer Guide</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Configuring IAM and the data storage layer</strong><br>
-        - Create IAM roles and IAM policies for AWS services.<br>
-        - Configure access according to the principle of least privilege.<br>
-        - Create S3 buckets for Raw, Curated, and Reports data storage.<br>
-        - Configure security and organize the data storage structure.
+        <strong>Querying and analyzing data with Amazon Athena</strong><br>
+        - Configure Amazon Athena and the query results storage location.<br>
+        - Verify data queries through AWS Glue Data Catalog.<br>
+        - Write SQL queries for Spotify data analysis.<br>
+        - Analyze KPIs, Top Artists, Top Tracks, and release trends.
       </td>
-      <td>25/11/2026</td>
-      <td>25/11/2026</td>
+      <td>02/12/2026</td>
+      <td>02/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Documentation: AWS IAM</a><br>
-        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Documentation: Amazon S3</a>
+        <a href="https://aws.amazon.com/athena/">Documentation: Amazon Athena</a><br>
+        <a href="https://docs.aws.amazon.com/athena/latest/ug/">Documentation: Amazon Athena User Guide</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Building event ingestion and status management</strong><br>
-        - Create an Amazon DynamoDB table to store data information and processing status.<br>
-        - Create an Amazon SQS ingestion queue and Dead Letter Queue (DLQ).<br>
-        - Configure S3 Event Notifications to send events when new data is uploaded.<br>
-        - Verify message ingestion from Amazon S3.
+        <strong>Building an asynchronous data analytics workflow</strong><br>
+        - Create an Amazon SQS Analytics Queue and Dead Letter Queue.<br>
+        - Build an AWS Lambda Analytics Worker to receive analytics requests.<br>
+        - Integrate AWS Lambda with Amazon Athena to execute queries.<br>
+        - Configure status tracking and error handling during analysis.
       </td>
-      <td>26/11/2026</td>
-      <td>26/11/2026</td>
+      <td>03/12/2026</td>
+      <td>03/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">Documentation: AWS IAM</a><br>
-        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/">Documentation: Amazon S3</a>
+        <a href="https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/">Documentation: Amazon SQS Developer Guide</a><br>
+        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/athena.html">Documentation: Boto3 – Amazon Athena</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Building an ETL data processing workflow</strong><br>
-        - Build an AWS Lambda ETL function to consume data from an Amazon SQS queue.<br>
-        - Validate, clean, and standardize Spotify data.<br>
-        - Convert data from CSV to Parquet.<br>
-        - Store processed data in S3 Curated and update status in DynamoDB.
+        <strong>Exploring and preparing Amazon Bedrock integration</strong><br>
+        - Explore Generative AI and Foundation Models on Amazon Bedrock.<br>
+        - Study using Athena query results as input data for AI.<br>
+        - Develop prompts for Spotify data summarization and analysis.<br>
+        - Configure Amazon Bedrock access for the AWS Lambda Analytics Worker.
       </td>
-      <td>27/11/2026</td>
-      <td>27/11/2026</td>
+      <td>04/12/2026</td>
+      <td>04/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html">Documentation: AWS Lambda with Amazon SQS</a><br>
-        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/index.html">Documentation: Boto3 SDK</a>
+        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/">Documentation: Amazon Bedrock User Guide</a>
       </td>
     </tr>
   </tbody>

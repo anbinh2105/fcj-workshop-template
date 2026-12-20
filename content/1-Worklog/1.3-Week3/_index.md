@@ -1,21 +1,22 @@
 ---
 title: "Week 3 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-<h3>Week 3 Objectives (12/10/2026 - 16/10/2026)</h3>
+<h3>Week 3 Objectives (19/10/2026 - 23/10/2026)</h3>
 
 <ul>
-  <li>Improve knowledge of managing, operating, and backing up data on Amazon EC2.</li>
-  <li>Learn about and practice deploying a Hybrid DNS architecture with Amazon Route 53.</li>
-  <li>Build network infrastructure and connect multiple VPCs through AWS Transit Gateway.</li>
-  <li>Learn about compute and storage services and automatic scaling mechanisms on AWS.</li>
+  <li>Explore AWS storage, backup, and data recovery services.</li>
+  <li>Practice data management, security configuration, and storage cost optimization with Amazon S3.</li>
+  <li>Deploy AWS Storage Gateway to connect an on-premises environment to AWS.</li>
+  <li>Build an automated backup workflow, configure notifications, and test data recovery with AWS Backup.</li>
+  <li>Explore and practice virtual machine migration between local environments and AWS using VM Import/Export.</li>
 </ul>
 
-<h3>Tasks to be carried out this week:</h3>
+<h3>Tasks to complete this week:</h3>
 
 <table>
   <thead>
@@ -31,86 +32,99 @@ pre: " <b> 1.3. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Amazon EC2 – EC2 Management and Operations</strong><br>
-        - Practice managing Amazon EBS volumes.<br>
-        - Learn how to back up and restore data using Snapshots.<br>
-        - Practice managing the EC2 instance lifecycle.<br>
-        - Check and clean up resources after the lab.
+        <strong>Data backup and recovery with AWS Backup</strong><br>
+        - Create a Backup Vault and Backup Plan.<br>
+        - Configure backup policies and retention periods.<br>
+        - Verify data backup and recovery capabilities.<br><br>
+        <strong>Deploying AWS Storage Gateway</strong><br>
+        - Create an S3 bucket and EC2 instance.<br>
+        - Deploy a File Storage Gateway and create a file share.<br>
+        - Verify file share connectivity from an on-premises environment.<br>
+        - Clean up resources after the lab.
       </td>
-      <td>12/10/2026</td>
-      <td>12/10/2026</td>
+      <td>19/10/2026</td>
+      <td>19/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=xl0hyM6qHgw&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=37">Amazon EC2 tutorial video (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=cAcCplBJ210&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=43">Amazon EC2 tutorial video (2)</a><br>
-        <a href="https://000003.awsfcaj.com/">Workshop Amazon EC2</a>
+        <a href="https://www.youtube.com/watch?v=7r_-MnOO64s&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=81">Tutorial video AWS Backup</a><br>
+        <a href="https://aws.amazon.com/vi/backup/">Documentation: AWS Backup</a><br>
+        <a href="https://www.youtube.com/watch?v=xVrhpe8OpVU&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=87">Tutorial video AWS Storage Gateway</a><br>
+        <a href="https://aws.amazon.com/vi/storagegateway/">Documentation: AWS Storage Gateway</a><br>
+        <a href="https://000013.awsfcaj.com/">Workshop: AWS Backup</a><br>
+        <a href="https://000024.awsfcaj.com/">Workshop: AWS Storage Gateway</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Set Up Hybrid DNS with Amazon Route 53</strong><br>
-        - Learn about the Hybrid DNS architecture between the local environment and Amazon VPC.<br>
-        - Provision infrastructure using CloudFormation and configure Security Groups.<br>
-        - Deploy Microsoft Active Directory (AD).<br>
-        - Configure Route 53 Inbound Endpoints, Outbound Endpoints, and Resolver Rules.<br>
-        - Test DNS name resolution between the two environments.<br>
-        - Clean up resources after the lab.
+        <strong>Getting started with Amazon S3</strong><br>
+        - Create an S3 bucket and upload and download data.<br>
+        - Configure access permissions and bucket policies.<br>
+        - Enable versioning to manage data versions.<br>
+        - Explore lifecycle policies and storage cost optimization.<br>
+        - Explore Amazon CloudFront integration for content delivery.<br>
+        - Verify and clean up resources after the lab.
       </td>
-      <td>13/10/2026</td>
-      <td>13/10/2026</td>
+      <td>20/10/2026</td>
+      <td>20/10/2026</td>
       <td>
-        <a href="https://000010.awsfcaj.com/">Workshop Hybrid DNS</a><br>
-        <a href="https://www.youtube.com/watch?v=FGicpWOmMDI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=45">Hybrid DNS tutorial video</a>
+        <a href="https://www.youtube.com/watch?v=7kmhQLYkrnI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=90">Tutorial video Amazon S3 (1)</a><br>
+        <a href="https://000057.awsfcaj.com/">Workshop: Amazon S3</a><br>
+        <a href="https://www.youtube.com/watch?v=vvFaLmtNtEM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=102">Tutorial video Amazon S3 (2)</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Set Up AWS Transit Gateway – Prepare Network Infrastructure</strong><br>
-        - Learn about AWS Transit Gateway functions and architecture.<br>
-        - Create VPCs, Subnets, and EC2 instances.<br>
-        - Configure Security Groups and Route Tables.
+        <strong>Module 04 – AWS Storage Services</strong><br>
+        - Explore Amazon S3, Access Points, Storage Classes, and encryption key management.<br>
+        - Explore static website hosting, CORS configuration, and S3 performance optimization.<br>
+        - Explore Amazon S3 Glacier and long-term data storage.<br>
+        - Explore AWS Snow Family and AWS Storage Gateway.<br>
+        - Explore AWS Backup and data backup and recovery mechanisms.
       </td>
-      <td>14/10/2026</td>
-      <td>14/10/2026</td>
+      <td>21/10/2026</td>
+      <td>21/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=ybLa49z7FFg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=65">AWS Transit Gateway tutorial video</a><br>
-        <a href="https://aws.amazon.com/vi/transit-gateway/faqs/">AWS Transit Gateway FAQs</a><br>
-        <a href="https://000020.awsfcaj.com/">Workshop AWS Transit Gateway</a>
+        <a href="https://www.youtube.com/watch?v=hsCfP0IxoaM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=103">Module video 04 – Storage Services (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=YXn8Q_Hpsu4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=107">Module video 04 – Storage Services (2)</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Set Up AWS Transit Gateway – Deploy Transit Gateway</strong><br>
-        - Create an AWS Transit Gateway.<br>
-        - Set up Transit Gateway Attachments to connect VPCs.<br>
-        - Configure Transit Gateway Route Tables and routing between VPCs.<br>
-        - Test connectivity between EC2 instances.<br>
+        <strong>Deploying AWS Backup for a system</strong><br>
+        - Explore AWS Backup and data backup and recovery mechanisms.<br>
+        - Create an S3 bucket and deploy infrastructure using AWS CloudFormation.<br>
+        - Create a Backup Vault and Backup Plan and configure automatic backup schedules.<br>
+        - Configure notifications through Amazon SNS.<br>
+        - Test data restoration with AWS Lambda and inspect CloudWatch logs.<br>
         - Clean up resources after the lab.
       </td>
-      <td>15/10/2026</td>
-      <td>15/10/2026</td>
+      <td>22/10/2026</td>
+      <td>22/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=wKQ6OuciBk4&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=69">Transit Gateway tutorial video (1)</a><br>
-        <a href="https://www.youtube.com/watch?v=QSXgL2KodQI&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=70">Transit Gateway tutorial video (2)</a><br>
-        <a href="https://000020.awsfcaj.com/">Workshop AWS Transit Gateway</a>
+        <a href="https://www.youtube.com/watch?v=IHxgFMlL3y8&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=107">Tutorial video AWS Backup (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=lRbXC9UXqdo&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=112">Tutorial video AWS Backup (2)</a><br>
+        <a href="https://aws.amazon.com/vi/blogs/aws/aws-backup-automate-and-centrally-manage-your-backups/">AWS Blog – AWS Backup</a><br>
+        <a href="https://000013.awsfcaj.com/">Workshop: AWS Backup</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Module 03 – AWS Compute Services</strong><br>
-        - Learn about Amazon EC2, instance types, AMIs, Key Pairs, and backup mechanisms.<br>
-        - Learn about Amazon EBS, Instance Store, User Data, and Metadata.<br>
-        - Learn about automatic scaling with EC2 Auto Scaling.<br>
-        - Learn about Amazon EFS and Amazon FSx storage services.<br>
-        - Learn about Amazon Lightsail and AWS Application Migration Service (MGN).
+        <strong>VM Import/Export</strong><br>
+        - Prepare a virtual machine using VMware Workstation.<br>
+        - Upload the virtual machine to Amazon S3 and import it into AWS.<br>
+        - Deploy an EC2 instance from an AMI.<br>
+        - Practice exporting virtual machines from EC2 and AMIs.
       </td>
-      <td>16/10/2026</td>
-      <td>16/10/2026</td>
+      <td>23/10/2026</td>
+      <td>23/10/2026</td>
       <td>
-        <a href="https://www.youtube.com/watch?v=-t5h4N6vfBs&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=72">Module 03 Video – AWS Compute Services</a>
+        <a href="https://www.youtube.com/watch?v=Yr6oD4btfZg&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=113">Tutorial video VM Import/Export (1)</a><br>
+        <a href="https://www.youtube.com/watch?v=Ipql97gmQjk&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=120">Tutorial video VM Import/Export (2)</a><br>
+        <a href="https://aws.amazon.com/vi/storagegateway/">Documentation: AWS Storage Gateway</a><br>
+        <a href="https://000014.awsfcaj.com/">Workshop: VM Import/Export</a>
       </td>
     </tr>
   </tbody>

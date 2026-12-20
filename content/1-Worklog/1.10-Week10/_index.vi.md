@@ -2,19 +2,19 @@
 ---
 title: "Worklog Tuần 10"
 date: 2024-01-01
-weight: 2
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-<h3>Mục tiêu Tuần 10 (30/11/2026 - 04/12/2026)</h3>
+<h3>Mục tiêu Tuần 10 (07/12/2026 - 11/12/2026)</h3>
 
 <ul>
-  <li>Hoàn thiện và kiểm thử quy trình tiếp nhận, xử lý dữ liệu Spotify.</li>
-  <li>Xây dựng danh mục dữ liệu bằng AWS Glue Data Catalog.</li>
-  <li>Triển khai tầng truy vấn và phân tích dữ liệu với Amazon Athena.</li>
-  <li>Xây dựng quy trình xử lý yêu cầu phân tích bất đồng bộ thông qua Amazon SQS và AWS Lambda.</li>
-  <li>Chuẩn bị tích hợp Amazon Bedrock để tạo báo cáo Insights.</li>
+  <li>Hoàn thiện tầng phân tích dữ liệu và tích hợp Amazon Bedrock để tạo AI Insights.</li>
+  <li>Xây dựng cơ chế xác thực và phân quyền người dùng với Amazon Cognito.</li>
+  <li>Triển khai API phục vụ tải dữ liệu, theo dõi trạng thái và truy xuất kết quả phân tích.</li>
+  <li>Xây dựng giao diện Web Application và Dashboard trực quan hóa dữ liệu Spotify.</li>
+  <li>Tích hợp các thành phần Backend và Frontend của hệ thống.</li>
 </ul>
 
 <h3>Các công việc cần triển khai trong tuần này:</h3>
@@ -33,80 +33,83 @@ pre: " <b> 1.10. </b> "
     <tr>
       <td>2</td>
       <td>
-        <strong>Kiểm thử và hoàn thiện quy trình ETL</strong><br>
-        - Kiểm thử luồng xử lý dữ liệu từ S3 Raw đến S3 Curated thông qua Amazon SQS và AWS Lambda.<br>
-        - Kiểm tra chất lượng dữ liệu sau quá trình chuyển đổi.<br>
-        - Kiểm tra trạng thái xử lý dữ liệu trên Amazon DynamoDB.<br>
-        - Kiểm thử cơ chế xử lý lỗi và Dead Letter Queue.
+        <strong>Tích hợp AI Insights và lưu trữ báo cáo phân tích</strong><br>
+        - Tích hợp Amazon Bedrock với AWS Lambda Analytics Worker.<br>
+        - Sử dụng kết quả phân tích từ Amazon Athena để tạo báo cáo AI Insights.<br>
+        - Điều chỉnh Prompt và kiểm tra nội dung do AI tạo ra.<br>
+        - Lưu trữ kết quả phân tích và AI Insights dưới định dạng JSON trên S3 Reports.
       </td>
-      <td>30/11/2026</td>
-      <td>30/11/2026</td>
+      <td>07/12/2026</td>
+      <td>07/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html">Tài liệu AWS Lambda – SQS Error Handling</a><br>
-        <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/">Tài liệu Amazon DynamoDB Developer Guide</a>
+        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/">Tài liệu Amazon Bedrock User Guide</a><br>
+        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-runtime.html">Tài liệu Boto3 – Bedrock Runtime</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <strong>Xây dựng danh mục dữ liệu với AWS Glue</strong><br>
-        - Tạo Database trong AWS Glue Data Catalog.<br>
-        - Xây dựng các bảng dữ liệu Spotify Artists, Tracks và Albums.<br>
-        - Khai báo cấu trúc Schema và liên kết với dữ liệu Parquet trên S3 Curated.<br>
-        - Kiểm tra thông tin Metadata và khả năng truy cập các bảng dữ liệu.
+        <strong>Xây dựng cơ chế xác thực và phân quyền người dùng</strong><br>
+        - Tạo và cấu hình Amazon Cognito User Pool.<br>
+        - Thiết lập App Client và cơ chế xác thực người dùng.<br>
+        - Tạo các nhóm người dùng Admin và Analyst.<br>
+        - Kiểm tra chức năng đăng nhập và phân quyền truy cập hệ thống.
       </td>
-      <td>01/12/2026</td>
-      <td>01/12/2026</td>
+      <td>08/12/2026</td>
+      <td>08/12/2026</td>
       <td>
-        <a href="https://aws.amazon.com/glue/">Tài liệu AWS Glue</a><br>
-        <a href="https://docs.aws.amazon.com/glue/latest/dg/">Tài liệu AWS Glue Developer Guide</a>
+        <a href="https://aws.amazon.com/cognito/">Tài liệu Amazon Cognito</a><br>
+        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Tài liệu Amazon Cognito Developer Guide</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <strong>Truy vấn và phân tích dữ liệu với Amazon Athena</strong><br>
-        - Cấu hình Amazon Athena và vị trí lưu trữ kết quả truy vấn.<br>
-        - Kiểm tra khả năng truy vấn dữ liệu thông qua AWS Glue Data Catalog.<br>
-        - Xây dựng các câu truy vấn SQL phục vụ phân tích dữ liệu Spotify.<br>
-        - Phân tích các chỉ số KPI, Top Artists, Top Tracks và xu hướng phát hành.
+        <strong>Xây dựng API cho hệ thống</strong><br>
+        - Tạo Amazon API Gateway HTTP API và tích hợp AWS Lambda.<br>
+        - Cấu hình JWT Authorizer để xác thực yêu cầu từ người dùng.<br>
+        - Xây dựng API tạo Presigned URL phục vụ tải dữ liệu lên Amazon S3.<br>
+        - Xây dựng API kiểm tra Job Status, gửi yêu cầu phân tích và truy xuất báo cáo.<br>
+        - Kiểm thử các API và quyền truy cập của người dùng.
       </td>
-      <td>02/12/2026</td>
-      <td>02/12/2026</td>
+      <td>09/12/2026</td>
+      <td>09/12/2026</td>
       <td>
-        <a href="https://aws.amazon.com/athena/">Tài liệu Amazon Athena</a><br>
-        <a href="https://docs.aws.amazon.com/athena/latest/ug/">Tài liệu Amazon Athena User Guide</a>
+        <a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/">Tài liệu Amazon API Gateway Developer Guide</a><br>
+        <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html">Tài liệu Amazon S3 Presigned URL</a>
       </td>
     </tr>
     <tr>
       <td>5</td>
       <td>
-        <strong>Xây dựng quy trình phân tích dữ liệu bất đồng bộ</strong><br>
-        - Tạo Amazon SQS Analytics Queue và Dead Letter Queue.<br>
-        - Xây dựng AWS Lambda Analytics Worker để tiếp nhận yêu cầu phân tích.<br>
-        - Tích hợp AWS Lambda với Amazon Athena để thực thi các truy vấn.<br>
-        - Thiết lập cơ chế theo dõi trạng thái và xử lý lỗi trong quá trình phân tích.
+        <strong>Xây dựng giao diện Web Application</strong><br>
+        - Khởi tạo và tổ chức cấu trúc Frontend bằng React.<br>
+        - Xây dựng giao diện đăng nhập và quản lý phiên xác thực người dùng.<br>
+        - Xây dựng chức năng tải lên các tệp dữ liệu Spotify.<br>
+        - Tích hợp giao diện với Amazon Cognito và API Gateway.<br>
+        - Xây dựng giao diện theo dõi trạng thái xử lý dữ liệu.
       </td>
-      <td>03/12/2026</td>
-      <td>03/12/2026</td>
+      <td>10/12/2026</td>
+      <td>10/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/">Tài liệu Amazon SQS Developer Guide</a><br>
-        <a href="https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/athena.html">Tài liệu Boto3 – Amazon Athena</a>
+        <a href="https://react.dev/learn">Tài liệu React</a><br>
+        <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/">Tài liệu Amazon Cognito Developer Guide</a>
       </td>
     </tr>
     <tr>
       <td>6</td>
       <td>
-        <strong>Tìm hiểu và chuẩn bị tích hợp Amazon Bedrock</strong><br>
-        - Tìm hiểu Generative AI và Foundation Models trên Amazon Bedrock.<br>
-        - Nghiên cứu cách sử dụng kết quả truy vấn Athena làm dữ liệu đầu vào cho AI.<br>
-        - Xây dựng Prompt phục vụ việc tổng hợp và phân tích dữ liệu Spotify.<br>
-        - Cấu hình quyền truy cập Amazon Bedrock cho AWS Lambda Analytics Worker.
+        <strong>Xây dựng Dashboard phân tích dữ liệu Spotify</strong><br>
+        - Xây dựng các thành phần hiển thị chỉ số KPI.<br>
+        - Thiết kế biểu đồ Top Artists, Top Tracks và xu hướng phát hành bằng Chart.js.<br>
+        - Xây dựng giao diện hiển thị báo cáo AI Insights.<br>
+        - Tích hợp kết quả phân tích từ Backend với Dashboard.<br>
+        - Kiểm tra và điều chỉnh giao diện trực quan hóa dữ liệu.
       </td>
-      <td>04/12/2026</td>
-      <td>04/12/2026</td>
+      <td>11/12/2026</td>
+      <td>11/12/2026</td>
       <td>
-        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/">Tài liệu Amazon Bedrock User Guide</a>
+        <a href="https://www.chartjs.org/docs/latest/">Tài liệu Chart.js</a>
       </td>
     </tr>
   </tbody>
