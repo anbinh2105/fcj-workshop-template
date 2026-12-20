@@ -115,3 +115,22 @@ pre: " <b> 1.2. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>Amazon EC2 Management and Operations:</strong> Improved skills in managing the EC2 instance lifecycle, configuring Amazon EBS volumes, and understanding data backup and recovery using EBS Snapshots.</li>
+
+  <li><strong>Hybrid DNS Implementation:</strong> Gained an understanding of Hybrid DNS architecture between local environments and AWS VPCs. Explored how Amazon Route 53 Resolver Inbound Endpoints, Outbound Endpoints, and Resolver Rules enable DNS resolution across different environments.</li>
+
+  <li><strong>AWS Network Infrastructure Preparation:</strong> Learned how to organize VPCs, Subnets, Security Groups, and Route Tables to establish network infrastructure for multi-VPC connectivity.</li>
+
+  <li><strong>AWS Transit Gateway Hands-on Practice:</strong> Practiced configuring Transit Gateway, VPC Attachments, and Transit Gateway Route Tables to establish routing between VPCs and verify connectivity between EC2 instances.</li>
+
+  <li><strong>Compute and Storage Services:</strong> Expanded knowledge of Amazon EC2, EBS, Instance Store, EC2 Auto Scaling, Amazon EFS, Amazon FSx, Amazon Lightsail, and AWS Application Migration Service.</li>
+
+  <li><strong>Deployment and Troubleshooting Skills:</strong> Developed practical skills in configuring AWS network resources, testing connectivity, validating DNS resolution, and cleaning up AWS resources after completing hands-on exercises.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the second internship week, I had strengthened my knowledge of Amazon EC2 management and gained a deeper understanding of AWS networking through Hybrid DNS and Transit Gateway. I also expanded my knowledge of compute, storage, and auto-scaling services, providing a foundation for implementing more advanced cloud architectures in the following weeks.</p>

@@ -125,3 +125,24 @@ pre: " <b> 1.7. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Quản lý và khai thác Amazon DynamoDB nâng cao:</strong> Củng cố kiến thức và kỹ năng thực hành các thao tác Query, Scan, Transactions và Global Secondary Index (GSI). Tìm hiểu các phương pháp thiết kế dữ liệu, cơ chế sao lưu và phục hồi, Global Tables và khả năng tích hợp DynamoDB trong kiến trúc Serverless Event-Driven.</li>
+
+  <li><strong>Xây dựng cơ sở dữ liệu và phân tích chi phí AWS:</strong> Tìm hiểu và thực hành xây dựng cơ sở dữ liệu, kiểm tra dữ liệu trong các bảng và thực hiện truy vấn phân tích chi phí sử dụng AWS. Nắm được vai trò của Resource Tagging và Cost Allocation trong việc phân bổ, theo dõi và đánh giá chi phí tài nguyên Cloud.</li>
+
+  <li><strong>Thao tác với DynamoDB qua nhiều công cụ:</strong> Thực hành sử dụng AWS CloudShell, AWS CLI và AWS Management Console để tạo bảng, quản lý và truy vấn dữ liệu. Tìm hiểu cách sử dụng AWS SDK để kết nối DynamoDB từ ứng dụng và so sánh các phương thức tương tác với cơ sở dữ liệu.</li>
+
+  <li><strong>Xây dựng Data Lake với Amazon S3:</strong> Tìm hiểu quy trình chuẩn bị môi trường AWS Cloud9, đưa dữ liệu mẫu lên Amazon S3 và tổ chức lưu trữ dữ liệu phục vụ các hoạt động xử lý, phân tích trên AWS.</li>
+
+  <li><strong>Đánh giá và xử lý dữ liệu với AWS Glue DataBrew:</strong> Tìm hiểu và thực hành Data Profiling để đánh giá chất lượng dữ liệu, xác định các vấn đề trong tập dữ liệu và sử dụng các chức năng Clean &amp; Transform Data để làm sạch, chuyển đổi dữ liệu.</li>
+
+  <li><strong>Nghiên cứu kiến trúc Spotify Data Analytics &amp; AI Insights:</strong> Nắm được kiến trúc tổng thể của Workshop Spotify, nguyên lý Event-Driven Architecture và Serverless Architecture. Phân tích vai trò của các dịch vụ AWS trong quy trình thu thập, xử lý, lưu trữ, phân tích và trực quan hóa dữ liệu.</li>
+
+  <li><strong>Kỹ năng phân tích và thiết kế hệ thống:</strong> Nâng cao khả năng lựa chọn công cụ quản lý dữ liệu, đánh giá chất lượng dữ liệu, phân tích chi phí tài nguyên và nghiên cứu kiến trúc hệ thống phân tích dữ liệu trên nền tảng AWS.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ bảy, em đã nâng cao kiến thức về Amazon DynamoDB, quản lý và phân tích chi phí tài nguyên AWS, đồng thời làm quen với quy trình xây dựng Data Lake và xử lý dữ liệu bằng AWS Glue DataBrew. Bên cạnh đó, việc nghiên cứu kiến trúc Spotify Data Analytics &amp; AI Insights giúp em hiểu rõ hơn cách kết hợp các dịch vụ AWS theo mô hình Event-Driven và Serverless, tạo nền tảng cho quá trình triển khai Workshop trong những tuần tiếp theo.</p>

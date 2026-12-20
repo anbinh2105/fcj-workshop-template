@@ -133,3 +133,24 @@ pre: " <b> 1.5. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>Resource Management with Tags and Resource Groups:</strong> Learned and practiced tagging EC2 instances, categorizing, searching, and managing AWS resources through the AWS Management Console and AWS CLI. Understood how AWS Resource Groups helps organize and centrally manage cloud resources.</li>
+
+  <li><strong>Access Management with AWS IAM:</strong> Strengthened knowledge of IAM Users, Groups, Roles, and Policies. Explored the Principle of Least Privilege and practiced controlling EC2 access based on Resource Tags and AWS Regions.</li>
+
+  <li><strong>Permission Restrictions with IAM Permissions Boundaries:</strong> Understood how Permissions Boundaries define the maximum permissions available to IAM Users and Roles. Practiced configuring and evaluating access control policies.</li>
+
+  <li><strong>Data Encryption with AWS KMS:</strong> Learned how to create and manage KMS encryption keys, configure encryption for Amazon S3, verify data access permissions, and review related events through AWS CloudTrail.</li>
+
+  <li><strong>Conditional Access Control:</strong> Practiced creating IAM Policies with IP address and time-based conditions. Explored how to use Switch Role to test access permissions under different conditions.</li>
+
+  <li><strong>Application Access Using IAM Roles:</strong> Learned and practiced using EC2 Instance Profiles to attach IAM Roles to EC2 instances, allowing applications to access AWS services with temporary credentials without storing long-term Access Keys.</li>
+
+  <li><strong>Practical Security Skills:</strong> Improved skills in configuring IAM Policies, testing access permissions, evaluating authorization rules, and applying AWS security best practices to resource management.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the fifth internship week, I had strengthened my knowledge of resource management, identity security, and access control on AWS. Through hands-on activities involving Resource Tags, AWS IAM, Permissions Boundaries, and AWS KMS, I gained a deeper understanding of applying the Principle of Least Privilege, protecting data, and securely granting application permissions. These skills provide an important foundation for building cloud systems with effective resource management and access control.</p>

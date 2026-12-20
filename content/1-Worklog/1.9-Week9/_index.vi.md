@@ -111,3 +111,22 @@ pre: " <b> 1.9. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Kiểm thử và hoàn thiện quy trình ETL Spotify:</strong> Tìm hiểu và thực hành kiểm tra luồng xử lý dữ liệu từ S3 Raw đến S3 Curated thông qua Amazon SQS và AWS Lambda. Kiểm tra chất lượng dữ liệu sau chuyển đổi, theo dõi trạng thái xử lý trên Amazon DynamoDB và tìm hiểu cơ chế xử lý lỗi thông qua Dead Letter Queue (DLQ).</li>
+
+  <li><strong>Xây dựng danh mục dữ liệu với AWS Glue Data Catalog:</strong> Tìm hiểu và thực hành tạo Database, khai báo Schema và tổ chức các bảng dữ liệu Spotify gồm Artists, Tracks và Albums. Liên kết Metadata với dữ liệu Parquet trên S3 Curated để hỗ trợ truy vấn và phân tích dữ liệu.</li>
+
+  <li><strong>Truy vấn và phân tích dữ liệu bằng Amazon Athena:</strong> Thực hành cấu hình Amazon Athena, thiết lập vị trí lưu trữ kết quả truy vấn và sử dụng SQL để phân tích dữ liệu Spotify. Tìm hiểu cách xây dựng các chỉ số KPI, thống kê Top Artists, Top Tracks và phân tích xu hướng phát hành.</li>
+
+  <li><strong>Xây dựng quy trình phân tích bất đồng bộ:</strong> Tìm hiểu và thực hành thiết lập Amazon SQS Analytics Queue, Dead Letter Queue và AWS Lambda Analytics Worker. Nắm được cách kết hợp Lambda với Amazon Athena để xử lý yêu cầu phân tích, theo dõi trạng thái thực thi và hỗ trợ xử lý lỗi.</li>
+
+  <li><strong>Chuẩn bị tích hợp Amazon Bedrock:</strong> Tìm hiểu Generative AI, Foundation Models và khả năng ứng dụng Amazon Bedrock trong phân tích dữ liệu. Nghiên cứu cách sử dụng kết quả truy vấn Athena làm đầu vào, xây dựng Prompt để tổng hợp Spotify Insights và cấu hình quyền truy cập Bedrock cho Lambda.</li>
+
+  <li><strong>Kỹ năng xây dựng hệ thống phân tích dữ liệu:</strong> Nâng cao khả năng tổ chức Metadata, truy vấn dữ liệu bằng SQL, kết hợp các dịch vụ AWS theo mô hình Event-Driven Serverless và thiết kế quy trình phân tích dữ liệu bất đồng bộ.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ chín, em đã tiếp tục hoàn thiện các thành phần xử lý và phân tích dữ liệu của Workshop Spotify Data Analytics &amp; AI Insights. Thông qua AWS Glue Data Catalog, Amazon Athena, Amazon SQS và AWS Lambda, em hiểu rõ hơn cách tổ chức dữ liệu, thực hiện truy vấn và xử lý các yêu cầu phân tích theo mô hình bất đồng bộ. Đồng thời, việc nghiên cứu Amazon Bedrock giúp em chuẩn bị nền tảng cho chức năng tạo báo cáo AI Insights trong những tuần tiếp theo.</p>

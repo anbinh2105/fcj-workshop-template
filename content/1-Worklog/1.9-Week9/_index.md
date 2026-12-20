@@ -110,3 +110,22 @@ pre: " <b> 1.9. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>Testing and Refining the Spotify ETL Workflow:</strong> Learned and practiced verifying the data processing workflow from S3 Raw to S3 Curated using Amazon SQS and AWS Lambda. Examined data quality after transformation, monitored processing status in Amazon DynamoDB, and explored error handling through a Dead Letter Queue (DLQ).</li>
+
+  <li><strong>Building the Data Catalog with AWS Glue:</strong> Learned and practiced creating a database, defining schemas, and organizing Spotify data tables for Artists, Tracks, and Albums. Linked metadata to Parquet datasets stored in S3 Curated to support data querying and analysis.</li>
+
+  <li><strong>Data Querying and Analytics with Amazon Athena:</strong> Practiced configuring Amazon Athena, specifying query result storage locations, and using SQL to analyze Spotify datasets. Explored the development of KPIs, Top Artists and Top Tracks rankings, and release trend analysis.</li>
+
+  <li><strong>Building an Asynchronous Analytics Workflow:</strong> Learned and practiced configuring an Amazon SQS Analytics Queue, a Dead Letter Queue, and an AWS Lambda Analytics Worker. Understood how Lambda integrates with Amazon Athena to process analytics requests, track execution status, and support error handling.</li>
+
+  <li><strong>Preparing Amazon Bedrock Integration:</strong> Studied Generative AI, Foundation Models, and potential applications of Amazon Bedrock in data analytics. Explored how Athena query results can serve as AI inputs, developed prompts for generating Spotify Insights, and configured Bedrock access permissions for Lambda.</li>
+
+  <li><strong>Data Analytics System Development Skills:</strong> Improved skills in metadata management, SQL-based analytics, integrating AWS services using Event-Driven Serverless architecture, and designing asynchronous data analytics workflows.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the ninth internship week, I had continued developing the data processing and analytics components of the Spotify Data Analytics &amp; AI Insights Workshop. Through AWS Glue Data Catalog, Amazon Athena, Amazon SQS, and AWS Lambda, I gained a deeper understanding of data organization, querying, and asynchronous analytics processing. In addition, researching Amazon Bedrock provided a foundation for implementing AI-generated Insights in the following weeks.</p>

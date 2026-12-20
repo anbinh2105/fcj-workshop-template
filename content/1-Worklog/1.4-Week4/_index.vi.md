@@ -127,3 +127,22 @@ pre: " <b> 1.4. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Triển khai Amazon FSx for Windows File Server:</strong> Tìm hiểu và thực hành triển khai hệ thống lưu trữ Multi-AZ, tạo File Share và kết nối với EC2 Windows. Nắm được cách cấu hình Data Deduplication, Shadow Copies, User Quotas và mở rộng dung lượng lưu trữ.</li>
+
+  <li><strong>Quản lý và tối ưu Amazon S3:</strong> Củng cố kỹ năng tạo S3 Bucket, quản lý dữ liệu bằng Versioning, cấu hình Lifecycle Rules và Cross-Region Replication. Tìm hiểu cách tích hợp Amazon CloudFront để phân phối nội dung.</li>
+
+  <li><strong>Kiến thức bảo mật AWS:</strong> Hiểu được mô hình Shared Responsibility Model và vai trò của các dịch vụ AWS IAM, Amazon Cognito, AWS Organizations, IAM Identity Center và AWS KMS trong quản lý danh tính, phân quyền và bảo vệ dữ liệu.</li>
+
+  <li><strong>Giám sát bảo mật với AWS Security Hub:</strong> Tìm hiểu và thực hành kích hoạt AWS Security Hub, theo dõi các phát hiện bảo mật (Security Findings), đánh giá mức độ tuân thủ theo các tiêu chuẩn bảo mật và xác định những rủi ro cần được xem xét.</li>
+
+  <li><strong>Tự động hóa EC2 với AWS Lambda:</strong> Tìm hiểu và thực hành xây dựng Lambda Function để bật, tắt EC2 Instance dựa trên Tag và quyền IAM. Kiểm tra trạng thái EC2 và tìm hiểu cơ chế gửi thông báo qua Slack nhằm hỗ trợ quản lý tài nguyên.</li>
+
+  <li><strong>Kỹ năng triển khai và vận hành:</strong> Nâng cao khả năng cấu hình dịch vụ lưu trữ, kiểm tra truy cập dữ liệu, quản lý quyền IAM, theo dõi trạng thái bảo mật và sử dụng tự động hóa để hỗ trợ tối ưu chi phí AWS.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ tư, em đã mở rộng kiến thức và kỹ năng về lưu trữ dữ liệu, bảo mật và tự động hóa trên AWS. Thông qua Amazon FSx, Amazon S3, AWS Security Hub và AWS Lambda, em hiểu rõ hơn cách triển khai hệ thống lưu trữ, quản lý truy cập, đánh giá bảo mật và tối ưu việc sử dụng tài nguyên Cloud. Những kiến thức này tạo nền tảng cho việc xây dựng và quản lý các hệ thống AWS trong các tuần thực tập tiếp theo.</p>

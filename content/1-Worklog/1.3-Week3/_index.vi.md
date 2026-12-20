@@ -130,3 +130,24 @@ pre: " <b> 1.3. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Sao lưu và phục hồi dữ liệu với AWS Backup:</strong> Tìm hiểu và thực hành tạo Backup Vault, Backup Plan, thiết lập lịch sao lưu và chính sách lưu trữ. Nắm được quy trình kiểm tra bản sao lưu và khôi phục dữ liệu trên AWS.</li>
+
+  <li><strong>Triển khai AWS Storage Gateway:</strong> Hiểu được cách kết nối môi trường On-premise với AWS thông qua File Gateway, tạo File Share và sử dụng Amazon S3 làm nơi lưu trữ dữ liệu. Tìm hiểu phương pháp kiểm tra khả năng truy cập dữ liệu từ môi trường On-premise.</li>
+
+  <li><strong>Quản lý dữ liệu với Amazon S3:</strong> Thực hành tạo S3 Bucket, tải lên và tải xuống dữ liệu, cấu hình Bucket Policy và Versioning. Hiểu được vai trò của Lifecycle Policy trong quản lý vòng đời dữ liệu và tối ưu chi phí lưu trữ.</li>
+
+  <li><strong>Kiến thức về các dịch vụ lưu trữ AWS:</strong> Mở rộng hiểu biết về S3 Storage Classes, S3 Access Points, Amazon S3 Glacier, AWS Snow Family, mã hóa dữ liệu, CORS và khả năng triển khai Static Website trên Amazon S3.</li>
+
+  <li><strong>Tự động hóa sao lưu và giám sát:</strong> Tìm hiểu cách kết hợp AWS Backup, AWS CloudFormation, Amazon SNS, AWS Lambda và Amazon CloudWatch để thiết lập lịch sao lưu, gửi thông báo, kiểm thử khôi phục dữ liệu và theo dõi nhật ký thực thi.</li>
+
+  <li><strong>Di chuyển máy ảo với VM Import/Export:</strong> Tìm hiểu quy trình chuẩn bị máy ảo trên VMware Workstation, đưa dữ liệu máy ảo lên Amazon S3, nhập máy ảo vào AWS và triển khai EC2 Instance từ AMI. Đồng thời, tìm hiểu cách xuất máy ảo từ AWS về môi trường Local.</li>
+
+  <li><strong>Kỹ năng thực hành:</strong> Nâng cao khả năng quản lý tài nguyên lưu trữ, cấu hình quyền truy cập, kiểm tra quá trình sao lưu và khôi phục, theo dõi trạng thái dịch vụ và dọn dẹp tài nguyên sau khi thực hành.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ ba, em đã củng cố kiến thức và kỹ năng thực hành về lưu trữ, sao lưu và phục hồi dữ liệu trên AWS. Thông qua việc tìm hiểu Amazon S3, AWS Storage Gateway, AWS Backup và VM Import/Export, em hiểu rõ hơn cách quản lý dữ liệu, kết nối môi trường On-premise với AWS và triển khai các quy trình bảo vệ dữ liệu. Đây là nền tảng để tiếp tục nghiên cứu và xây dựng các giải pháp Cloud trong những tuần tiếp theo.</p>

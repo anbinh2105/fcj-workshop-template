@@ -126,3 +126,22 @@ pre: " <b> 1.6. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>AWS Database Fundamentals:</strong> Understood the differences between relational (SQL) and non-relational (NoSQL) databases and explored the roles and characteristics of Amazon RDS, Amazon Aurora, Amazon DynamoDB, Amazon Redshift, Amazon ElastiCache, and Amazon S3 Data Lake.</li>
+
+  <li><strong>Database Deployment with Amazon RDS:</strong> Learned and practiced deploying a MySQL database on Amazon RDS, configuring VPCs, Subnets, Security Groups, and DB Subnet Groups. Gained experience connecting EC2 instances to RDS, verifying database access, and performing backup and recovery operations.</li>
+
+  <li><strong>Database Migration with AWS DMS and SCT:</strong> Explored schema conversion using AWS Schema Conversion Tool and data migration using AWS Database Migration Service. Practiced configuring Endpoints and Migration Tasks and monitoring database migration processes.</li>
+
+  <li><strong>Building Data Analytics Workflows on AWS:</strong> Learned how Amazon S3, Kinesis Data Firehose, AWS Glue Crawler, Amazon Athena, and Amazon QuickSight can be integrated to support data ingestion, storage, processing, querying, and visualization.</li>
+
+  <li><strong>Amazon DynamoDB Hands-on Practice:</strong> Understood DynamoDB's NoSQL data model and practiced creating tables, loading sample datasets, and performing create, update, delete, and query operations using the AWS Management Console and AWS CLI.</li>
+
+  <li><strong>Data Management and Deployment Skills:</strong> Improved skills in configuring database services, establishing network connectivity, verifying access permissions, managing data, and selecting appropriate AWS database services for different application requirements.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the sixth internship week, I had expanded my knowledge of AWS database and data analytics services. Through exploring Amazon RDS, AWS DMS, AWS SCT, Amazon DynamoDB, and AWS analytics services, I gained a deeper understanding of database deployment, management, migration, and data analysis in cloud environments. These experiences provided a foundation for studying and developing more advanced data processing and analytics systems in the following weeks.</p>

@@ -127,3 +127,22 @@ pre: " <b> 1.6. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Kiến thức về cơ sở dữ liệu AWS:</strong> Hiểu được sự khác biệt giữa cơ sở dữ liệu quan hệ (SQL) và phi quan hệ (NoSQL), đồng thời tìm hiểu vai trò và đặc điểm của Amazon RDS, Amazon Aurora, Amazon DynamoDB, Amazon Redshift, Amazon ElastiCache và Amazon S3 Data Lake.</li>
+
+  <li><strong>Triển khai cơ sở dữ liệu với Amazon RDS:</strong> Tìm hiểu và thực hành khởi tạo cơ sở dữ liệu MySQL trên Amazon RDS, cấu hình VPC, Subnet, Security Group và DB Subnet Group. Nắm được cách kết nối EC2 với RDS, kiểm tra truy cập dữ liệu và thực hiện sao lưu, phục hồi cơ sở dữ liệu.</li>
+
+  <li><strong>Di chuyển cơ sở dữ liệu với AWS DMS và SCT:</strong> Tìm hiểu quy trình chuyển đổi cấu trúc cơ sở dữ liệu bằng AWS Schema Conversion Tool và di chuyển dữ liệu bằng AWS Database Migration Service. Thực hành cấu hình Endpoint, Migration Task và theo dõi quá trình di chuyển dữ liệu.</li>
+
+  <li><strong>Xây dựng quy trình phân tích dữ liệu trên AWS:</strong> Tìm hiểu cách kết hợp Amazon S3, Kinesis Data Firehose, AWS Glue Crawler, Amazon Athena và Amazon QuickSight để xây dựng quy trình thu thập, lưu trữ, xử lý, truy vấn và trực quan hóa dữ liệu.</li>
+
+  <li><strong>Thực hành Amazon DynamoDB:</strong> Hiểu được mô hình dữ liệu NoSQL của DynamoDB, cách tạo bảng, tải dữ liệu mẫu và thực hiện các thao tác thêm, sửa, xóa và truy vấn dữ liệu thông qua AWS Management Console và AWS CLI.</li>
+
+  <li><strong>Kỹ năng triển khai và quản lý dữ liệu:</strong> Nâng cao khả năng cấu hình cơ sở dữ liệu, thiết lập kết nối mạng, kiểm tra truy cập, quản lý dữ liệu và tìm hiểu cách lựa chọn dịch vụ phù hợp với từng nhu cầu ứng dụng.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ sáu, em đã mở rộng kiến thức về các dịch vụ cơ sở dữ liệu và phân tích dữ liệu trên AWS. Thông qua việc tìm hiểu Amazon RDS, AWS DMS, AWS SCT, Amazon DynamoDB và các dịch vụ phân tích dữ liệu, em hiểu rõ hơn quy trình triển khai, quản lý, di chuyển và khai thác dữ liệu trong môi trường Cloud. Những kiến thức này tạo nền tảng để tiếp tục nghiên cứu và xây dựng các hệ thống xử lý, phân tích dữ liệu trong những tuần tiếp theo.</p>

@@ -134,3 +134,24 @@ pre: " <b> 1.5. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Quản lý tài nguyên bằng Tag và Resource Groups:</strong> Tìm hiểu và thực hành gán Tag cho EC2 Instance, phân loại, tìm kiếm và quản lý tài nguyên thông qua AWS Management Console và AWS CLI. Nắm được cách sử dụng AWS Resource Groups để tổ chức và quản lý tập trung các tài nguyên AWS.</li>
+
+  <li><strong>Quản lý quyền truy cập với AWS IAM:</strong> Củng cố kiến thức về IAM User, IAM Group, IAM Role và IAM Policy. Tìm hiểu nguyên tắc đặc quyền tối thiểu (Least Privilege) và thực hành kiểm soát quyền truy cập EC2 dựa trên Resource Tags và AWS Region.</li>
+
+  <li><strong>Giới hạn quyền với IAM Permissions Boundaries:</strong> Hiểu được vai trò của Permissions Boundaries trong việc xác định giới hạn quyền tối đa của IAM User và IAM Role. Thực hành thiết lập và kiểm tra hiệu quả của các chính sách phân quyền.</li>
+
+  <li><strong>Mã hóa dữ liệu với AWS KMS:</strong> Tìm hiểu cách tạo và quản lý khóa mã hóa KMS, cấu hình mã hóa dữ liệu trên Amazon S3, kiểm tra quyền truy cập dữ liệu và theo dõi các sự kiện liên quan thông qua AWS CloudTrail.</li>
+
+  <li><strong>Kiểm soát truy cập theo điều kiện:</strong> Thực hành xây dựng IAM Policy với các điều kiện giới hạn địa chỉ IP và thời gian truy cập. Tìm hiểu cách sử dụng Switch Role để kiểm tra quyền truy cập trong những điều kiện khác nhau.</li>
+
+  <li><strong>Cấp quyền cho ứng dụng bằng IAM Role:</strong> Tìm hiểu và thực hành sử dụng EC2 Instance Profile để gán IAM Role cho EC2 Instance, cho phép ứng dụng truy cập dịch vụ AWS bằng thông tin xác thực tạm thời mà không cần lưu trữ Access Key cố định.</li>
+
+  <li><strong>Kỹ năng thực hành bảo mật:</strong> Nâng cao khả năng thiết lập IAM Policy, kiểm tra quyền truy cập, đánh giá hiệu quả phân quyền và áp dụng các nguyên tắc bảo mật khi quản lý tài nguyên AWS.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ năm, em đã củng cố kiến thức về quản lý tài nguyên, bảo mật danh tính và kiểm soát quyền truy cập trên AWS. Thông qua việc thực hành Resource Tags, AWS IAM, Permissions Boundaries và AWS KMS, em hiểu rõ hơn cách áp dụng nguyên tắc đặc quyền tối thiểu, bảo vệ dữ liệu và cấp quyền an toàn cho ứng dụng. Những kiến thức này là nền tảng quan trọng để xây dựng các hệ thống Cloud có khả năng quản lý tài nguyên và kiểm soát truy cập hiệu quả.</p>

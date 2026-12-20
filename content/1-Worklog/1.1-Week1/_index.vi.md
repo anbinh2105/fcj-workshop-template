@@ -122,3 +122,24 @@ pre: " <b> 1.1. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Kiến thức nền tảng AWS:</strong> Hiểu được các khái niệm cơ bản về điện toán đám mây, những đặc điểm nổi bật của AWS và cách tổ chức hạ tầng toàn cầu thông qua Regions và Availability Zones.</li>
+
+  <li><strong>Kiến thức mạng và bảo mật:</strong> Nắm được vai trò của Amazon VPC, Security Groups, Network ACLs và các phương thức kết nối mạng trên AWS như VPN, Direct Connect và Load Balancer.</li>
+
+  <li><strong>Quản lý tài khoản và quyền truy cập:</strong> Làm quen với AWS Management Console, thực hành thiết lập bảo mật tài khoản bằng MFA và tìm hiểu cách tạo người dùng, nhóm người dùng cũng như phân quyền thông qua AWS IAM.</li>
+
+  <li><strong>Quản lý chi phí AWS:</strong> Hiểu cách sử dụng AWS Budgets để thiết lập ngân sách, theo dõi chi phí và cấu hình cảnh báo nhằm hạn chế những khoản chi phí phát sinh ngoài dự kiến.</li>
+
+  <li><strong>Sử dụng AWS Support:</strong> Phân biệt được các gói hỗ trợ của AWS, biết cách truy cập AWS Support Center và tìm hiểu quy trình tạo, theo dõi yêu cầu hỗ trợ.</li>
+
+  <li><strong>Thực hành Amazon EC2:</strong> Tìm hiểu cách lựa chọn AMI, Instance Type, cấu hình Key Pair và Security Group; thực hành khởi tạo và kết nối đến máy chủ EC2.</li>
+
+  <li><strong>Kỹ năng thực hành:</strong> Bước đầu hình thành kỹ năng thao tác trên AWS Console, quản lý tài nguyên Cloud, chú trọng bảo mật và kiểm soát chi phí trong quá trình thực hành.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập đầu tiên, em đã xây dựng được nền tảng kiến thức cơ bản về AWS Cloud, mạng, bảo mật, quản lý chi phí và các dịch vụ thiết yếu. Những kiến thức và kỹ năng này là cơ sở để tiếp tục thực hiện các bài thực hành chuyên sâu hơn trong những tuần tiếp theo của chương trình First Cloud Journey.</p>

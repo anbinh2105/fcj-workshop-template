@@ -116,3 +116,22 @@ pre: " <b> 1.2. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Quản lý và vận hành Amazon EC2:</strong> Nâng cao kỹ năng quản lý vòng đời EC2 Instance, cấu hình ổ đĩa Amazon EBS và tìm hiểu cơ chế sao lưu, khôi phục dữ liệu thông qua EBS Snapshots.</li>
+
+  <li><strong>Triển khai Hybrid DNS:</strong> Hiểu được nguyên lý hoạt động của mô hình Hybrid DNS giữa môi trường Local và AWS VPC. Tìm hiểu cách sử dụng Amazon Route 53 Resolver Inbound Endpoint, Outbound Endpoint và Resolver Rules để hỗ trợ phân giải tên miền giữa hai môi trường.</li>
+
+  <li><strong>Chuẩn bị hạ tầng mạng AWS:</strong> Nắm được cách tổ chức VPC, Subnet, Security Group và Route Table để xây dựng môi trường mạng phục vụ kết nối nhiều VPC.</li>
+
+  <li><strong>Thực hành AWS Transit Gateway:</strong> Tìm hiểu và thực hành cấu hình Transit Gateway, VPC Attachments và Transit Gateway Route Tables nhằm thiết lập định tuyến, hỗ trợ kết nối giữa các VPC và kiểm tra khả năng giao tiếp giữa các EC2 Instance.</li>
+
+  <li><strong>Kiến thức dịch vụ tính toán và lưu trữ:</strong> Mở rộng hiểu biết về Amazon EC2, EBS, Instance Store, EC2 Auto Scaling, Amazon EFS, Amazon FSx, Amazon Lightsail và AWS Application Migration Service.</li>
+
+  <li><strong>Kỹ năng triển khai và kiểm tra:</strong> Rèn luyện kỹ năng cấu hình tài nguyên mạng, kiểm tra kết nối, xác minh khả năng phân giải DNS và dọn dẹp tài nguyên AWS sau khi hoàn thành các bài thực hành.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ hai, em đã củng cố kiến thức về quản lý Amazon EC2, hiểu rõ hơn cách tổ chức và kết nối hạ tầng mạng trên AWS thông qua Hybrid DNS và Transit Gateway. Đồng thời, em mở rộng kiến thức về các dịch vụ tính toán, lưu trữ và khả năng tự động mở rộng, tạo nền tảng cho việc triển khai những kiến trúc Cloud phức tạp hơn trong các tuần tiếp theo.</p>

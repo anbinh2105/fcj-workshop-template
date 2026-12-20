@@ -129,3 +129,24 @@ pre: " <b> 1.3. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>Data Backup and Recovery with AWS Backup:</strong> Learned and practiced creating Backup Vaults and Backup Plans, configuring backup schedules and retention policies, and understanding the process of verifying backups and restoring data on AWS.</li>
+
+  <li><strong>AWS Storage Gateway Implementation:</strong> Gained an understanding of how File Gateway connects on-premises environments to AWS, how to create File Shares, and how Amazon S3 serves as the underlying storage service. Explored methods for verifying data access from an on-premises environment.</li>
+
+  <li><strong>Data Management with Amazon S3:</strong> Practiced creating S3 Buckets, uploading and downloading objects, configuring Bucket Policies, and enabling Versioning. Understood how Lifecycle Policies support data lifecycle management and storage cost optimization.</li>
+
+  <li><strong>AWS Storage Services:</strong> Expanded knowledge of S3 Storage Classes, S3 Access Points, Amazon S3 Glacier, AWS Snow Family, data encryption, CORS configuration, and static website hosting using Amazon S3.</li>
+
+  <li><strong>Backup Automation and Monitoring:</strong> Explored how AWS Backup, AWS CloudFormation, Amazon SNS, AWS Lambda, and Amazon CloudWatch can be integrated to schedule backups, deliver notifications, test data restoration, and monitor execution logs.</li>
+
+  <li><strong>Virtual Machine Migration with VM Import/Export:</strong> Learned the process of preparing virtual machines using VMware Workstation, uploading virtual machine files to Amazon S3, importing virtual machines into AWS, and launching EC2 instances from AMIs. Also explored the process of exporting virtual machines from AWS to local environments.</li>
+
+  <li><strong>Practical Skills:</strong> Improved skills in managing cloud storage resources, configuring access permissions, verifying backup and recovery operations, monitoring service status, and cleaning up AWS resources after hands-on exercises.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the third internship week, I had strengthened my knowledge and practical skills in AWS storage, data backup, and recovery. Through exploring Amazon S3, AWS Storage Gateway, AWS Backup, and VM Import/Export, I gained a deeper understanding of data management, hybrid cloud connectivity, and data protection workflows. These experiences provided a foundation for studying and implementing more advanced cloud solutions in the following weeks.</p>

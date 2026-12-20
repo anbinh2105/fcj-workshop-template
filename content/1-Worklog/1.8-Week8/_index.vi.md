@@ -112,3 +112,24 @@ pre: " <b> 1.8. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Tìm hiểu kiến trúc và các dịch vụ AWS:</strong> Nắm được vai trò của Amazon S3, Amazon SQS, AWS Lambda, Amazon DynamoDB, AWS Glue, Amazon Athena, Amazon Bedrock, Amazon Cognito, API Gateway, AWS Amplify và GitHub Actions trong kiến trúc Spotify Data Analytics &amp; AI Insights.</li>
+
+  <li><strong>Chuẩn bị môi trường phát triển:</strong> Tìm hiểu và thực hành cấu hình AWS CLI, khởi tạo GitHub Repository và tổ chức cấu trúc thư mục dự án. Chuẩn bị bộ dữ liệu Spotify gồm Artists, Tracks và Albums, đồng thời kiểm tra định dạng, cấu trúc và các thuộc tính dữ liệu đầu vào.</li>
+
+  <li><strong>Xây dựng tầng lưu trữ với Amazon S3:</strong> Tìm hiểu và thực hành tổ chức các S3 Bucket phục vụ lưu trữ dữ liệu Raw, Curated và Reports. Thiết lập IAM Role, IAM Policy và quyền truy cập theo nguyên tắc đặc quyền tối thiểu để hỗ trợ các dịch vụ trong hệ thống.</li>
+
+  <li><strong>Thiết lập cơ chế tiếp nhận dữ liệu theo sự kiện:</strong> Tìm hiểu và thực hành cấu hình S3 Event Notifications kết hợp Amazon SQS để tiếp nhận sự kiện khi dữ liệu mới được tải lên. Sử dụng Dead Letter Queue (DLQ) để hỗ trợ xử lý các thông điệp không được xử lý thành công.</li>
+
+  <li><strong>Quản lý trạng thái xử lý với Amazon DynamoDB:</strong> Tìm hiểu cách thiết kế bảng DynamoDB để lưu trữ thông tin dữ liệu và trạng thái xử lý, hỗ trợ theo dõi tiến trình của các tác vụ trong quy trình ETL.</li>
+
+  <li><strong>Xây dựng quy trình ETL với AWS Lambda:</strong> Tìm hiểu và thực hành xây dựng Lambda Function nhận thông điệp từ Amazon SQS, kiểm tra, làm sạch và chuẩn hóa dữ liệu Spotify. Thực hiện chuyển đổi dữ liệu từ CSV sang Parquet, lưu kết quả vào S3 Curated và cập nhật trạng thái xử lý trong DynamoDB.</li>
+
+  <li><strong>Kỹ năng triển khai hệ thống Serverless:</strong> Nâng cao khả năng kết hợp các dịch vụ AWS để xây dựng luồng tiếp nhận, xử lý và lưu trữ dữ liệu tự động dựa trên sự kiện, đồng thời hiểu rõ hơn cách phân chia trách nhiệm giữa các thành phần của hệ thống.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ tám, em đã bước đầu triển khai kiến trúc Spotify Data Analytics &amp; AI Insights trên AWS, tập trung vào chuẩn bị môi trường, quản lý quyền truy cập, xây dựng tầng lưu trữ dữ liệu và thiết lập quy trình ETL theo mô hình Event-Driven Serverless. Việc kết hợp Amazon S3, Amazon SQS, AWS Lambda và Amazon DynamoDB giúp em hiểu rõ hơn cách các dịch vụ AWS phối hợp để tiếp nhận, xử lý và theo dõi dữ liệu. Đây là nền tảng cho việc phát triển các chức năng phân tích và trực quan hóa dữ liệu trong những tuần tiếp theo.</p>

@@ -124,3 +124,24 @@ pre: " <b> 1.7. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>Advanced Amazon DynamoDB Management:</strong> Strengthened knowledge and hands-on skills in Query, Scan, Transactions, and Global Secondary Indexes (GSI). Explored advanced data modeling, backup and recovery mechanisms, Global Tables, and DynamoDB integration with Serverless Event-Driven architectures.</li>
+
+  <li><strong>Database Development and AWS Cost Analysis:</strong> Learned and practiced building databases, validating table data, and performing queries to analyze AWS usage costs. Understood the roles of Resource Tagging and Cost Allocation in tracking, allocating, and evaluating cloud resource expenses.</li>
+
+  <li><strong>DynamoDB Operations Using Multiple Tools:</strong> Practiced using AWS CloudShell, AWS CLI, and the AWS Management Console to create tables, manage data, and execute queries. Explored how AWS SDKs enable application-level interaction with DynamoDB and compared different database access methods.</li>
+
+  <li><strong>Building a Data Lake with Amazon S3:</strong> Learned how to prepare an AWS Cloud9 environment, upload sample datasets to Amazon S3, and organize data storage for processing and analytics workloads.</li>
+
+  <li><strong>Data Profiling and Transformation with AWS Glue DataBrew:</strong> Explored and practiced Data Profiling to assess data quality, identify dataset issues, and use Clean &amp; Transform Data features to clean and transform datasets.</li>
+
+  <li><strong>Spotify Data Analytics &amp; AI Insights Architecture Research:</strong> Studied the overall architecture of the Spotify Workshop and the principles of Event-Driven and Serverless Architectures. Analyzed the roles of AWS services in data ingestion, processing, storage, analytics, and visualization workflows.</li>
+
+  <li><strong>System Analysis and Design Skills:</strong> Improved the ability to select data management tools, assess data quality, analyze cloud resource costs, and study AWS-based data analytics architectures.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the seventh internship week, I had strengthened my knowledge of Amazon DynamoDB, AWS resource management and cost analysis, and gained experience with Data Lake development and data processing using AWS Glue DataBrew. In addition, studying the Spotify Data Analytics &amp; AI Insights architecture helped me understand how AWS services can be integrated using Event-Driven and Serverless approaches, providing a foundation for implementing the Workshop in the following weeks.</p>

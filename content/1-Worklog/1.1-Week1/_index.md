@@ -121,3 +121,24 @@ pre: " <b> 1.1. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>AWS Fundamentals:</strong> Gained an understanding of fundamental cloud computing concepts, the key characteristics of AWS, and the structure of AWS Global Infrastructure, including Regions and Availability Zones.</li>
+
+  <li><strong>Networking and Security:</strong> Developed foundational knowledge of Amazon VPC, Security Groups, Network ACLs, and AWS networking solutions such as VPN, Direct Connect, and Load Balancers.</li>
+
+  <li><strong>Account and Access Management:</strong> Became familiar with the AWS Management Console, practiced securing an AWS account using MFA, and learned how to create and manage users, groups, and permissions through AWS IAM.</li>
+
+  <li><strong>AWS Cost Management:</strong> Learned how to use AWS Budgets to establish budgets, monitor cloud spending, and configure cost alerts to reduce the risk of unexpected charges.</li>
+
+  <li><strong>AWS Support:</strong> Understood the differences between AWS Support plans and learned how to access AWS Support Center, create support cases, and monitor support requests.</li>
+
+  <li><strong>Amazon EC2 Hands-on Practice:</strong> Explored how to select AMIs and instance types, configure Key Pairs and Security Groups, and practice launching and connecting to an Amazon EC2 instance.</li>
+
+  <li><strong>Practical Skills:</strong> Developed initial hands-on experience with AWS Console operations, cloud resource management, security best practices, and cost awareness.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the first internship week, I had established a solid foundation in AWS Cloud, networking, security, cost management, and essential AWS services. These skills and concepts provided the necessary preparation for more advanced hands-on activities in the following weeks of the First Cloud Journey program.</p>

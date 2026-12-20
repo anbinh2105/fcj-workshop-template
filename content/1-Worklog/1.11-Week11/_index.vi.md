@@ -119,3 +119,24 @@ pre: "<b> 1.11 </b> "
 </tr>
 </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Triển khai ứng dụng Web và CI/CD:</strong> Tìm hiểu và thực hành triển khai ứng dụng Web trên AWS Amplify Hosting, kết nối với GitHub và cấu hình GitHub Actions để hỗ trợ quá trình build, kiểm thử và triển khai Frontend. Kiểm tra khả năng truy cập ứng dụng và kết nối giữa Frontend với các dịch vụ Backend.</li>
+
+  <li><strong>Giám sát hệ thống và quản lý chi phí AWS:</strong> Tìm hiểu và thực hành sử dụng Amazon CloudWatch để theo dõi log, metric và cảnh báo, Amazon SNS để gửi thông báo lỗi và AWS Budgets để giám sát chi phí tài nguyên. Đồng thời, rà soát IAM Role, IAM Policy và cơ chế xác thực, phân quyền người dùng.</li>
+
+  <li><strong>Kiểm thử tổng thể Workshop Spotify:</strong> Tìm hiểu và thực hành kiểm tra luồng hoạt động từ đăng nhập, tải dữ liệu, xử lý ETL đến phân tích và hiển thị Dashboard. Rà soát kết quả truy vấn Amazon Athena, nội dung AI Insights và các tình huống lỗi trong quá trình xử lý.</li>
+
+  <li><strong>Hoàn thiện tài liệu Workshop:</strong> Tổng hợp kiến trúc hệ thống, hoàn thiện sơ đồ kiến trúc tổng thể, tài liệu hướng dẫn triển khai và hình ảnh minh chứng. Rà soát các thành phần của Workshop Spotify Data Analytics &amp; AI Insights để phục vụ việc tổng kết và trình bày kết quả.</li>
+
+  <li><strong>Hoàn thiện nội dung thực tập cá nhân:</strong> Cập nhật phần giới thiệu bản thân, mục tiêu thực tập, nhật ký công việc, danh sách bài viết kỹ thuật, các sự kiện đã tham gia, nội dung Workshop, phần Tự đánh giá và Chia sẻ, góp ý theo yêu cầu của chương trình First Cloud Journey.</li>
+
+  <li><strong>Rà soát và hoàn thiện website Hugo:</strong> Kiểm tra nội dung tiếng Việt và tiếng Anh, chính tả, bố cục, hình ảnh, bảng biểu, liên kết tham khảo và chức năng điều hướng. Tìm hiểu và thực hành cập nhật website thông qua GitHub, đồng thời kiểm tra khả năng truy cập các nội dung đã xuất bản.</li>
+
+  <li><strong>Tổng hợp kiến thức và kỹ năng thực tập:</strong> Củng cố kiến thức về AWS Serverless, Event-Driven Architecture, Data Analytics, AI Integration, CI/CD và phát triển Web Application. Nâng cao kỹ năng xây dựng tài liệu kỹ thuật, kiểm thử hệ thống và trình bày kết quả thực hành.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ mười một, em đã tập trung kiểm thử, rà soát và hoàn thiện Workshop Spotify Data Analytics &amp; AI Insights, đồng thời tổng hợp các nội dung phục vụ báo cáo thực tập First Cloud Journey. Thông qua việc tìm hiểu AWS Amplify, GitHub Actions, Amazon CloudWatch, AWS Budgets và các dịch vụ đã triển khai trong Workshop, em củng cố kiến thức về xây dựng, giám sát và quản lý ứng dụng Cloud. Bên cạnh đó, việc hoàn thiện website Hugo song ngữ giúp em nâng cao kỹ năng tổ chức nội dung, xây dựng tài liệu và trình bày kết quả thực tập một cách hệ thống.</p>

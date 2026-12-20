@@ -119,3 +119,24 @@ pre: "<b> 1.11 </b> "
 </tr>
 </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>Web Application Deployment and CI/CD:</strong> Learned and practiced deploying a web application using AWS Amplify Hosting, connecting it to GitHub, and configuring GitHub Actions to support Frontend builds, testing, and deployment. Verified application accessibility and connectivity between Frontend and Backend services.</li>
+
+  <li><strong>System Monitoring and AWS Cost Management:</strong> Explored and practiced using Amazon CloudWatch to monitor logs, metrics, and alarms, Amazon SNS for error notifications, and AWS Budgets for resource cost monitoring. Also reviewed IAM Roles, IAM Policies, and user authentication and authorization mechanisms.</li>
+
+  <li><strong>End-to-End Spotify Workshop Testing:</strong> Learned and practiced verifying the workflow from user login and data uploads to ETL processing, analytics, and Dashboard visualization. Reviewed Amazon Athena query results, AI Insights content, and error-handling scenarios.</li>
+
+  <li><strong>Workshop Documentation Completion:</strong> Consolidated the system architecture, refined the overall architecture diagram, prepared implementation documentation, and collected supporting screenshots. Reviewed the components of the Spotify Data Analytics &amp; AI Insights Workshop for final presentation and reporting.</li>
+
+  <li><strong>Personal Internship Content Completion:</strong> Updated the personal introduction, internship objectives, worklogs, published technical blog posts, attended events, Workshop content, Self-Evaluation, and Sharing and Feedback sections according to First Cloud Journey requirements.</li>
+
+  <li><strong>Hugo Website Review and Improvement:</strong> Reviewed Vietnamese and English content, spelling, layouts, images, tables, reference links, and navigation. Practiced updating the website through GitHub and verifying access to published pages.</li>
+
+  <li><strong>Consolidation of Internship Knowledge and Skills:</strong> Strengthened knowledge of AWS Serverless, Event-Driven Architecture, Data Analytics, AI Integration, CI/CD, and Web Application development. Improved skills in technical documentation, system testing, and presenting practical project outcomes.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the eleventh internship week, I had focused on testing, reviewing, and refining the Spotify Data Analytics &amp; AI Insights Workshop while consolidating materials for the First Cloud Journey internship report. Through exploring AWS Amplify, GitHub Actions, Amazon CloudWatch, AWS Budgets, and other AWS services used in the Workshop, I strengthened my understanding of cloud application development, monitoring, and management. Additionally, improving the bilingual Hugo website helped me develop skills in content organization, technical documentation, and presenting internship outcomes systematically.</p>

@@ -117,3 +117,24 @@ pre: "<b> 1.12. </b>"
 </tr>
 </tbody>
 </table>
+
+
+<h3>Kết Quả Dự Kiến Đạt Được</h3>
+
+<ul>
+  <li><strong>Hệ thống hóa kiến thức AWS:</strong> Củng cố và tổng hợp kiến thức về các nhóm dịch vụ tính toán, lưu trữ, mạng, bảo mật và cơ sở dữ liệu trên AWS. Nắm vững hơn các nguyên tắc thiết kế kiến trúc Cloud, quản lý tài nguyên và tối ưu chi phí.</li>
+
+  <li><strong>Củng cố kiến thức Data Engineering:</strong> Hệ thống hóa kiến thức về Data Lake, ETL, Data Analytics và vai trò của Amazon S3, AWS Glue, Amazon Athena, Amazon DynamoDB trong hệ thống dữ liệu. Hiểu rõ hơn cách ứng dụng Event-Driven Architecture và Serverless Architecture vào các quy trình xử lý dữ liệu.</li>
+
+  <li><strong>Nâng cao kiến thức thiết kế kiến trúc Cloud:</strong> Tìm hiểu AWS Well-Architected Framework và Modern Data Architecture. Phân biệt các phương pháp Batch Processing và Stream Processing, đồng thời nghiên cứu các nguyên tắc đảm bảo chất lượng, bảo mật, quản trị dữ liệu và tối ưu hiệu suất hệ thống.</li>
+
+  <li><strong>Tự đánh giá năng lực cá nhân:</strong> Tổng hợp kiến thức chuyên môn, kỹ năng thực hành và kỹ năng mềm đã tích lũy trong quá trình thực tập. Xác định những điểm mạnh, hạn chế và các nội dung cần tiếp tục cải thiện.</li>
+
+  <li><strong>Xây dựng định hướng nghề nghiệp:</strong> Tìm hiểu lộ trình phát triển nghề nghiệp Data Engineer, các chương trình đào tạo và chứng chỉ AWS phù hợp. Xây dựng kế hoạch học tập và phát triển kỹ năng sau kỳ thực tập.</li>
+
+  <li><strong>Tiếp nhận phản hồi và rút kinh nghiệm:</strong> Dự kiến tiếp nhận các ý kiến đóng góp từ Mentor và thành viên First Cloud Journey, qua đó rút ra những bài học về phương pháp học tập, thực hành và tổ chức công việc.</li>
+
+  <li><strong>Tổng kết và lưu trữ kết quả thực tập:</strong> Rà soát hồ sơ thực tập, tổng hợp những kinh nghiệm đã tích lũy, lưu trữ tài liệu và mã nguồn phục vụ học tập. Kiểm tra, dọn dẹp các tài nguyên AWS không còn sử dụng và chuẩn bị kết thúc kỳ thực tập.</li>
+</ul>
+
+<p><strong>Tổng kết dự kiến:</strong> Sau tuần thực tập thứ mười hai, em kỳ vọng sẽ hệ thống hóa được những kiến thức và kỹ năng đã tích lũy trong chương trình First Cloud Journey, đặc biệt trong các lĩnh vực Cloud Computing, Serverless Architecture và Data Engineering. Thông qua việc ôn tập, nghiên cứu kiến trúc AWS, tự đánh giá và tiếp nhận phản hồi, em dự kiến xác định rõ hơn những năng lực cần phát triển và xây dựng lộ trình học tập phù hợp với định hướng trở thành Data Engineer trong tương lai.</p>

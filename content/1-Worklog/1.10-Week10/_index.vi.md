@@ -114,3 +114,24 @@ pre: " <b> 1.10. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Kết Quả Đạt Được</h3>
+
+<ul>
+  <li><strong>Tích hợp AI Insights với Amazon Bedrock:</strong> Tìm hiểu và thực hành tích hợp Amazon Bedrock với AWS Lambda Analytics Worker, sử dụng kết quả truy vấn từ Amazon Athena để tạo báo cáo AI Insights. Điều chỉnh Prompt, kiểm tra nội dung do AI tạo ra và lưu trữ kết quả phân tích dưới định dạng JSON trên Amazon S3 Reports.</li>
+
+  <li><strong>Xác thực và phân quyền với Amazon Cognito:</strong> Tìm hiểu và thực hành cấu hình Cognito User Pool, App Client và các nhóm người dùng Admin, Analyst. Nắm được cơ chế xác thực, quản lý phiên đăng nhập và phân quyền truy cập theo vai trò người dùng.</li>
+
+  <li><strong>Xây dựng API với Amazon API Gateway:</strong> Tìm hiểu và thực hành triển khai HTTP API kết hợp AWS Lambda, cấu hình JWT Authorizer để xác thực yêu cầu. Xây dựng các API phục vụ tạo Presigned URL, kiểm tra Job Status, gửi yêu cầu phân tích và truy xuất báo cáo.</li>
+
+  <li><strong>Phát triển giao diện Web Application bằng React:</strong> Tìm hiểu và thực hành tổ chức cấu trúc Frontend, xây dựng giao diện đăng nhập, tải dữ liệu Spotify và theo dõi trạng thái xử lý. Tích hợp giao diện với Amazon Cognito và API Gateway để kết nối người dùng với các chức năng Backend.</li>
+
+  <li><strong>Xây dựng Dashboard phân tích Spotify:</strong> Thiết kế các thành phần hiển thị KPI, biểu đồ Top Artists, Top Tracks và xu hướng phát hành bằng Chart.js. Tìm hiểu cách hiển thị báo cáo AI Insights và kết nối dữ liệu phân tích từ Backend với Dashboard.</li>
+
+  <li><strong>Tích hợp các thành phần hệ thống:</strong> Nâng cao khả năng kết hợp các dịch vụ AWS và công nghệ Frontend để xây dựng quy trình từ xác thực người dùng, tải dữ liệu, gửi yêu cầu phân tích đến truy xuất kết quả và trực quan hóa dữ liệu.</li>
+
+  <li><strong>Kỹ năng phát triển ứng dụng Cloud:</strong> Củng cố kiến thức về kiến trúc Serverless, API, xác thực JWT, tích hợp AI và phát triển Dashboard, đồng thời rèn luyện kỹ năng kiểm tra kết nối và tương tác giữa các thành phần trong hệ thống.</li>
+</ul>
+
+<p><strong>Tổng kết:</strong> Sau tuần thực tập thứ mười, em đã tiếp tục phát triển Workshop Spotify Data Analytics &amp; AI Insights với trọng tâm là tích hợp AI, xây dựng cơ chế xác thực và phát triển giao diện ứng dụng. Thông qua Amazon Bedrock, Amazon Cognito, API Gateway, AWS Lambda, React và Chart.js, em hiểu rõ hơn cách kết hợp Backend và Frontend để cung cấp các chức năng tải dữ liệu, theo dõi trạng thái, phân tích và trực quan hóa kết quả. Đây là cơ sở để tiếp tục kiểm thử, hoàn thiện và chuẩn bị triển khai hệ thống trong những tuần tiếp theo.</p>

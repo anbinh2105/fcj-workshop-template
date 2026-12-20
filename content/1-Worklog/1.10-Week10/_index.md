@@ -113,3 +113,24 @@ pre: " <b> 1.10. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>AI Insights Integration with Amazon Bedrock:</strong> Learned and practiced integrating Amazon Bedrock with the AWS Lambda Analytics Worker, using Amazon Athena query results to generate AI Insights reports. Refined prompts, reviewed AI-generated content, and stored analytics results in JSON format in Amazon S3 Reports.</li>
+
+  <li><strong>Authentication and Authorization with Amazon Cognito:</strong> Learned and practiced configuring Cognito User Pools, App Clients, and Admin and Analyst user groups. Gained an understanding of authentication, session management, and role-based access control.</li>
+
+  <li><strong>API Development with Amazon API Gateway:</strong> Explored and practiced implementing HTTP APIs integrated with AWS Lambda and configuring JWT Authorizers for request authentication. Developed APIs for generating Presigned URLs, checking Job Status, submitting analytics requests, and retrieving reports.</li>
+
+  <li><strong>Web Application Development with React:</strong> Learned and practiced organizing the Frontend project structure, developing login interfaces, implementing Spotify data uploads, and displaying processing status. Integrated the application with Amazon Cognito and API Gateway to connect users with Backend services.</li>
+
+  <li><strong>Spotify Analytics Dashboard Development:</strong> Designed KPI components and visualizations for Top Artists, Top Tracks, and release trends using Chart.js. Explored displaying AI Insights reports and connecting Backend analytics results to Dashboard components.</li>
+
+  <li><strong>System Component Integration:</strong> Improved the ability to combine AWS services and Frontend technologies to support workflows involving user authentication, data uploads, analytics requests, report retrieval, and data visualization.</li>
+
+  <li><strong>Cloud Application Development Skills:</strong> Strengthened knowledge of Serverless architecture, APIs, JWT authentication, AI integration, and Dashboard development while improving skills in testing communication between system components.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the tenth internship week, I had continued developing the Spotify Data Analytics &amp; AI Insights Workshop, focusing on AI integration, user authentication, and application interface development. Through Amazon Bedrock, Amazon Cognito, API Gateway, AWS Lambda, React, and Chart.js, I gained a deeper understanding of integrating Backend and Frontend components to support data uploads, status monitoring, analytics, and visualization. These activities provided a foundation for further testing, refinement, and system deployment in the following weeks.</p>

@@ -1,6 +1,6 @@
 
 ---
-title: "Worklog Week 12"
+title: "Week 12 Worklog"
 date: 2024-01-01
 weight: 12
 chapter: false
@@ -117,3 +117,24 @@ pre: "<b> 1.12. </b>"
 </tr>
 </tbody>
 </table>
+
+
+<h3>Expected Results</h3>
+
+<ul>
+  <li><strong>Consolidating AWS Knowledge:</strong> Review and organize knowledge of AWS compute, storage, networking, security, and database services. Strengthen understanding of cloud architecture design principles, resource management, and cost optimization.</li>
+
+  <li><strong>Strengthening Data Engineering Knowledge:</strong> Consolidate knowledge of Data Lakes, ETL, Data Analytics, and the roles of Amazon S3, AWS Glue, Amazon Athena, and Amazon DynamoDB in data systems. Develop a deeper understanding of Event-Driven and Serverless Architectures for data processing workflows.</li>
+
+  <li><strong>Improving Cloud Architecture Design Knowledge:</strong> Explore the AWS Well-Architected Framework and Modern Data Architecture. Compare Batch Processing and Stream Processing approaches while studying data quality, security, governance, and performance optimization principles.</li>
+
+  <li><strong>Personal Skills Assessment:</strong> Review technical knowledge, hands-on experience, and soft skills gained during the internship. Identify personal strengths, limitations, and areas requiring further improvement.</li>
+
+  <li><strong>Career Development Planning:</strong> Explore Data Engineer career paths, relevant AWS training programs, and certification options. Develop a learning and professional development plan for the period following the internship.</li>
+
+  <li><strong>Receiving Feedback and Learning from Experience:</strong> Plan to gather feedback from Mentors and First Cloud Journey members, using their suggestions to reflect on learning methods, practical skills, and work organization.</li>
+
+  <li><strong>Internship Wrap-Up and Documentation:</strong> Review internship records, summarize key lessons learned, and archive technical documents and source code for future learning. Check and clean up unused AWS resources and prepare for the completion of the internship.</li>
+</ul>
+
+<p><strong>Expected Summary:</strong> By the end of the twelfth internship week, I expect to have consolidated the knowledge and skills gained throughout the First Cloud Journey program, particularly in Cloud Computing, Serverless Architecture, and Data Engineering. Through reviewing AWS concepts, studying cloud architectures, assessing my skills, and receiving feedback, I aim to identify areas for further improvement and establish a learning roadmap aligned with my future goal of becoming a Data Engineer.</p>

@@ -126,3 +126,22 @@ pre: " <b> 1.4. </b> "
     </tr>
   </tbody>
 </table>
+
+
+<h3>Results Achieved</h3>
+
+<ul>
+  <li><strong>Amazon FSx for Windows File Server:</strong> Learned and practiced deploying a Multi-AZ file storage system, creating File Shares, and connecting them to Windows EC2 instances. Gained knowledge of configuring Data Deduplication, Shadow Copies, User Quotas, and storage capacity expansion.</li>
+
+  <li><strong>Amazon S3 Management and Optimization:</strong> Strengthened skills in creating S3 Buckets, managing data with Versioning, configuring Lifecycle Rules and Cross-Region Replication, and exploring Amazon CloudFront integration for content delivery.</li>
+
+  <li><strong>AWS Security Fundamentals:</strong> Understood the Shared Responsibility Model and the roles of AWS IAM, Amazon Cognito, AWS Organizations, IAM Identity Center, and AWS KMS in identity management, access control, and data protection.</li>
+
+  <li><strong>Security Monitoring with AWS Security Hub:</strong> Learned and practiced enabling AWS Security Hub, reviewing Security Findings, assessing compliance against security standards, and identifying potential security risks.</li>
+
+  <li><strong>EC2 Automation with AWS Lambda:</strong> Explored and practiced developing Lambda Functions to start and stop EC2 instances using resource tags and IAM permissions. Checked EC2 instance states and explored Slack notifications to support resource management.</li>
+
+  <li><strong>Deployment and Operations Skills:</strong> Improved practical skills in configuring storage services, verifying data access, managing IAM permissions, monitoring security status, and using automation to support AWS cost optimization.</li>
+</ul>
+
+<p><strong>Summary:</strong> By the end of the fourth internship week, I had expanded my knowledge and practical skills in AWS storage, security, and automation. Through Amazon FSx, Amazon S3, AWS Security Hub, and AWS Lambda, I gained a deeper understanding of storage deployment, access management, security assessment, and cloud resource optimization. These experiences provided a foundation for building and managing AWS systems in the following internship weeks.</p>
