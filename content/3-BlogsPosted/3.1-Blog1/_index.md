@@ -198,3 +198,10 @@ pre: " <b> 3.1. </b> "
   </li>
 </ol>
 <p>#AWS #AWSGlue #JobBookmarks #DataEngineering #IncrementalProcessing #DataPipeline #DataLake #ApacheSpark #ApacheIceberg #Serverless #ETL</p>
+
+<p>
+  <strong>Article link:</strong>
+  <a href="https://web.facebook.com/groups/awsstudygroupfcj/permalink/2371162653648693/?rdid=c0VWZr9fvxUgPJxe#" target="_blank" rel="noopener noreferrer">
+    View the AWS Glue Job Bookmarks article on AWS Study Group
+  </a>
+</p>

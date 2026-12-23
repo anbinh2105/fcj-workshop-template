@@ -72,7 +72,24 @@ pre: " <b> 3. </b> "
 <h3><a href="3.2-blog2/">Blog – AWS GLUE DATA QUALITY | DỮ LIỆU ĐÃ LÊN S3, NHƯNG LIỆU CÓ ĐỦ SẠCH ĐỂ DÙNG?</a></h3>
 
 <p>Blog này giới thiệu cách sử dụng AWS Glue Data Quality để kiểm tra chất lượng dữ liệu bằng các quy tắc DQDL, kết hợp với AWS Step Functions, Amazon EventBridge, AWS Lambda và Amazon SNS để tự động điều phối và gửi cảnh báo. Bài viết cũng phân tích cách xây dựng Quality Gate và những giới hạn của các quy tắc kiểm tra nhằm đảm bảo dữ liệu đủ tin cậy trước khi đưa vào phân tích.</p>
+<p>
+  <strong style="font-size: 20px;">Liên kết bài viết:</strong>
+  <a href="https://web.facebook.com/groups/awsstudygroupfcj/permalink/2365986600832965/?rdid=jM96cigRJ5n9d2Xx#"
+     target="_blank"
+     rel="noopener noreferrer">
+    https://web.facebook.com/groups/awsstudygroupfcj/permalink/2365986600832965/?rdid=jM96cigRJ5n9d2Xx#
+  </a>
+</p>
 
 <h3><a href="3.3-blog3/">AWS STORAGE BLOG | LƯU MỌI THỨ TRÊN AMAZON S3 CÓ THỰC SỰ RẺ?</a></h3>
 
 <p>Khi xây dựng một Data Pipeline hoặc Data Lake, Amazon S3 thường là một trong những lựa chọn phổ biến để lưu trữ dữ liệu nhờ khả năng mở rộng, độ bền cao và tích hợp tốt với nhiều dịch vụ AWS. Tuy nhiên, khi lượng dữ liệu ngày càng tăng, đặc biệt là logs, backups và historical data, chi phí lưu trữ cũng có thể tăng đáng kể theo thời gian.</p>
+
+<p>
+  <strong style="font-size: 20px;">Liên kết bài viết:</strong>
+  <a href="https://web.facebook.com/groups/awsstudygroupfcj/permalink/2368193963945562/?rdid=O6NITSEcViMVKzPV#"
+     target="_blank"
+     rel="noopener noreferrer">
+    https://web.facebook.com/groups/awsstudygroupfcj/permalink/2368193963945562/?rdid=O6NITSEcViMVKzPV#
+  </a>
+</p>

@@ -73,6 +73,23 @@ pre: " <b> 3. </b> "
 
 <p>This blog introduces AWS Glue Data Quality for checking data quality using DQDL rules, combined with AWS Step Functions, Amazon EventBridge, AWS Lambda, and Amazon SNS for automated orchestration and alerts. It also analyzes how to build a Quality Gate and the limitations of validation rules in ensuring that data is reliable enough before it is used for analysis.</p>
 
+<p>
+  <strong style="font-size: 20px;">Article link:</strong>
+  <a href="https://web.facebook.com/groups/awsstudygroupfcj/permalink/2365986600832965/?rdid=jM96cigRJ5n9d2Xx#"
+     target="_blank"
+     rel="noopener noreferrer">
+    https://web.facebook.com/groups/awsstudygroupfcj/permalink/2365986600832965/?rdid=jM96cigRJ5n9d2Xx#
+  </a>
+</p>
 <h3><a href="3.3-blog3/">AWS STORAGE BLOG | IS STORING EVERYTHING ON AMAZON S3 ACTUALLY CHEAP?</a></h3>
 
 <p>When building a data pipeline or data lake, Amazon S3 is often a popular choice for data storage due to its scalability, high durability, and seamless integration with a wide range of AWS services. However, as the volume of data grows—particularly with logs, backups, and historical data—storage costs can also increase significantly over time.</p>
+
+<p>
+  <strong style="font-size: 20px;">Article link:</strong>
+  <a href="https://web.facebook.com/groups/awsstudygroupfcj/permalink/2368193963945562/?rdid=O6NITSEcViMVKzPV#"
+     target="_blank"
+     rel="noopener noreferrer">
+    https://web.facebook.com/groups/awsstudygroupfcj/permalink/2368193963945562/?rdid=O6NITSEcViMVKzPV#
+  </a>
+</p>
