@@ -81,7 +81,9 @@ pre: " <b> 3. </b> "
   </a>
 </p>
 
+<p><strong style="font-size: 20px;">Hình ảnh:</strong></p>
 
+<img src="/fcj-workshop-template/images/3-Blogs/blog2/image5.png" alt="" style="max-width: 100%; height: auto;">
 
 <h3><a href="3.3-blog3/">Blog 3- AWS STORAGE BLOG | LƯU MỌI THỨ TRÊN AMAZON S3 CÓ THỰC SỰ RẺ?</a></h3>
 
@@ -95,3 +97,7 @@ pre: " <b> 3. </b> "
     https://web.facebook.com/groups/awsstudygroupfcj/permalink/2368193963945562/?rdid=O6NITSEcViMVKzPV#
   </a>
 </p>
+
+<p><strong style="font-size: 20px;">Hình ảnh:</strong></p>
+
+<img src="/fcj-workshop-template/images/3-Blogs/blog3/ảnh 1.jpg" alt="" style="max-width: 100%; height: auto;">

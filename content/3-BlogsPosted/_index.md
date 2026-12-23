@@ -72,6 +72,7 @@ pre: " <b> 3. </b> "
 <h3><a href="3.2-blog2/">Blog 2 – AWS GLUE DATA QUALITY | THE DATA IS ON S3, BUT IS IT CLEAN ENOUGH TO USE?</a></h3>
 
 <p>This blog introduces AWS Glue Data Quality for checking data quality using DQDL rules, combined with AWS Step Functions, Amazon EventBridge, AWS Lambda, and Amazon SNS for automated orchestration and alerts. It also analyzes how to build a Quality Gate and the limitations of validation rules in ensuring that data is reliable enough before it is used for analysis.</p>
+<img src="/fcj-workshop-template/images/3-Blogs/blog2/image5.png" alt="" style="max-width: 100%; height: auto;">
 
 <p>
   <strong style="font-size: 20px;">Article link:</strong>
@@ -81,9 +82,21 @@ pre: " <b> 3. </b> "
     https://web.facebook.com/groups/awsstudygroupfcj/permalink/2365986600832965/?rdid=jM96cigRJ5n9d2Xx#
   </a>
 </p>
-<h3><a href="3.3-blog3/">Blog 3 - AWS STORAGE BLOG | IS STORING EVERYTHING ON AMAZON S3 ACTUALLY CHEAP?</a></h3>
 
-<p>When building a data pipeline or data lake, Amazon S3 is often a popular choice for data storage due to its scalability, high durability, and seamless integration with a wide range of AWS services. However, as the volume of data grows—particularly with logs, backups, and historical data—storage costs can also increase significantly over time.</p>
+<p><strong style="font-size: 20px;"></p>
+
+
+<h3>
+  <a href="3.3-blog3/">Blog 3 - AWS STORAGE BLOG | IS STORING EVERYTHING ON AMAZON S3 ACTUALLY CHEAP?</a>
+</h3>
+
+<p style="color: #000; font-weight: normal;">
+  When building a data pipeline or data lake, Amazon S3 is often a popular choice for data storage due to its scalability, high durability, and seamless integration with a wide range of AWS services. However, as the volume of data grows—particularly with logs, backups, and historical data—storage costs can also increase significantly over time.
+</p>
+
+<img src="/fcj-workshop-template/images/3-Blogs/blog3/%E1%BA%A3nh%201.jpg"
+     alt="Ảnh 1"
+     style="max-width: 100%; height: auto;">
 
 <p>
   <strong style="font-size: 20px;">Article link:</strong>
@@ -93,3 +106,4 @@ pre: " <b> 3. </b> "
     https://web.facebook.com/groups/awsstudygroupfcj/permalink/2368193963945562/?rdid=O6NITSEcViMVKzPV#
   </a>
 </p>
+
