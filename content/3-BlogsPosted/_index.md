@@ -91,7 +91,7 @@ pre: " <b> 3. </b> "
 </h3>
 
 <p style="color: #000; font-weight: normal;">
-  When building a data pipeline or data lake, Amazon S3 is often a popular choice for data storage due to its scalability, high durability, and seamless integration with a wide range of AWS services. However, as the volume of data grows—particularly with logs, backups, and historical data—storage costs can also increase significantly over time.
+  When building a data pipeline or data lake, Amazon S3 is often a popular choice for data storage due to its scalability, high durability, and seamless integration with a wide range of AWS services. However, as the volume of data grows—particularly with logs, backups, and historical data - storage costs can also increase significantly over time.
 </p>
 
 <img src="/fcj-workshop-template/images/3-Blogs/blog3/%E1%BA%A3nh%201.jpg"
